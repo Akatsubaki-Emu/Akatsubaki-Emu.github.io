@@ -26,7 +26,7 @@ if TOKEN:
     HEADERS["Authorization"] = f"Bearer {TOKEN}"
 
 MAX_TOTAL = 6000
-MAX_NEW = MAX_TOTAL
+MAX_NEW = 1000
 QUERIES = (
     '"bundleIdentifier" "downloadURL" extension:json',
     '"bundleIdentifier" "versions" extension:json',
