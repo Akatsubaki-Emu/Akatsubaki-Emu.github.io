@@ -17,6 +17,12 @@ This page separates source-level prototypes from verified runtime support. A suc
 
 Confirm actual SDK and device compatibility against current project settings and release notes.
 
+## Host architecture and ARM64e
+
+The current generated iOS project configuration sets `ARCHS: arm64`. The app does not currently build or ship an `arm64e` application slice. Pointer-authentication hardware features on a device do not by themselves change the ABI used by an installed app.
+
+An optional ARM64e/PAC capability and diagnostics plugin is planned in Akatsubaki Plus. It may report host capabilities and configure APIs already compiled into a compatible signed host build. It cannot convert the process ABI, add an architecture slice, or load downloaded native executable code. Akatsubaki Emu and Kenran Butō remain standalone and must keep working when the plugin is absent. See [ARM64e capability plugin](/docs/arm64e-optional-plugin).
+
 ## Guest workload status
 
 | Workload | Status | Boundary |

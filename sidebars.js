@@ -7,7 +7,7 @@ const sidebars = {
       items: ['installation', 'user-guide', 'faq']},
     {type: 'category', label: 'Platform guides', collapsible: true, collapsed: true,
       link: {type: 'generated-index', title: 'Platform guides', description: 'Platform-specific compatibility, memory and JIT guidance.'},
-      items: ['compatibility', 'ios-entitlements', 'jit-activation', 'tvos']},
+      items: ['compatibility', 'arm64e-optional-plugin', 'ios-entitlements', 'jit-activation', 'tvos']},
     {type: 'category', label: 'Kenran Butō', collapsible: true, collapsed: false,
       link: {type: 'generated-index', title: 'Kenran Butō architecture', description: 'Explore the hybrid runtime, packaging tools, guest/host boundary and translation plans.'},
       items: ['hybrid-runtime-architecture', 'kenran-buto-aot-abi',
