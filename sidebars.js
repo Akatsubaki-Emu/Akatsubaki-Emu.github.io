@@ -10,7 +10,7 @@ const sidebars = {
       items: ['compatibility', 'arm64e-optional-plugin', 'ios-entitlements', 'jit-activation', 'tvos']},
     {type: 'category', label: 'Kenran Butō', collapsible: true, collapsed: false,
       link: {type: 'generated-index', title: 'Kenran Butō architecture', description: 'Explore the hybrid runtime, packaging tools, guest/host boundary and translation plans.'},
-      items: ['hybrid-runtime-architecture', 'kenran-buto-aot-abi',
+      items: ['hybrid-runtime-architecture', 'architecture-plan', 'kenran-buto-aot-abi',
         {type: 'category', label: 'Butō Box', collapsible: true, collapsed: false,
           link: {type: 'doc', id: 'buto-box'},
           items: ['buto-box', 'buto-box-workflow', 'buto-box-bundle-layout', 'buto-box-signing', 'buto-box-compatibility']},

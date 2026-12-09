@@ -5,6 +5,8 @@ title: "Kenran Butō hybrid runtime architecture"
 
 # Kenran Butō (絢爛舞踏) — Hybrid runtime composition
 
+> See the [extended architecture and implementation plan](/docs/architecture-plan) for the complete component graph, translation-cache internals, graphics, full-system QEMU/UTM, host services, licensing boundaries and milestone sequence.
+
 - **System name:** Kenran Butō (絢爛舞踏).
 - **Status:** composable execution-policy prototype with an explicit upstream-reuse strategy. The translation-cache artifact layer, bounded x86-64 → AArch64 AOT bring-up, limited static Linux process-entry stack, and QEMU integration work exist. FEXCore, Box64, Wine, Proton and a32rt are planned reuse/port targets, not currently integrated or packaged as a working user-mode stack.
 - **Component naming:** Kenran Butō AOT is a bounded static x86-64 → ARM64 translator bring-up; Kenran Butō Cache stores validated translated-code artifacts; Kenran Butō Router selects backends and fallback; Kenran Butō Runtime orchestrates execution; Kenran Butō Graphics owns graphics translation. These names do not imply that missing implementations are complete.
@@ -80,7 +82,7 @@ The development strategy is to reuse mature upstream implementations wherever th
 
 ### Licensing, provenance and platform gates
 
-- The project is GPL-3.0. Record the exact upstream URL, commit, licence, copyright notices, modifications and transitive dependency licences for every imported component.
+- The Akatsubaki Emu application host is GPL-2.0-only. Akatsubaki Plus is a separate GPL-3.0-or-later project; its licence does not relicense the host or third-party components. Record the exact upstream URL, commit, licence, copyright notices, modifications and transitive dependency licences for every imported component.
 - FEXCore's upstream repository identifies the project as MIT-licensed and targets ARM64 Linux; Box64, Wine and Proton have their own licence terms and dependency trees. Proton's submodules must be audited individually rather than assuming the top-level licence covers every component.
 - Do not copy code from an unverified project called “a32rt”: first establish the canonical repository and licence. Keep it as a candidate until that check is complete.
 - Prefer linking or vendoring an unmodified upstream component with its notices where practical. Keep local iOS changes in clearly separated patch sets and preserve upstream attribution.
