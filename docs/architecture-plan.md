@@ -279,3 +279,21 @@ The detailed, file-level screening list is maintained in the [canonical GPL-2.0-
 **Edition boundary:** the standalone host remains GPL-2.0-only; Plus's original project code is GPL-3.0-or-later. GPL-3.0-or-later, GPL-3.0-only and Apache-2.0 candidates are assigned to Plus evaluation, not to the host. LGPL-2.1-or-later, MIT, BSD, ISC and zlib/libpng components are not automatically Plus-only; they may be considered for the standard app when their exact selected files, patches, dependencies and linking model pass review. A GPL-3.0-only dependency can constrain a Plus release containing it to GPL-3.0-only terms. AGPL-3.0 projects remain excluded unless the owner explicitly accepts the stronger network-copyleft terms. A separate repository or .akatsubakiPI archive does not prove that Plus can legally be combined with the GPL-2.0-only host.
 
 **Platform boundary:** Linux/Android components such as Turnip, uruntime, DwarFS packaging tools, WinNative and Bannerlator are not iOS backends merely because their licence family is usable. Physical iOS ARM64 support, Apple GPU APIs, 16 KiB host pages, no-JIT operation, signing, performance and device acceptance are independent gates.
+
+
+### Additional candidates found in the existing notices and upstream references
+
+| Project / component | Licence screening | Edition / platform decision |
+|---|---|---|
+| Unicorn Engine | GPL-2.0 | Standard-edition candidate for isolated CPU emulation/testing, not a replacement for the main x86-64-to-ARM64 translator. |
+| Zydis | MIT | Standard-edition decoder/disassembler candidate; audit Zycore and avoid duplicating the current decoder without measured need. |
+| Bochs | LGPL-2.1 | Standard-edition fallback candidate if QEMU cannot be admitted; unselected and requires an iOS port plus LGPL compliance. |
+| EDK II | Majority BSD-2-Clause-Patent with separately licensed files/submodules | Conditional standard-edition UEFI firmware candidate; select only needed modules and audit OpenSSL, OVMF and every dependency. |
+| DXMT / Mullion | LGPL-2.1-or-later | Licence-compatible graphics research candidates, but currently macOS/Wine-oriented rather than iOS backends. |
+| CAHighFPS | MIT | iOS display-refresh/pacing reference; do not duplicate the existing display-pacing owner. |
+| a32rt | Apache-2.0 | Plus-only licence candidate for ARM32 Linux translation research; its Linux host assumptions do not provide an iOS/Darwin backend. |
+| StikDebug | AGPL-3.0-only | External debugger/JIT helper only; excluded from both editions unless the owner explicitly accepts AGPL consequences. |
+| StikJIT | MPL-2.0 | External helper/handoff only; no implementation source reuse without file-level and secondary-licence review. |
+| MeloNX | Licence unverified; referenced repository path unavailable during this audit | External iOS-emulator architecture reference only; no source reuse or licence claim. |
+
+LGPL-2.1-or-later, MIT, BSD, zlib/libpng and GPL-2.0 are not automatically Plus-only. Apache-2.0 and GPL-3.x candidates are Plus evaluation only, subject to the combined-host boundary. AGPL-3.0 is not automatically accepted into Plus. All source reuse remains subject to exact revision and dependency review.
