@@ -246,7 +246,7 @@ Conservative summary of the last documented evidence; refresh against current-ma
 | x86-64 interpreter | Limited instruction subset |
 | x86-64 → ARM64 AOT | Bounded subset |
 | Dynamic ELF loader / Linux ABI | Incomplete |
-| FEXCore iOS runtime | Not integrated; pinned fork has licence blocker |
+| FEXCore iOS runtime | Not integrated; clean MIT upstream is a candidate; Madeira-modified GPL-3.0-or-later fork is Plus-only evaluation |
 | Box64 iOS runtime | Not integrated |
 | Windows PE/Win32 runtime | Incomplete |
 | Wine / Proton | Not integrated |

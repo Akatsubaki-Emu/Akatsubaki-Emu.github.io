@@ -6,7 +6,7 @@ const principles = [
   {
     number: '01',
     title: 'Hybrid by design',
-    description: 'Kenran Butō combines ahead-of-time translation with interpreter fallbacks, so unsupported guest instructions can return to a safer execution path.',
+    description: 'Kenran Butō combines bounded x86-64-to-ARM64 translation with an interpreter correctness path; fallback is allowed only before native execution can commit side effects.',
   },
   {
     number: '02',
@@ -26,6 +26,7 @@ const guides = [
   {title: 'Compatibility', description: 'Check what is implemented, experimental or still planned.', to: '/docs/compatibility', label: 'Check support'},
   {title: 'Frequently asked questions', description: 'Answers about guest execution, JIT, platforms and the project.', to: '/docs/faq', label: 'Read the FAQ'},
   {title: 'Kenran Butō', description: 'Explore the hybrid runtime and its execution paths.', to: '/docs/hybrid-runtime-architecture', label: 'Explore the architecture'},
+  {title: 'Extended architecture', description: 'Explore every runtime subsystem, upstream component and edition boundary.', to: '/docs/architecture-plan', label: 'View the full plan'},
   {title: 'Troubleshooting', description: 'Find help with installation, file access, JIT and builds.', to: '/docs/troubleshooting', label: 'Solve a problem'},
 ];
 
