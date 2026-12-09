@@ -47,6 +47,7 @@ class AkatsubakiSourceSyncTests(unittest.TestCase):
         }]
         source, _ = build_sources([release("nightly", "0.1.121", True, assets)], {})
         self.assertEqual(source["apps"], [])
+        self.assertIn("No current published", source["description"])
 
     def test_preserves_existing_app_when_release_is_missing(self):
         existing_app = {
@@ -68,6 +69,9 @@ class AkatsubakiSourceSyncTests(unittest.TestCase):
         self.assertIn("archived", source["apps"][0]["versions"][0]["localizedDescription"].lower())
         self.assertEqual(source["featuredApps"], [])
         self.assertIn("archived", source["description"].lower())
+        repeated, _ = build_sources([], source)
+        self.assertEqual(repeated["apps"][0]["localizedDescription"], source["apps"][0]["localizedDescription"])
+        self.assertEqual(repeated["apps"][0]["versions"][0]["localizedDescription"], source["apps"][0]["versions"][0]["localizedDescription"])
 
     def test_normalizes_case_variant_legacy_bundle_id(self):
         existing_app = {

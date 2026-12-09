@@ -98,18 +98,22 @@ def archive_fallback(app, channel):
     preserved = dict(app)
     preserved["name"] = f"{APP_NAMES[channel]} (archived)"
     preserved["subtitle"] = f"Archived {channel_label.lower()} build"
-    previous_description = str(app.get("localizedDescription") or "").strip()
-    preserved["localizedDescription"] = (
+    archive_prefix = (
         f"No current published {channel_label.lower()} release is available. "
-        "This retained entry is an archived build, not a current release. "
-        f"{previous_description}"
-    ).strip()
+        "This retained entry is an archived build, not a current release."
+    )
+    previous_description = str(app.get("localizedDescription") or "").strip()
+    if previous_description.startswith(archive_prefix):
+        previous_description = previous_description[len(archive_prefix):].strip()
+    preserved["localizedDescription"] = f"{archive_prefix} {previous_description}".strip()
+    version_prefix = (
+        f"Archived {channel_label.lower()} build; no current published release is available."
+    )
     for version in versions:
         previous_version_description = str(version.get("localizedDescription") or "").strip()
-        version["localizedDescription"] = (
-            f"Archived {channel_label.lower()} build; no current published release is available. "
-            f"{previous_version_description}"
-        ).strip()
+        if previous_version_description.startswith(version_prefix):
+            previous_version_description = previous_version_description[len(version_prefix):].strip()
+        version["localizedDescription"] = f"{version_prefix} {previous_version_description}".strip()
     preserved["versions"] = versions
     return preserved
 
@@ -158,10 +162,15 @@ def build_sources(releases, existing):
             "Any retained entry is explicitly labelled as an archived build, not a current release. "
             "Unsigned IPAs require a compatible signing method."
         )
-    else:
+    elif current_bundles:
         source_description = (
             "Official Akatsubaki Emu iOS builds from published releases. Experimental and unstable; "
             "not yet a working PC emulator. Unsigned IPAs require a compatible signing method."
+        )
+    else:
+        source_description = (
+            "No current published Akatsubaki Emu iOS release is available. No app entries are listed "
+            "until a validated public iOS IPA is published."
         )
 
     source = {

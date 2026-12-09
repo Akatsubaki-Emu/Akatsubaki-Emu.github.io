@@ -12,7 +12,7 @@ Akatsubaki Emu is an experimental project. Please help us distinguish prototypes
 ## Before you start
 
 1. Read the [README](https://github.com/Akatsubaki-Emu/Akatsubaki-Emu/blob/main/README.md) to understand the project's current scope and limitations.
-2. Review the [GPL-3.0 license](https://github.com/Akatsubaki-Emu/Akatsubaki-Emu/blob/main/LICENSE) and the licenses of any third-party code you plan to reuse.
+2. Review the [GPL-2.0-only license](https://github.com/Akatsubaki-Emu/Akatsubaki-Emu/blob/main/LICENSE) and the licenses of any third-party code you plan to reuse.
 3. Search existing issues and pull requests to avoid duplicating work.
 4. For larger changes, open an issue or discussion first to explain the proposal and agree on its scope.
 
@@ -105,6 +105,6 @@ Be respectful, constructive, and welcoming. Critique ideas and code rather than 
 
 ## Licensing
 
-By submitting a contribution, you agree that it may be distributed under the project's [GNU General Public License v3.0](https://github.com/Akatsubaki-Emu/Akatsubaki-Emu/blob/main/LICENSE). You must have the right to submit the code and must preserve applicable third-party copyright notices and license terms.
+By submitting a contribution to the standalone Akatsubaki Emu repository, you agree that it may be distributed under the project's [GNU General Public License v2.0 only (GPL-2.0-only)](https://github.com/Akatsubaki-Emu/Akatsubaki-Emu/blob/main/LICENSE). You must have the right to submit the code under these terms and must preserve applicable third-party copyright notices and license terms. Akatsubaki Plus is a separate GPL-3.0-or-later project; its licence does not apply to this repository or automatically cover its contributions.
 
 Thank you for helping improve Akatsubaki Emu!

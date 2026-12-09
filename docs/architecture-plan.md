@@ -105,7 +105,7 @@ A cache hit is valid only when guest identity, guest/host architecture, translat
 |---|---|---|---|
 | Kenran Butō Interpreter | No-JIT correctness fallback | Implemented instruction/state subset only | Limited |
 | Kenran Butō AOT | Project-owned x86-64 → ARM64 translation | Bounded eligible blocks; optional optimisation | Limited |
-| FEXCore | Primary x86-64 Linux userspace translator candidate | One engine per process; needs Darwin/iOS adapters | Not integrated as working iOS runtime; pinned Madeira changes have GPL-3.0-or-later blocker |
+| FEXCore | Clean MIT upstream baseline is a standard-edition candidate; one engine per guest process and Darwin/iOS adapters are still required | Madeira-modified GPL-3.0-or-later changes are Plus-only evaluation | Not integrated as a working iOS runtime; audit the exact clean revision, modified fork, ABI, 16 KiB pages and executable-memory model separately |
 | Box64 | Alternative x86-64 Linux userspace translator | Use only if measured compatibility/performance justifies it | Bridge/candidate only |
 | QEMU TCG | Dynamic translation inside full-system VM | Separate VM route; iOS executable-memory constraints apply | Build/integration incomplete |
 | QEMU TCI | Interpreter-based full-system CPU path | Preferred no-JIT route to evaluate first | No bootable iOS guest verified |
