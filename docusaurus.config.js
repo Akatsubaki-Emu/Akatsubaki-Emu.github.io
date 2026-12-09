@@ -1,4 +1,11 @@
 /** @type {import('@docusaurus/types').Config} */
+const fs = require('node:fs');
+const path = require('node:path');
+const hasXthrxCatalogue = [
+  path.join(__dirname, 'altsource', "Xthrx's repo.json"),
+  path.join(__dirname, 'static', 'altsource', "Xthrx's repo.json"),
+].some((file) => fs.existsSync(file));
+
 const config = {
   title: 'Akatsubaki Emu',
   tagline: 'A practical guide to installation, Kenran Butō and experimental guest execution on Apple platforms.',
@@ -36,7 +43,7 @@ const config = {
         {href: 'https://github.com/Akatsubaki-Emu/Akatsubaki-Emu', label: 'Source', position: 'right'},
         {href: 'https://github.com/Akatsubaki-Emu/Akatsubaki-Emu/releases', label: 'Releases', position: 'right'},
         {href: 'https://akatsubaki-emu.github.io/AltSource.json', label: 'AltStore source', position: 'right'},
-        {href: "https://altdirect.app/?url=https://akatsubaki-emu.github.io/altsource/Xthrx%27s%20repo.json", label: "Xthrx's repo", position: 'right'}
+        ...(hasXthrxCatalogue ? [{href: "https://altdirect.app/?url=https://akatsubaki-emu.github.io/altsource/Xthrx%27s%20repo.json", label: "Xthrx's repo", position: 'right'}] : [])
       ]
     },
     docs: {sidebar: {hideable: true, autoCollapseCategories: false}},

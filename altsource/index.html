@@ -43,12 +43,13 @@
     <p class="eyebrow">Community app catalogue</p>
     <h1>Xthrx's Repo</h1>
     <p class="lead">A combined list of apps collected from public AltStore, SideStore and PAL sources.</p>
-    <div class="links">
-      <a href="./Xthrx%27s%20repo.json">Repository JSON</a>
-      <a href="./xthrx-source-report.json">Feed report</a>
+    <div class="links" id="catalogue-links" hidden>
+      <a id="catalogue-json" href="./Xthrx%27s%20repo.json" hidden>Repository JSON</a>
+      <a id="catalogue-report" href="./xthrx-source-report.json" hidden>Feed report</a>
     </div>
+    <p id="catalogue-status" role="status" aria-live="polite">Checking whether the community catalogue is currently published…</p>
     <hr>
-    <section>
+    <section id="add-repository" hidden>
       <h2>Add the repository</h2>
       <p>Paste this address into a compatible app installer:</p>
       <code>https://akatsubaki-emu.github.io/altsource/Xthrx%27s%20repo.json</code>
@@ -61,5 +62,38 @@
     </section>
   </main>
   <footer><div class="wrap">Xthrx's Repo · <a href="/">Akatsubaki Emu</a></div></footer>
+  <script>
+    (() => {
+      const status = document.getElementById("catalogue-status");
+      const links = document.getElementById("catalogue-links");
+      const jsonLink = document.getElementById("catalogue-json");
+      const reportLink = document.getElementById("catalogue-report");
+      const addSection = document.getElementById("add-repository");
+
+      const exists = async (url) => {
+        try {
+          const response = await fetch(url, {method: "HEAD", cache: "no-store"});
+          return response.ok;
+        } catch {
+          return false;
+        }
+      };
+
+      Promise.all([
+        exists("./Xthrx%27s%20repo.json"),
+        exists("./xthrx-source-report.json"),
+      ]).then(([catalogueAvailable, reportAvailable]) => {
+        jsonLink.hidden = !catalogueAvailable;
+        reportLink.hidden = !reportAvailable;
+        links.hidden = !catalogueAvailable && !reportAvailable;
+        addSection.hidden = !catalogueAvailable;
+        status.textContent = catalogueAvailable
+          ? "The community catalogue is currently published."
+          : "The community catalogue is not currently published. Use the official Akatsubaki Emu source below, or check back later.";
+      }).catch(() => {
+        status.textContent = "The community catalogue's availability could not be checked. Use the official Akatsubaki Emu source below.";
+      });
+    })();
+  </script>
 </body>
 </html>

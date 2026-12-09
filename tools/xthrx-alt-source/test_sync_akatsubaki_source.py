@@ -36,6 +36,8 @@ class AkatsubakiSourceSyncTests(unittest.TestCase):
         self.assertEqual(pal["apps"][1]["buildVersion"], "121")
         self.assertEqual(pal["apps"][0]["iconURL"], ICON_URLS["main"])
         self.assertEqual(pal["apps"][1]["iconURL"], ICON_URLS["nightly"])
+        self.assertEqual(source["featuredApps"], [BUNDLE_IDS["main"], BUNDLE_IDS["nightly"]])
+        self.assertNotIn("archived", source["apps"][0]["name"].lower())
 
     def test_ignores_tvos_assets(self):
         assets = [{
@@ -61,6 +63,11 @@ class AkatsubakiSourceSyncTests(unittest.TestCase):
         self.assertEqual(source["apps"][0]["versions"][0]["version"], "0.1.009")
         self.assertEqual(source["apps"][0]["iconURL"], ICON_URLS["nightly"])
         self.assertEqual(pal["apps"][0]["downloadURL"], existing_app["versions"][0]["downloadURL"])
+        self.assertIn("archived", source["apps"][0]["name"].lower())
+        self.assertIn("archived", source["apps"][0]["localizedDescription"].lower())
+        self.assertIn("archived", source["apps"][0]["versions"][0]["localizedDescription"].lower())
+        self.assertEqual(source["featuredApps"], [])
+        self.assertIn("archived", source["description"].lower())
 
     def test_normalizes_case_variant_legacy_bundle_id(self):
         existing_app = {
@@ -76,6 +83,8 @@ class AkatsubakiSourceSyncTests(unittest.TestCase):
         source, _ = build_sources([], {"apps": [existing_app]})
         self.assertEqual(source["apps"][0]["bundleIdentifier"], BUNDLE_IDS["nightly"])
         self.assertEqual(source["apps"][0]["versions"][0]["version"], "0.2.1")
+        self.assertIn("archived", source["apps"][0]["name"].lower())
+        self.assertEqual(source["featuredApps"], [])
 
     def test_rejects_release_without_semver(self):
         item = release("main", "unversioned", False)

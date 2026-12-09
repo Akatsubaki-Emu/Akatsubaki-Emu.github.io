@@ -82,6 +82,38 @@ def app_from_release(release, channel):
     }
 
 
+def archive_fallback(app, channel):
+    """Keep a last-known feed entry visible, but never present it as current."""
+    versions = [
+        dict(version)
+        for version in app.get("versions", [])
+        if isinstance(version, dict)
+        and isinstance(version.get("downloadURL"), str)
+        and version["downloadURL"].startswith("https://")
+    ]
+    if not versions:
+        return None
+
+    channel_label = "Nightly" if channel == "nightly" else "Main"
+    preserved = dict(app)
+    preserved["name"] = f"{APP_NAMES[channel]} (archived)"
+    preserved["subtitle"] = f"Archived {channel_label.lower()} build"
+    previous_description = str(app.get("localizedDescription") or "").strip()
+    preserved["localizedDescription"] = (
+        f"No current published {channel_label.lower()} release is available. "
+        "This retained entry is an archived build, not a current release. "
+        f"{previous_description}"
+    ).strip()
+    for version in versions:
+        previous_version_description = str(version.get("localizedDescription") or "").strip()
+        version["localizedDescription"] = (
+            f"Archived {channel_label.lower()} build; no current published release is available. "
+            f"{previous_version_description}"
+        ).strip()
+    preserved["versions"] = versions
+    return preserved
+
+
 def build_sources(releases, existing):
     existing_apps = {
         app.get("bundleIdentifier"): app
@@ -89,6 +121,8 @@ def build_sources(releases, existing):
         if isinstance(app, dict) and app.get("bundleIdentifier")
     }
     apps = []
+    current_bundles = []
+    archived_channels = []
     for channel in ("main", "nightly"):
         latest = next(
             (app for release in releases if (app := app_from_release(release, channel))),
@@ -105,24 +139,40 @@ def build_sources(releases, existing):
             )
         if latest:
             apps.append(latest)
-        elif fallback and fallback.get("versions"):
-            preserved = dict(fallback)
-            preserved["bundleIdentifier"] = BUNDLE_IDS[channel]
-            preserved["iconURL"] = ICON_URLS[channel]
-            apps.append(preserved)
+            current_bundles.append(latest["bundleIdentifier"])
+        elif fallback:
+            preserved = archive_fallback(fallback, channel)
+            if preserved:
+                preserved["bundleIdentifier"] = BUNDLE_IDS[channel]
+                preserved["iconURL"] = ICON_URLS[channel]
+                apps.append(preserved)
+                archived_channels.append(channel)
+
+    if archived_channels:
+        archived_labels = ", ".join(
+            "nightly" if channel == "nightly" else "main"
+            for channel in archived_channels
+        )
+        source_description = (
+            f"No current published release is available for the {archived_labels} channel(s). "
+            "Any retained entry is explicitly labelled as an archived build, not a current release. "
+            "Unsigned IPAs require a compatible signing method."
+        )
+    else:
+        source_description = (
+            "Official Akatsubaki Emu iOS builds from published releases. Experimental and unstable; "
+            "not yet a working PC emulator. Unsigned IPAs require a compatible signing method."
+        )
 
     source = {
         "name": "Akatsubaki Emu",
         "subtitle": "Experimental iOS emulation project",
-        "description": (
-            "Official Akatsubaki Emu iOS builds. Experimental and unstable; not yet a working PC "
-            "emulator. Unsigned IPAs require a compatible signing method."
-        ),
+        "description": source_description,
         "iconURL": ICON_URLS["main"],
         "website": "https://akatsubaki-emu.github.io/",
         "tintColor": "#7A263A",
         "apps": apps,
-        "featuredApps": [app["bundleIdentifier"] for app in apps],
+        "featuredApps": current_bundles,
     }
 
     pal_apps = []
