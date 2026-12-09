@@ -61,7 +61,7 @@ const config = {
           {label: "Xthrx's Repo", href: 'https://akatsubaki-emu.github.io/altsource/'}
         ]}
       ],
-      copyright: 'Akatsubaki Emu · GPL-3.0'
+      copyright: 'Akatsubaki Emu · GPL-2.0-only | Akatsubaki Plus · GPL-3.0-or-later'
     }
   }
 };
