@@ -1,9 +1,9 @@
 {
-    "generatedAt": "2026-12-14T07:57:43.567163+00:00",
+    "generatedAt": "2026-12-15T10:06:34.428636+00:00",
     "configuredFeeds": 126,
     "acceptedFeeds": 87,
     "failedFeeds": 39,
-    "uniqueApps": 1443,
+    "uniqueApps": 1435,
     "feeds": [
         {
             "name": "Akatsubaki Emu (official)",
@@ -19,8 +19,8 @@
             "url": "https://repository.apptesters.org",
             "status": "ok",
             "final_url": "https://repository.apptesters.org/",
-            "appCount": 10825,
-            "validApps": 10638,
+            "appCount": 10867,
+            "validApps": 10680,
             "rejectedApps": 187
         },
         {
@@ -402,7 +402,7 @@
             "name": "AppyBois catalogue (candidate)",
             "url": "https://appybois.com/",
             "status": "failed",
-            "error": "ConnectTimeout: HTTPSConnectionPool(host='appybois.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='appybois.com', port=443) at 0x76790385b350>, 'Connection to appybois.com timed out. (connect timeout=5)'))"
+            "error": "ConnectTimeout: HTTPSConnectionPool(host='appybois.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='appybois.com', port=443) at 0x71de30f3ab40>, 'Connection to appybois.com timed out. (connect timeout=5)'))"
         },
         {
             "name": "SalupovTeam",
@@ -835,8 +835,8 @@
             "url": "https://fastsign.dev/repo.lite.altstore.json",
             "status": "ok",
             "final_url": "https://fastsign.dev/repo.lite.altstore.json",
-            "appCount": 114,
-            "validApps": 114,
+            "appCount": 110,
+            "validApps": 110,
             "rejectedApps": 0
         },
         {
