@@ -1,9 +1,9 @@
 {
-    "generatedAt": "2026-12-15T10:06:34.428636+00:00",
+    "generatedAt": "2026-12-16T05:58:26.761367+00:00",
     "configuredFeeds": 126,
-    "acceptedFeeds": 87,
-    "failedFeeds": 39,
-    "uniqueApps": 1435,
+    "acceptedFeeds": 85,
+    "failedFeeds": 41,
+    "uniqueApps": 1348,
     "feeds": [
         {
             "name": "Akatsubaki Emu (official)",
@@ -19,8 +19,8 @@
             "url": "https://repository.apptesters.org",
             "status": "ok",
             "final_url": "https://repository.apptesters.org/",
-            "appCount": 10867,
-            "validApps": 10680,
+            "appCount": 10882,
+            "validApps": 10695,
             "rejectedApps": 187
         },
         {
@@ -35,11 +35,8 @@
         {
             "name": "Ittz_A7aa VIP",
             "url": "https://ittza7aa.com/repo.json",
-            "status": "ok",
-            "final_url": "https://ittza7aa.com/repo.json",
-            "appCount": 1794,
-            "validApps": 1417,
-            "rejectedApps": 377
+            "status": "failed",
+            "error": "HTTPError: 404 Client Error: Not Found for url: https://ittza7aa.com/repo.json"
         },
         {
             "name": "Quantum Source",
@@ -402,7 +399,7 @@
             "name": "AppyBois catalogue (candidate)",
             "url": "https://appybois.com/",
             "status": "failed",
-            "error": "ConnectTimeout: HTTPSConnectionPool(host='appybois.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='appybois.com', port=443) at 0x71de30f3ab40>, 'Connection to appybois.com timed out. (connect timeout=5)'))"
+            "error": "ConnectTimeout: HTTPSConnectionPool(host='appybois.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='appybois.com', port=443) at 0x7833ec715b80>, 'Connection to appybois.com timed out. (connect timeout=5)'))"
         },
         {
             "name": "SalupovTeam",
@@ -578,11 +575,8 @@
         {
             "name": "Polymorph Distribution",
             "url": "https://polymorph-distribution.netlify.app/source.json",
-            "status": "ok",
-            "final_url": "https://polymorph-distribution.netlify.app/source.json",
-            "appCount": 1,
-            "validApps": 1,
-            "rejectedApps": 0
+            "status": "failed",
+            "error": "ReadTimeout: HTTPSConnectionPool(host='polymorph-distribution.netlify.app', port=443): Read timed out. (read timeout=20)"
         },
         {
             "name": "Apollo",
@@ -835,8 +829,8 @@
             "url": "https://fastsign.dev/repo.lite.altstore.json",
             "status": "ok",
             "final_url": "https://fastsign.dev/repo.lite.altstore.json",
-            "appCount": 110,
-            "validApps": 110,
+            "appCount": 93,
+            "validApps": 93,
             "rejectedApps": 0
         },
         {
