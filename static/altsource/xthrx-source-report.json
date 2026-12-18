@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-18T05:26:57.172039+00:00",
+    "generatedAt": "2026-12-18T12:49:14.505116+00:00",
     "configuredFeeds": 126,
     "acceptedFeeds": 86,
     "failedFeeds": 40,
@@ -19,8 +19,8 @@
             "url": "https://repository.apptesters.org",
             "status": "ok",
             "final_url": "https://repository.apptesters.org/",
-            "appCount": 10955,
-            "validApps": 10767,
+            "appCount": 10960,
+            "validApps": 10772,
             "rejectedApps": 188
         },
         {
@@ -28,8 +28,8 @@
             "url": "https://ipa.cypwn.xyz/cypwn.json",
             "status": "ok",
             "final_url": "https://ipa.cypwn.xyz/cypwn.json",
-            "appCount": 210,
-            "validApps": 210,
+            "appCount": 209,
+            "validApps": 209,
             "rejectedApps": 0
         },
         {
@@ -399,7 +399,7 @@
             "name": "AppyBois catalogue (candidate)",
             "url": "https://appybois.com/",
             "status": "failed",
-            "error": "ConnectTimeout: HTTPSConnectionPool(host='appybois.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='appybois.com', port=443) at 0x7fc350c5c140>, 'Connection to appybois.com timed out. (connect timeout=5)'))"
+            "error": "ConnectTimeout: HTTPSConnectionPool(host='appybois.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='appybois.com', port=443) at 0x7fa6f0155c70>, 'Connection to appybois.com timed out. (connect timeout=5)'))"
         },
         {
             "name": "SalupovTeam",
@@ -480,7 +480,7 @@
             "name": "wxio PAL",
             "url": "https://apk.wxio.site/PALSource02.json",
             "status": "failed",
-            "error": "ValueError: HTML or empty response"
+            "error": "ConnectionError: HTTPSConnectionPool(host='apk.wxio.site', port=443): Max retries exceeded with url: /PALSource02.json (Caused by NameResolutionError(\"HTTPSConnection(host='apk.wxio.site', port=443): Failed to resolve 'apk.wxio.site' ([Errno -5] No address associated with hostname)\"))"
         },
         {
             "name": "AppTesters alternate",

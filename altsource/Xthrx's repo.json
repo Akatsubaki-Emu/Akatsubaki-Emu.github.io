@@ -31,6 +31,783 @@
             ]
         },
         {
+            "name": "Shapeyard",
+            "bundleIdentifier": "app.chudo",
+            "developerName": "Unknown Developer",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "versions": [
+                {
+                    "version": "5.35.9",
+                    "date": "2026-12-18",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Shapeyard_5.35.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 160822021
+                },
+                {
+                    "version": "5.35.8",
+                    "date": "2026-12-16",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Shapeyard_5.35.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 152812847
+                },
+                {
+                    "version": "5.35.5",
+                    "date": "2026-12-13",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Shapeyard_5.35.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 141998293
+                },
+                {
+                    "version": "5.35.4",
+                    "date": "2026-12-09",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/Shapeyard_5.35.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 134301185
+                },
+                {
+                    "version": "5.35.2",
+                    "date": "2026-12-04",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Shapeyard_5.35.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 98881547
+                },
+                {
+                    "version": "5.35",
+                    "date": "2026-12-01",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/Shapeyard_5.35_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 100005137
+                },
+                {
+                    "version": "5.34.4",
+                    "date": "2026-11-26",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/Shapeyard_5.34.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 86590596
+                },
+                {
+                    "version": "5.34.4",
+                    "date": "2026-11-26",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/26-11-2026/Shapeyard_5.34.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 86590596
+                },
+                {
+                    "version": "5.34.3",
+                    "date": "2026-11-24",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/Shapeyard_5.34.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 86577961
+                },
+                {
+                    "version": "5.34.3",
+                    "date": "2026-11-24",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/24-11-2026/Shapeyard_5.34.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 86577961
+                },
+                {
+                    "version": "5.34.2",
+                    "date": "2026-11-18",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-11-2026/Shapeyard_5.34.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 86547539
+                },
+                {
+                    "version": "5.34.2",
+                    "date": "2026-11-18",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/18-11-2026/Shapeyard_5.34.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 86547539
+                },
+                {
+                    "version": "5.34.1",
+                    "date": "2026-11-10",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-11-2026/Shapeyard_5.34.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 86543094
+                },
+                {
+                    "version": "5.34.1",
+                    "date": "2026-11-10",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/10-11-2026/Shapeyard_5.34.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 86543094
+                },
+                {
+                    "version": "5.34",
+                    "date": "2026-11-02",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-11-2026/Shapeyard_5.34_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 87725440
+                },
+                {
+                    "version": "5.34",
+                    "date": "2026-11-02",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/02-11-2026/Shapeyard_5.34_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 87725440
+                },
+                {
+                    "version": "5.33",
+                    "date": "2026-10-21",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Shapeyard_5.33_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 87722587
+                },
+                {
+                    "version": "5.33",
+                    "date": "2026-10-21",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Shapeyard_5.33_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 87722587
+                },
+                {
+                    "version": "5.32",
+                    "date": "2026-10-06",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-10-2026/Shapeyard_5.32_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 87718534
+                },
+                {
+                    "version": "5.32",
+                    "date": "2026-10-06",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/06-10-2026/Shapeyard_5.32_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 87718534
+                }
+            ],
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.chudo.png",
+            "xthrxSource": "AppTesters",
+            "xthrxSourceURL": "https://repository.apptesters.org/",
+            "xthrxSources": [
+                "AppTesters",
+                "ThuthuatJB"
+            ]
+        },
+        {
+            "name": "PUSH",
+            "bundleIdentifier": "com.ADPTVLTD.push",
+            "developerName": "Unknown Developer",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "versions": [
+                {
+                    "version": "4.4.1",
+                    "date": "2026-12-18",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/PUSH_4.4.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 92413866
+                },
+                {
+                    "version": "4.4.0",
+                    "date": "2026-12-10",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/PUSH_4.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 90400100
+                },
+                {
+                    "version": "4.3.4",
+                    "date": "2026-12-06",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/PUSH_4.3.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 88173126
+                },
+                {
+                    "version": "4.3.3",
+                    "date": "2026-12-04",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/PUSH_4.3.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 87859627
+                },
+                {
+                    "version": "4.3.1",
+                    "date": "2026-11-25",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-11-2026/PUSH_4.3.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 84090421
+                },
+                {
+                    "version": "4.3.1",
+                    "date": "2026-11-25",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/25-11-2026/PUSH_4.3.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 84090421
+                },
+                {
+                    "version": "4.3.0",
+                    "date": "2026-11-24",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/PUSH_4.3.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 84087728
+                },
+                {
+                    "version": "4.3.0",
+                    "date": "2026-11-24",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/24-11-2026/PUSH_4.3.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 84087728
+                },
+                {
+                    "version": "4.2.3",
+                    "date": "2026-11-16",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-11-2026/PUSH_4.2.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 83124838
+                },
+                {
+                    "version": "4.2.3",
+                    "date": "2026-11-16",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/16-11-2026/PUSH_4.2.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 83124838
+                },
+                {
+                    "version": "4.2.2",
+                    "date": "2026-11-09",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-11-2026/PUSH_4.2.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 83004421
+                },
+                {
+                    "version": "4.2.2",
+                    "date": "2026-11-09",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/09-11-2026/PUSH_4.2.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 83004421
+                },
+                {
+                    "version": "4.2.1",
+                    "date": "2026-11-04",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-11-2026/PUSH_4.2.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 82952603
+                },
+                {
+                    "version": "4.2.1",
+                    "date": "2026-11-04",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/04-11-2026/PUSH_4.2.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 82952603
+                },
+                {
+                    "version": "4.2",
+                    "date": "2026-11-02",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-11-2026/PUSH_4.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 82942900
+                },
+                {
+                    "version": "4.2",
+                    "date": "2026-11-02",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/02-11-2026/PUSH_4.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 82942900
+                },
+                {
+                    "version": "4.1.1",
+                    "date": "2026-10-28",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-10-2026/PUSH_4.1.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 79722830
+                },
+                {
+                    "version": "4.1.1",
+                    "date": "2026-10-28",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/28-10-2026/PUSH_4.1.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 79722830
+                },
+                {
+                    "version": "4.1.0",
+                    "date": "2026-10-21",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/PUSH_4.1.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 79547673
+                },
+                {
+                    "version": "4.1.0",
+                    "date": "2026-10-21",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/21-10-2026/PUSH_4.1.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 79547673
+                }
+            ],
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
+            "xthrxSource": "AppTesters",
+            "xthrxSourceURL": "https://repository.apptesters.org/",
+            "xthrxSources": [
+                "AppTesters",
+                "ThuthuatJB"
+            ]
+        },
+        {
+            "name": "Luminar",
+            "bundleIdentifier": "com.skylum.luminaripad",
+            "developerName": "Unknown Developer",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "versions": [
+                {
+                    "version": "5.0.1",
+                    "date": "2026-12-18",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Luminar_5.0.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 210710302
+                },
+                {
+                    "version": "5.0",
+                    "date": "2026-12-17",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Luminar_5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 210707442
+                },
+                {
+                    "version": "5.0",
+                    "date": "2026-12-17",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Luminar_5.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "@blatants | Luminar: Photo Editor&Enhancer \u2022 Bundle ID: com.skylum.luminaripad \u2022 Updated to: 5.0 \u2022 Minimum iOS: 17.0 \u2022 Patched \u2022 Modifier\u2026",
+                    "size": 210707442,
+                    "minOSVersion": "17.0"
+                },
+                {
+                    "version": "4.7.1",
+                    "date": "2026-12-08",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Luminar_4.7.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 416542254
+                },
+                {
+                    "version": "4.7",
+                    "date": "2026-12-04",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Luminar_4.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 408279348
+                },
+                {
+                    "version": "4.6.2",
+                    "date": "2026-11-20",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-11-2026/Luminar_4.6.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 401591853
+                },
+                {
+                    "version": "4.6.2",
+                    "date": "2026-11-20",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/20-11-2026/Luminar_4.6.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 401591853
+                },
+                {
+                    "version": "4.6.1",
+                    "date": "2026-11-15",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-11-2026/Luminar_4.6.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 573527132
+                },
+                {
+                    "version": "4.6.1",
+                    "date": "2026-11-15",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/15-11-2026/Luminar_4.6.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 573527132
+                },
+                {
+                    "version": "4.6",
+                    "date": "2026-11-09",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-11-2026/Luminar_4.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 573528057
+                },
+                {
+                    "version": "4.6",
+                    "date": "2026-11-09",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/09-11-2026/Luminar_4.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 573528057
+                },
+                {
+                    "version": "4.5.1",
+                    "date": "2026-10-22",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-10-2026/Luminar_4.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 572308581
+                },
+                {
+                    "version": "4.5.1",
+                    "date": "2026-10-22",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/22-10-2026/Luminar_4.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 572308581
+                },
+                {
+                    "version": "4.4.3",
+                    "date": "2026-10-06",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-10-2026/Luminar_4.4.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 557338864
+                },
+                {
+                    "version": "4.4.3",
+                    "date": "2026-10-06",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/06-10-2026/Luminar_4.4.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 557338864
+                },
+                {
+                    "version": "4.4.2",
+                    "date": "2026-09-29",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-09-2026/Luminar_4.4.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Pro",
+                    "size": 557419267
+                },
+                {
+                    "version": "4.4.2",
+                    "date": "2026-09-29",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/29-09-2026/Luminar_4.4.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Pro - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 557419267
+                },
+                {
+                    "version": "4.4.1",
+                    "date": "2026-09-23",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-09-2026/Luminar_4.4.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 557331806
+                },
+                {
+                    "version": "4.4.1",
+                    "date": "2026-09-23",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/23-09-2026/Luminar_4.4.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 557331806
+                },
+                {
+                    "version": "4.4",
+                    "date": "2026-09-17",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-09-2026/Luminar_4.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 555821712
+                }
+            ],
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.skylum.luminaripad.png",
+            "xthrxSource": "AppTesters",
+            "xthrxSourceURL": "https://repository.apptesters.org/",
+            "xthrxSources": [
+                "AppTesters",
+                "ThuthuatJB",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "Cleanup",
+            "bundleIdentifier": "com.codeway.cleanerplus",
+            "developerName": "Unknown Developer",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "versions": [
+                {
+                    "version": "6.30.0",
+                    "date": "2026-12-18",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Cleanup_6.30.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 77531491
+                },
+                {
+                    "version": "6.29.0",
+                    "date": "2026-12-16",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Cleanup_6.29.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 77384688
+                },
+                {
+                    "version": "6.28.0",
+                    "date": "2026-11-26",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/Cleanup_6.28.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 87429279
+                },
+                {
+                    "version": "6.27.0",
+                    "date": "2026-11-16",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-11-2026/Cleanup_6.27.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 84123677
+                },
+                {
+                    "version": "6.27.0",
+                    "date": "2026-11-16",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/16-11-2026/Cleanup_6.27.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 84123677
+                },
+                {
+                    "version": "6.26.0",
+                    "date": "2026-11-09",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-11-2026/Cleanup_6.26.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 84032360
+                },
+                {
+                    "version": "6.26.0",
+                    "date": "2026-11-09",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/09-11-2026/Cleanup_6.26.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 84032360
+                },
+                {
+                    "version": "6.25.1",
+                    "date": "2026-10-27",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-10-2026/Cleanup_6.25.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 85004770
+                },
+                {
+                    "version": "6.25.1",
+                    "date": "2026-10-27",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/27-10-2026/Cleanup_6.25.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 85004770
+                },
+                {
+                    "version": "6.25.0",
+                    "date": "2026-10-23",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-10-2026/Cleanup_6.25.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 84998604
+                },
+                {
+                    "version": "6.25.0",
+                    "date": "2026-10-23",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/23-10-2026/Cleanup_6.25.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 84998604
+                },
+                {
+                    "version": "6.24.0",
+                    "date": "2026-10-21",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Cleanup_6.24.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 84790626
+                },
+                {
+                    "version": "6.24.0",
+                    "date": "2026-10-21",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Cleanup_6.24.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 84790626
+                },
+                {
+                    "version": "6.23.0",
+                    "date": "2026-10-05",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-10-2026/Cleanup_6.23.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 84687132
+                },
+                {
+                    "version": "6.23.0",
+                    "date": "2026-10-05",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/05-10-2026/Cleanup_6.23.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 84687132
+                },
+                {
+                    "version": "6.22.0",
+                    "date": "2026-09-22",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-09-2026/Cleanup_6.22.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 89328864
+                },
+                {
+                    "version": "6.22.0",
+                    "date": "2026-09-22",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/22-09-2026/Cleanup_6.22.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 89328864
+                },
+                {
+                    "version": "6.21.0",
+                    "date": "2026-09-07",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-09-2026/Cleanup_6.21.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 83883165
+                },
+                {
+                    "version": "6.21.0",
+                    "date": "2026-09-07",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/07-09-2026/Cleanup_6.21.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 83883165
+                },
+                {
+                    "version": "6.20.0",
+                    "date": "2026-08-12",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-08-2026/Cleanup_6.20.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 117888991
+                }
+            ],
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png",
+            "xthrxSource": "AppTesters",
+            "xthrxSourceURL": "https://repository.apptesters.org/",
+            "xthrxSources": [
+                "AppTesters",
+                "ThuthuatJB"
+            ]
+        },
+        {
+            "name": "StressWatch",
+            "bundleIdentifier": "com.ideation.Stress",
+            "developerName": "Unknown Developer",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "versions": [
+                {
+                    "version": "3.4.12",
+                    "date": "2026-12-18",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/StressWatch_3.4.12_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 371996643
+                },
+                {
+                    "version": "3.4.11",
+                    "date": "2026-12-14",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/StressWatch_3.4.11_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 371350193
+                },
+                {
+                    "version": "3.4.10",
+                    "date": "2026-12-04",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/StressWatch_3.4.10_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 369719919
+                },
+                {
+                    "version": "3.4.9",
+                    "date": "2026-11-30",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/StressWatch_3.4.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 369716067
+                },
+                {
+                    "version": "3.4.8",
+                    "date": "2026-11-19",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-11-2026/StressWatch_3.4.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 359586856
+                },
+                {
+                    "version": "3.4.8",
+                    "date": "2026-11-19",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/19-11-2026/StressWatch_3.4.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 359586856
+                },
+                {
+                    "version": "3.4.7",
+                    "date": "2026-11-18",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-11-2026/StressWatch_3.4.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 359586915
+                },
+                {
+                    "version": "3.4.7",
+                    "date": "2026-11-18",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/18-11-2026/StressWatch_3.4.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 359586915
+                },
+                {
+                    "version": "3.4.6",
+                    "date": "2026-11-09",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-11-2026/StressWatch_3.4.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 359552938
+                },
+                {
+                    "version": "3.4.6",
+                    "date": "2026-11-09",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/09-11-2026/StressWatch_3.4.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 359552938
+                },
+                {
+                    "version": "3.4.5",
+                    "date": "2026-10-25",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-10-2026/StressWatch_3.4.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 354576598
+                },
+                {
+                    "version": "3.4.5",
+                    "date": "2026-10-25",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/25-10-2026/StressWatch_3.4.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 354576598
+                },
+                {
+                    "version": "3.4.4",
+                    "date": "2026-10-21",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/StressWatch_3.4.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 352967317
+                },
+                {
+                    "version": "3.4.3",
+                    "date": "2026-10-21",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/StressWatch_3.4.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 353454629
+                },
+                {
+                    "version": "3.4.4",
+                    "date": "2026-10-21",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/21-10-2026/StressWatch_3.4.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 352967317
+                },
+                {
+                    "version": "3.4.3",
+                    "date": "2026-10-21",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/21-10-2026/StressWatch_3.4.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 353454629
+                },
+                {
+                    "version": "3.4.1",
+                    "date": "2026-10-01",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-10-2026/StressWatch_3.4.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 354763091
+                },
+                {
+                    "version": "3.4.1",
+                    "date": "2026-10-01",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/01-10-2026/StressWatch_3.4.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 354763091
+                },
+                {
+                    "version": "3.4.0",
+                    "date": "2026-09-12",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-09-2026/StressWatch_3.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 353228694
+                },
+                {
+                    "version": "3.4.0",
+                    "date": "2026-09-12",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/12-09-2026/StressWatch_3.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 353228694
+                }
+            ],
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ideation.Stress.png",
+            "xthrxSource": "AppTesters",
+            "xthrxSourceURL": "https://repository.apptesters.org/",
+            "xthrxSources": [
+                "AppTesters",
+                "ThuthuatJB"
+            ]
+        },
+        {
             "name": "UnifiedDictionary",
             "bundleIdentifier": "com.bravolol.bravoLang.chineseDictionary",
             "developerName": "Unknown Developer",
@@ -3714,6 +4491,13 @@
                     "size": 270227779
                 },
                 {
+                    "version": "12.53",
+                    "date": "2026-12-17",
+                    "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.53.+.NFB.v7.5.0.ipa",
+                    "localizedDescription": "\u2022 X updated to v12.53\n\u2022 NFB updated to v7.5.0",
+                    "size": 307207635
+                },
+                {
                     "version": "12.52",
                     "date": "2026-12-15",
                     "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.52.+.NFB.v7.4.2.ipa",
@@ -3803,13 +4587,6 @@
                     "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/X.v12.40.+.NFB.v7.3.1.ipa",
                     "localizedDescription": "\u2022 X updated to v12.40\n\u2022 NFB updated to v7.3.1",
                     "size": 270815817
-                },
-                {
-                    "version": "12.38.1",
-                    "date": "2026-10-29",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-10-2026/X_12.38.1_NeoFreeBird_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with NeoFreeBird",
-                    "size": 273143491
                 }
             ],
             "iconURL": "https://raw.githubusercontent.com/NeoFreeBird/app/v7/resources/icon_rounded.png",
@@ -6374,163 +7151,6 @@
             ]
         },
         {
-            "name": "Luminar",
-            "bundleIdentifier": "com.skylum.luminaripad",
-            "developerName": "Unknown Developer",
-            "localizedDescription": "Injected with Subscription Unlocked",
-            "versions": [
-                {
-                    "version": "5.0",
-                    "date": "2026-12-17",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Luminar_5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 210707442
-                },
-                {
-                    "version": "5.0",
-                    "date": "2026-12-17",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/Luminar_5.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "@blatants | Luminar: Photo Editor&Enhancer \u2022 Bundle ID: com.skylum.luminaripad \u2022 Updated to: 5.0 \u2022 Minimum iOS: 17.0 \u2022 Patched \u2022 Modifier\u2026",
-                    "size": 210707442,
-                    "minOSVersion": "17.0"
-                },
-                {
-                    "version": "4.7.1",
-                    "date": "2026-12-08",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/08-12-2026/Luminar_4.7.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 416542254
-                },
-                {
-                    "version": "4.7",
-                    "date": "2026-12-04",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Luminar_4.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 408279348
-                },
-                {
-                    "version": "4.6.2",
-                    "date": "2026-11-20",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/20-11-2026/Luminar_4.6.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 401591853
-                },
-                {
-                    "version": "4.6.2",
-                    "date": "2026-11-20",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/20-11-2026/Luminar_4.6.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 401591853
-                },
-                {
-                    "version": "4.6.1",
-                    "date": "2026-11-15",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/15-11-2026/Luminar_4.6.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 573527132
-                },
-                {
-                    "version": "4.6.1",
-                    "date": "2026-11-15",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/15-11-2026/Luminar_4.6.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 573527132
-                },
-                {
-                    "version": "4.6",
-                    "date": "2026-11-09",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-11-2026/Luminar_4.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 573528057
-                },
-                {
-                    "version": "4.6",
-                    "date": "2026-11-09",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/09-11-2026/Luminar_4.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 573528057
-                },
-                {
-                    "version": "4.5.1",
-                    "date": "2026-10-22",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-10-2026/Luminar_4.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 572308581
-                },
-                {
-                    "version": "4.5.1",
-                    "date": "2026-10-22",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/22-10-2026/Luminar_4.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 572308581
-                },
-                {
-                    "version": "4.4.3",
-                    "date": "2026-10-06",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-10-2026/Luminar_4.4.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 557338864
-                },
-                {
-                    "version": "4.4.3",
-                    "date": "2026-10-06",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/06-10-2026/Luminar_4.4.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 557338864
-                },
-                {
-                    "version": "4.4.2",
-                    "date": "2026-09-29",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-09-2026/Luminar_4.4.2_Pro_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Pro",
-                    "size": 557419267
-                },
-                {
-                    "version": "4.4.2",
-                    "date": "2026-09-29",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/29-09-2026/Luminar_4.4.2_Pro_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Pro - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 557419267
-                },
-                {
-                    "version": "4.4.1",
-                    "date": "2026-09-23",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-09-2026/Luminar_4.4.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 557331806
-                },
-                {
-                    "version": "4.4.1",
-                    "date": "2026-09-23",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/23-09-2026/Luminar_4.4.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 557331806
-                },
-                {
-                    "version": "4.4",
-                    "date": "2026-09-17",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-09-2026/Luminar_4.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 555821712
-                },
-                {
-                    "version": "4.4",
-                    "date": "2026-09-17",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/17-09-2026/Luminar_4.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 555821712
-                }
-            ],
-            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.skylum.luminaripad.png",
-            "xthrxSource": "AppTesters",
-            "xthrxSourceURL": "https://repository.apptesters.org/",
-            "xthrxSources": [
-                "AppTesters",
-                "ThuthuatJB",
-                "FastSign AltStore lite"
-            ]
-        },
-        {
             "name": "SnoreLab",
             "bundleIdentifier": "com.revivasoftworks.Snore-Lab",
             "developerName": "Unknown Developer",
@@ -8084,161 +8704,6 @@
                 }
             ],
             "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.focos.png",
-            "xthrxSource": "AppTesters",
-            "xthrxSourceURL": "https://repository.apptesters.org/",
-            "xthrxSources": [
-                "AppTesters",
-                "ThuthuatJB"
-            ]
-        },
-        {
-            "name": "Shapeyard",
-            "bundleIdentifier": "app.chudo",
-            "developerName": "Unknown Developer",
-            "localizedDescription": "Injected with Subscription Unlocked",
-            "versions": [
-                {
-                    "version": "5.35.8",
-                    "date": "2026-12-16",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Shapeyard_5.35.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 152812847
-                },
-                {
-                    "version": "5.35.5",
-                    "date": "2026-12-13",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/13-12-2026/Shapeyard_5.35.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 141998293
-                },
-                {
-                    "version": "5.35.4",
-                    "date": "2026-12-09",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-12-2026/Shapeyard_5.35.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 134301185
-                },
-                {
-                    "version": "5.35.2",
-                    "date": "2026-12-04",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/Shapeyard_5.35.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 98881547
-                },
-                {
-                    "version": "5.35",
-                    "date": "2026-12-01",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-12-2026/Shapeyard_5.35_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 100005137
-                },
-                {
-                    "version": "5.34.4",
-                    "date": "2026-11-26",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/Shapeyard_5.34.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 86590596
-                },
-                {
-                    "version": "5.34.4",
-                    "date": "2026-11-26",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/26-11-2026/Shapeyard_5.34.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 86590596
-                },
-                {
-                    "version": "5.34.3",
-                    "date": "2026-11-24",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/Shapeyard_5.34.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 86577961
-                },
-                {
-                    "version": "5.34.3",
-                    "date": "2026-11-24",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/24-11-2026/Shapeyard_5.34.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 86577961
-                },
-                {
-                    "version": "5.34.2",
-                    "date": "2026-11-18",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-11-2026/Shapeyard_5.34.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 86547539
-                },
-                {
-                    "version": "5.34.2",
-                    "date": "2026-11-18",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/18-11-2026/Shapeyard_5.34.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 86547539
-                },
-                {
-                    "version": "5.34.1",
-                    "date": "2026-11-10",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-11-2026/Shapeyard_5.34.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 86543094
-                },
-                {
-                    "version": "5.34.1",
-                    "date": "2026-11-10",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/10-11-2026/Shapeyard_5.34.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 86543094
-                },
-                {
-                    "version": "5.34",
-                    "date": "2026-11-02",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-11-2026/Shapeyard_5.34_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 87725440
-                },
-                {
-                    "version": "5.34",
-                    "date": "2026-11-02",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/02-11-2026/Shapeyard_5.34_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 87725440
-                },
-                {
-                    "version": "5.33",
-                    "date": "2026-10-21",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Shapeyard_5.33_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 87722587
-                },
-                {
-                    "version": "5.33",
-                    "date": "2026-10-21",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Shapeyard_5.33_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 87722587
-                },
-                {
-                    "version": "5.32",
-                    "date": "2026-10-06",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-10-2026/Shapeyard_5.32_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 87718534
-                },
-                {
-                    "version": "5.32",
-                    "date": "2026-10-06",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/06-10-2026/Shapeyard_5.32_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 87718534
-                },
-                {
-                    "version": "5.31",
-                    "date": "2026-10-03",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/03-10-2026/Shapeyard_5.31_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 87613594
-                }
-            ],
-            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.chudo.png",
             "xthrxSource": "AppTesters",
             "xthrxSourceURL": "https://repository.apptesters.org/",
             "xthrxSources": [
@@ -9867,161 +10332,6 @@
                 }
             ],
             "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.gentler.activity.png",
-            "xthrxSource": "AppTesters",
-            "xthrxSourceURL": "https://repository.apptesters.org/",
-            "xthrxSources": [
-                "AppTesters",
-                "ThuthuatJB"
-            ]
-        },
-        {
-            "name": "Cleanup",
-            "bundleIdentifier": "com.codeway.cleanerplus",
-            "developerName": "Unknown Developer",
-            "localizedDescription": "Injected with Subscription Unlocked",
-            "versions": [
-                {
-                    "version": "6.29.0",
-                    "date": "2026-12-16",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-12-2026/Cleanup_6.29.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 77384688
-                },
-                {
-                    "version": "6.28.0",
-                    "date": "2026-11-26",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-11-2026/Cleanup_6.28.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 87429279
-                },
-                {
-                    "version": "6.27.0",
-                    "date": "2026-11-16",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-11-2026/Cleanup_6.27.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 84123677
-                },
-                {
-                    "version": "6.27.0",
-                    "date": "2026-11-16",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/16-11-2026/Cleanup_6.27.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 84123677
-                },
-                {
-                    "version": "6.26.0",
-                    "date": "2026-11-09",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-11-2026/Cleanup_6.26.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 84032360
-                },
-                {
-                    "version": "6.26.0",
-                    "date": "2026-11-09",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/09-11-2026/Cleanup_6.26.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 84032360
-                },
-                {
-                    "version": "6.25.1",
-                    "date": "2026-10-27",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-10-2026/Cleanup_6.25.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 85004770
-                },
-                {
-                    "version": "6.25.1",
-                    "date": "2026-10-27",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/27-10-2026/Cleanup_6.25.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 85004770
-                },
-                {
-                    "version": "6.25.0",
-                    "date": "2026-10-23",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/23-10-2026/Cleanup_6.25.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 84998604
-                },
-                {
-                    "version": "6.25.0",
-                    "date": "2026-10-23",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/23-10-2026/Cleanup_6.25.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 84998604
-                },
-                {
-                    "version": "6.24.0",
-                    "date": "2026-10-21",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Cleanup_6.24.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 84790626
-                },
-                {
-                    "version": "6.24.0",
-                    "date": "2026-10-21",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Cleanup_6.24.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 84790626
-                },
-                {
-                    "version": "6.23.0",
-                    "date": "2026-10-05",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-10-2026/Cleanup_6.23.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 84687132
-                },
-                {
-                    "version": "6.23.0",
-                    "date": "2026-10-05",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/05-10-2026/Cleanup_6.23.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 84687132
-                },
-                {
-                    "version": "6.22.0",
-                    "date": "2026-09-22",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/22-09-2026/Cleanup_6.22.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 89328864
-                },
-                {
-                    "version": "6.22.0",
-                    "date": "2026-09-22",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/22-09-2026/Cleanup_6.22.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 89328864
-                },
-                {
-                    "version": "6.21.0",
-                    "date": "2026-09-07",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-09-2026/Cleanup_6.21.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 83883165
-                },
-                {
-                    "version": "6.21.0",
-                    "date": "2026-09-07",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/07-09-2026/Cleanup_6.21.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 83883165
-                },
-                {
-                    "version": "6.20.0",
-                    "date": "2026-08-12",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-08-2026/Cleanup_6.20.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 117888991
-                },
-                {
-                    "version": "6.20.0",
-                    "date": "2026-08-12",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/12-08-2026/Cleanup_6.20.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 117888991
-                }
-            ],
-            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.codeway.cleanerplus.png",
             "xthrxSource": "AppTesters",
             "xthrxSourceURL": "https://repository.apptesters.org/",
             "xthrxSources": [
@@ -16075,161 +16385,6 @@
             ]
         },
         {
-            "name": "StressWatch",
-            "bundleIdentifier": "com.ideation.Stress",
-            "developerName": "Unknown Developer",
-            "localizedDescription": "Injected with Subscription Unlocked",
-            "versions": [
-                {
-                    "version": "3.4.11",
-                    "date": "2026-12-14",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/14-12-2026/StressWatch_3.4.11_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 371350193
-                },
-                {
-                    "version": "3.4.10",
-                    "date": "2026-12-04",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/StressWatch_3.4.10_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 369719919
-                },
-                {
-                    "version": "3.4.9",
-                    "date": "2026-11-30",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/30-11-2026/StressWatch_3.4.9_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 369716067
-                },
-                {
-                    "version": "3.4.8",
-                    "date": "2026-11-19",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/19-11-2026/StressWatch_3.4.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 359586856
-                },
-                {
-                    "version": "3.4.8",
-                    "date": "2026-11-19",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/19-11-2026/StressWatch_3.4.8_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 359586856
-                },
-                {
-                    "version": "3.4.7",
-                    "date": "2026-11-18",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-11-2026/StressWatch_3.4.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 359586915
-                },
-                {
-                    "version": "3.4.7",
-                    "date": "2026-11-18",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/18-11-2026/StressWatch_3.4.7_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 359586915
-                },
-                {
-                    "version": "3.4.6",
-                    "date": "2026-11-09",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-11-2026/StressWatch_3.4.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 359552938
-                },
-                {
-                    "version": "3.4.6",
-                    "date": "2026-11-09",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/09-11-2026/StressWatch_3.4.6_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 359552938
-                },
-                {
-                    "version": "3.4.5",
-                    "date": "2026-10-25",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-10-2026/StressWatch_3.4.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 354576598
-                },
-                {
-                    "version": "3.4.5",
-                    "date": "2026-10-25",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/25-10-2026/StressWatch_3.4.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 354576598
-                },
-                {
-                    "version": "3.4.4",
-                    "date": "2026-10-21",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/StressWatch_3.4.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 352967317
-                },
-                {
-                    "version": "3.4.3",
-                    "date": "2026-10-21",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/StressWatch_3.4.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 353454629
-                },
-                {
-                    "version": "3.4.4",
-                    "date": "2026-10-21",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/21-10-2026/StressWatch_3.4.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 352967317
-                },
-                {
-                    "version": "3.4.3",
-                    "date": "2026-10-21",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/21-10-2026/StressWatch_3.4.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 353454629
-                },
-                {
-                    "version": "3.4.1",
-                    "date": "2026-10-01",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/01-10-2026/StressWatch_3.4.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 354763091
-                },
-                {
-                    "version": "3.4.1",
-                    "date": "2026-10-01",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/01-10-2026/StressWatch_3.4.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 354763091
-                },
-                {
-                    "version": "3.4.0",
-                    "date": "2026-09-12",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-09-2026/StressWatch_3.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 353228694
-                },
-                {
-                    "version": "3.4.0",
-                    "date": "2026-09-12",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/12-09-2026/StressWatch_3.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 353228694
-                },
-                {
-                    "version": "3.3.4",
-                    "date": "2026-09-02",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-09-2026/StressWatch_3.3.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 262647835
-                }
-            ],
-            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ideation.Stress.png",
-            "xthrxSource": "AppTesters",
-            "xthrxSourceURL": "https://repository.apptesters.org/",
-            "xthrxSources": [
-                "AppTesters",
-                "ThuthuatJB"
-            ]
-        },
-        {
             "name": "CollaNote",
             "bundleIdentifier": "net.quochuywdm.collanote496",
             "developerName": "Unknown Developer",
@@ -21474,161 +21629,6 @@
                 }
             ],
             "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.LEMO.LemoFM.png",
-            "xthrxSource": "AppTesters",
-            "xthrxSourceURL": "https://repository.apptesters.org/",
-            "xthrxSources": [
-                "AppTesters",
-                "ThuthuatJB"
-            ]
-        },
-        {
-            "name": "PUSH",
-            "bundleIdentifier": "com.ADPTVLTD.push",
-            "developerName": "Unknown Developer",
-            "localizedDescription": "Injected with Subscription Unlocked",
-            "versions": [
-                {
-                    "version": "4.4.0",
-                    "date": "2026-12-10",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/10-12-2026/PUSH_4.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 90400100
-                },
-                {
-                    "version": "4.3.4",
-                    "date": "2026-12-06",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/PUSH_4.3.4_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 88173126
-                },
-                {
-                    "version": "4.3.3",
-                    "date": "2026-12-04",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-12-2026/PUSH_4.3.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 87859627
-                },
-                {
-                    "version": "4.3.1",
-                    "date": "2026-11-25",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-11-2026/PUSH_4.3.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 84090421
-                },
-                {
-                    "version": "4.3.1",
-                    "date": "2026-11-25",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/25-11-2026/PUSH_4.3.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 84090421
-                },
-                {
-                    "version": "4.3.0",
-                    "date": "2026-11-24",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/PUSH_4.3.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 84087728
-                },
-                {
-                    "version": "4.3.0",
-                    "date": "2026-11-24",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/24-11-2026/PUSH_4.3.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 84087728
-                },
-                {
-                    "version": "4.2.3",
-                    "date": "2026-11-16",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-11-2026/PUSH_4.2.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 83124838
-                },
-                {
-                    "version": "4.2.3",
-                    "date": "2026-11-16",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/16-11-2026/PUSH_4.2.3_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 83124838
-                },
-                {
-                    "version": "4.2.2",
-                    "date": "2026-11-09",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/09-11-2026/PUSH_4.2.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 83004421
-                },
-                {
-                    "version": "4.2.2",
-                    "date": "2026-11-09",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/09-11-2026/PUSH_4.2.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 83004421
-                },
-                {
-                    "version": "4.2.1",
-                    "date": "2026-11-04",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/04-11-2026/PUSH_4.2.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 82952603
-                },
-                {
-                    "version": "4.2.1",
-                    "date": "2026-11-04",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/04-11-2026/PUSH_4.2.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 82952603
-                },
-                {
-                    "version": "4.2",
-                    "date": "2026-11-02",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/02-11-2026/PUSH_4.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 82942900
-                },
-                {
-                    "version": "4.2",
-                    "date": "2026-11-02",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/02-11-2026/PUSH_4.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 82942900
-                },
-                {
-                    "version": "4.1.1",
-                    "date": "2026-10-28",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-10-2026/PUSH_4.1.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 79722830
-                },
-                {
-                    "version": "4.1.1",
-                    "date": "2026-10-28",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/28-10-2026/PUSH_4.1.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 79722830
-                },
-                {
-                    "version": "4.1.0",
-                    "date": "2026-10-21",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/PUSH_4.1.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 79547673
-                },
-                {
-                    "version": "4.1.0",
-                    "date": "2026-10-21",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/21-10-2026/PUSH_4.1.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 79547673
-                },
-                {
-                    "version": "4.0.5",
-                    "date": "2026-10-05",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/05-10-2026/PUSH_4.0.5_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 77901863
-                }
-            ],
-            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.ADPTVLTD.push.png",
             "xthrxSource": "AppTesters",
             "xthrxSourceURL": "https://repository.apptesters.org/",
             "xthrxSources": [
@@ -27985,6 +27985,13 @@
                     "minOSVersion": "15.1"
                 },
                 {
+                    "version": "591.0.0",
+                    "date": "2026-12-17",
+                    "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v591.0.0.+.iQFace.v1.2.ipa",
+                    "localizedDescription": "\u2022 Facebook updated to v591.0.0",
+                    "size": 269009155
+                },
+                {
                     "version": "590.1.0",
                     "date": "2026-12-10",
                     "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Facebook.v590.1.0.+.iQFace.v1.2.ipa",
@@ -28102,13 +28109,6 @@
                     "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/22-07-2026/Facebook_570.0.0_Premium_%40thisismanpreets_apptesters.org.ipa",
                     "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Premium - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
                     "size": 198238456
-                },
-                {
-                    "version": "563.0.0",
-                    "date": "2026-05-28",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/28-05-2026/Facebook_563.0.0_Premium_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Premium",
-                    "size": 188549431
                 }
             ],
             "iconURL": "https://fastsign.dev/tg-icon/ipavault/1950.png",
@@ -75090,13 +75090,6 @@
                 },
                 {
                     "version": "2.0.7",
-                    "date": "2026-08-28",
-                    "downloadURL": "https://ipa.cypwn.xyz/ipas/Stremio-2.0.7.ipa",
-                    "localizedDescription": "",
-                    "size": 79974891
-                },
-                {
-                    "version": "2.0.7",
                     "date": "2026-08-24",
                     "downloadURL": "https://dl.strem.io/apple/2.0.7b22/ios/stremio_iOS.ipa",
                     "localizedDescription": "feat: add download Live Activities on iOS 16.2 and later\nfeat: add in-app storage management for reviewing and clearing cached data\nfeat: add subtitle Live Sync for quickly correcting subtitle timing\nfeat: scroll to the top when the active tab is tapped again\nfeat: add gradient fade edges to the profile picker\nfix: correct toast positioning\nfix: refresh content correctly after selecting a profile\nfix: prevent Discover crashes and resolve the \u201cSee All\u201d loading race condition\nfix: prevent downloads from becoming stuck in a frozen state\nfix: resume interrupted downloads when selecting \u201cRetry\u201d\nfix: open the offline copy when a downloaded video URL is selected\nfix: warn when hardware decoding is unavailable and software decoding is used\nfix: correct subtitle offset behavior\nfix: detect external displays when the app initially launches\nfix: hide video content from app-switcher snapshots\nfix: make play and pause respond immediately when the controls are hidden\nfix: improve KSPlayer playback of high-bitrate content\n\n### About Live Activities\n\nDownload Live Activities require iOS 16.2 or later. Due to iOS background-execution restrictions, live progress reporting may pause around 30 seconds after the app enters the background. The download will continue, and the Live Activity will update when it completes or fails.\n\nA future update is planned to support background torrent downloading on iOS 26 and later. On older iOS versions, opening a video in Picture in Picture can keep the app running while a download continues.",
@@ -75155,6 +75148,15 @@
                     "size": 73987005,
                     "buildVersion": "20",
                     "minOSVersion": "15.0"
+                },
+                {
+                    "version": "2.0.4",
+                    "date": "2026-07-10",
+                    "downloadURL": "https://dl.strem.io/apple/2.0.4b19/ios/stremio_iOS.ipa",
+                    "localizedDescription": "Stremio 2.0.4 (build 19).",
+                    "size": 76237174,
+                    "buildVersion": "19",
+                    "minOSVersion": "13.0"
                 }
             ],
             "tintColor": "#7055D9",
@@ -87893,9 +87895,9 @@
                     "version": "3.4.0",
                     "date": "2026-12-18",
                     "downloadURL": "https://github.com/Provenance-Emu/Provenance/releases/download/alpha/Provenance-iOS-NoExtensions.ipa",
-                    "localizedDescription": "Alpha build e976e9f \u00b7 2026-12-18\n\nChanges in this build:\n\u2022 feat(remote-library): open content-server libraries like the local library on iOS and Mac (#4051)\n\u2022 [Agent] fix(testflight): let Mac testers install iOS builds (#4048)\n\u2022 PVJIT: detect macOS and enable JIT from entitlements (#4049)\n\u2022 chore(changelog): absorb 1 pending fragment(s) (#4047)\n\u2022 Name iFly and iCube in Plus wording only once each app is live (#4045)\n\u2022 chore(changelog): absorb 1 pending fragment(s) (#4046)\n\u2022 Say that one Provenance Plus purchase unlocks Provenance, iFly and iCube (#4044)\n\nInstalls alongside the stable app. Built automatically from develop \u2014 expect rough edges.",
-                    "size": 798197838,
-                    "buildVersion": "11680",
+                    "localizedDescription": "Alpha build a6edee2 \u00b7 2026-12-18\n\nChanges in this build:\n\u2022 feat(mac): menu-bar item, ask on first close, Open Recent (#4050)\n\u2022 chore(changelog): absorb 1 pending fragment(s) (#4053)\n\nInstalls alongside the stable app. Built automatically from develop \u2014 expect rough edges.",
+                    "size": 798120722,
+                    "buildVersion": "11682",
                     "minOSVersion": "17.0"
                 }
             ],
@@ -87914,6 +87916,24 @@
             "developerName": "Provenance Emu",
             "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n\u2022 Full Dreamcast emulation\n\u2022 Controller support (MFi, PlayStation, Xbox)\n\u2022 Save states and real-time saves\n\u2022 High-resolution rendering\n\u2022 Fast-forward and slow motion\n\u2022 Customizable controls\n\u2022 Game library management\n\u2022 And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.",
             "versions": [
+                {
+                    "version": "1.0.0+1797567068",
+                    "date": "2026-12-18",
+                    "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797567068/iFly-1.0.0-1797567068.ipa",
+                    "localizedDescription": "iFly 1.0.0 (build 1797567068) for iOS",
+                    "size": 111260659,
+                    "buildVersion": "1797567068",
+                    "minOSVersion": "17.0"
+                },
+                {
+                    "version": "1.0.0+1797564007",
+                    "date": "2026-12-18",
+                    "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1797564007/iFly-1.0.0-1797564007.ipa",
+                    "localizedDescription": "iFly 1.0.0 (build 1797564007) for iOS",
+                    "size": 111260637,
+                    "buildVersion": "1797564007",
+                    "minOSVersion": "17.0"
+                },
                 {
                     "version": "1.0.0+1797495084",
                     "date": "2026-12-17",
@@ -88075,24 +88095,6 @@
                     "size": 111302232,
                     "buildVersion": "1796616329",
                     "minOSVersion": "17.0"
-                },
-                {
-                    "version": "1.0.0+1796593523",
-                    "date": "2026-12-06",
-                    "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796593523/iFly-1.0.0-1796593523.ipa",
-                    "localizedDescription": "iFly 1.0.0 (build 1796593523) for iOS",
-                    "size": 111305259,
-                    "buildVersion": "1796593523",
-                    "minOSVersion": "17.0"
-                },
-                {
-                    "version": "1.0.0+1796546314",
-                    "date": "2026-12-06",
-                    "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1796546314/iFly-1.0.0-1796546314.ipa",
-                    "localizedDescription": "iFly 1.0.0 (build 1796546314) for iOS",
-                    "size": 111294545,
-                    "buildVersion": "1796546314",
-                    "minOSVersion": "17.0"
                 }
             ],
             "subtitle": "Dreamcast Emulator for iOS & tvOS",
@@ -88113,11 +88115,11 @@
             "versions": [
                 {
                     "version": "1.0.0",
-                    "date": "2026-12-18T04:51:41.425Z",
-                    "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1358.ipa",
+                    "date": "2026-12-18T06:23:57.105Z",
+                    "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1368.ipa",
                     "localizedDescription": "Rolling CI alpha from GitHub Releases. Unsigned; replaced on every successful default-branch or develop build.",
-                    "size": 146130011,
-                    "buildVersion": "1358",
+                    "size": 146155370,
+                    "buildVersion": "1368",
                     "minOSVersion": "17.0"
                 },
                 {
@@ -91523,6 +91525,24 @@
             "developerName": "Volksverpetzer",
             "localizedDescription": "Alles an einem Ort: Mit dieser App kannst du den ganzen Volksverpetzer Content sehen - ganz ohne einen Account bei all den Social-Media-Plattformen zu brauchen. Kostenlos und ohne Werbung! Nicht nur unsere Analysen und Faktenchecks, sondern auch alle Sharepics, Videos und auch Memes.\n\nWas davon in deinem Feed auftaucht, kannst du dar\u00fcber hinaus flexibel bequem selbst einstellen. Du findest unsere Memes cringe? Weg damit! Du m\u00f6chtest nur Memes? Okay, g\u00f6nn dir! \n\nDas Beste: du kannst au\u00dferdem gezielt alle g\u00e4ngigen Faktencheck-Seiten  durchsuchen und uns Fakes melden, falls sie noch nicht bearbeitet wurden!\n\nFakes gehen viral, weil sie sich perfekt an die Algorithmen anpassen k\u00f6nnen -  sie m\u00fcssen schlie\u00dflich nicht darauf achten, korrekt zu sein. Faktenchecks und Gegennarrative k\u00f6nnen da nicht mithalten. Volksverpetzer versucht seit Jahren mit Emotionen, Unterhaltung, Clickbait und rei\u00dferischen Titeln, den Algorithmus auszutricksen, um auch Faktenchecks Reichweite zu geben. Doch mit dieser App k\u00f6nnen wir den Plattformen etwas Macht nehmen, zu bestimmen, was wir zu sehen bekommen. Du musst nicht mehr hoffen, dass du, obwohl du uns auf Twitter, Instagram, Facebook oder sonst wo folgst, einer der wenigen bist, denen auch unsere Beitr\u00e4ge angezeigt werden.\n\nUnd durch deinen Beitrag beim Teilen der Inhalte, Weitererz\u00e4hlen der Fakten und Studien, k\u00f6nnen wir vielleicht wirklich f\u00fcr Aufkl\u00e4rung sorgen und zumindest etwas der Macht der milliardenschweren Plattformen (und ihrer Besitzer) und der gro\u00dfen Medienverlage entgegensetzen. \n\nUnd nat\u00fcrlich auch: Du verpasst keine unserer aufw\u00e4ndigen Recherchen - und kannst dir sogar Push-Benachrichtigungen f\u00fcr Faktenchecks einstellen. Damit die Fakten zur Gegenrede in Social Media so schnell wie m\u00f6glich verbreitet werden k\u00f6nnen.\n\nUns ist auch Datenschutz und deine digitale Privatsph\u00e4re wichtig, deswegen wird in der App auf Google Analytics & Co verzichtet und k\u00f6nnen euch nat\u00fcrlich nicht tracken. Und sie wird in Zukunft auch OpenSource werden, weil wir - wie auch bei unseren Recherchen - nichts zu verbergen haben. \n\nWie schon erw\u00e4hnt, ist die Volksverpetzer-App wie unser gesamter Content f\u00fcr alle komplett kostenlos. Die Fake News sind gratis, da darf die Aufkl\u00e4rung nicht hinter einer Paywall sein. Damit kannst du dich direkt im Kampf gegen Desinformation, Demokratiefeindlichkeit und Hass beteiligen - und kannst dich oder andere informieren - und auch einfach unterhalten, denn bei uns gibt es nicht nur trockene Analysen, sondern alles wie immer auch interessant gestaltet. Denn wenn Fake News eines sind, dann nicht langweilig. Die Faktenchecks d\u00fcrfen da nicht hinterherhinken. \n\nDamit kannst du ab jetzt Faktenchecks, Memes und Sharepics bequem aus der App teilen - damit wir den Algorithmen die Macht \u00fcber unseren politischen Diskurs nehmen. Danke dir!\n\nDas Volksverpetzer-Team",
             "versions": [
+                {
+                    "version": "308",
+                    "date": "2026-12-01T11:44:22+01:00",
+                    "downloadURL": "https://vvpapps.b-cdn.net/c6b1ef4e-b07f-4da2-ae03-0d37911d86fe/manifest.json",
+                    "localizedDescription": "Alles an einem Ort: Mit dieser App kannst du den ganzen Volksverpetzer Content sehen - ganz ohne einen Account bei all den Social-Media-Plattformen zu brauchen. Kostenlos und ohne Werbung! Nicht nur unsere Analysen und Faktenchecks, sondern auch alle Sharepics, Videos und auch Memes.\n\nWas davon in deinem Feed auftaucht, kannst du dar\u00fcber hinaus flexibel bequem selbst einstellen. Du findest unsere Memes cringe? Weg damit! Du m\u00f6chtest nur Memes? Okay, g\u00f6nn dir! \n\nDas Beste: du kannst au\u00dferdem gezielt alle g\u00e4ngigen Faktencheck-Seiten  durchsuchen und uns Fakes melden, falls sie noch nicht bearbeitet wurden!\n\nFakes gehen viral, weil sie sich perfekt an die Algorithmen anpassen k\u00f6nnen -  sie m\u00fcssen schlie\u00dflich nicht darauf achten, korrekt zu sein. Faktenchecks und Gegennarrative k\u00f6nnen da nicht mithalten. Volksverpetzer versucht seit Jahren mit Emotionen, Unterhaltung, Clickbait und rei\u00dferischen Titeln, den Algorithmus auszutricksen, um auch Faktenchecks Reichweite zu geben. Doch mit dieser App k\u00f6nnen wir den Plattformen etwas Macht nehmen, zu bestimmen, was wir zu sehen bekommen. Du musst nicht mehr hoffen, dass du, obwohl du uns auf Twitter, Instagram, Facebook oder sonst wo folgst, einer der wenigen bist, denen auch unsere Beitr\u00e4ge angezeigt werden.\n\nUnd durch deinen Beitrag beim Teilen der Inhalte, Weitererz\u00e4hlen der Fakten und Studien, k\u00f6nnen wir vielleicht wirklich f\u00fcr Aufkl\u00e4rung sorgen und zumindest etwas der Macht der milliardenschweren Plattformen (und ihrer Besitzer) und der gro\u00dfen Medienverlage entgegensetzen. \n\nUnd nat\u00fcrlich auch: Du verpasst keine unserer aufw\u00e4ndigen Recherchen - und kannst dir sogar Push-Benachrichtigungen f\u00fcr Faktenchecks einstellen. Damit die Fakten zur Gegenrede in Social Media so schnell wie m\u00f6glich verbreitet werden k\u00f6nnen.\n\nUns ist auch Datenschutz und deine digitale Privatsph\u00e4re wichtig, deswegen wird in der App auf Google Analytics & Co verzichtet und k\u00f6nnen euch nat\u00fcrlich nicht tracken. Und sie wird in Zukunft auch OpenSource werden, weil wir - wie auch bei unseren Recherchen - nichts zu verbergen haben. \n\nWie schon erw\u00e4hnt, ist die Volksverpetzer-App wie unser gesamter Content f\u00fcr alle komplett kostenlos. Die Fake News sind gratis, da darf die Aufkl\u00e4rung nicht hinter einer Paywall sein. Damit kannst du dich direkt im Kampf gegen Desinformation, Demokratiefeindlichkeit und Hass beteiligen - und kannst dich oder andere informieren - und auch einfach unterhalten, denn bei uns gibt es nicht nur trockene Analysen, sondern alles wie immer auch interessant gestaltet. Denn wenn Fake News eines sind, dann nicht langweilig. Die Faktenchecks d\u00fcrfen da nicht hinterherhinken. \n\nDamit kannst du ab jetzt Faktenchecks, Memes und Sharepics bequem aus der App teilen - damit wir den Algorithmen die Macht \u00fcber unseren politischen Diskurs nehmen. Danke dir!\n\nDas Volksverpetzer-Team",
+                    "size": 362530346,
+                    "buildVersion": "308",
+                    "minOSVersion": "15.1"
+                },
+                {
+                    "version": "303",
+                    "date": "2026-11-19T12:44:49+01:00",
+                    "downloadURL": "https://vvpapps.b-cdn.net/41db0bdd-f7cf-4556-b095-cb7082bd50a8/manifest.json",
+                    "localizedDescription": "Alles an einem Ort: Mit dieser App kannst du den ganzen Volksverpetzer Content sehen - ganz ohne einen Account bei all den Social-Media-Plattformen zu brauchen. Kostenlos und ohne Werbung! Nicht nur unsere Analysen und Faktenchecks, sondern auch alle Sharepics, Videos und auch Memes.\n\nWas davon in deinem Feed auftaucht, kannst du dar\u00fcber hinaus flexibel bequem selbst einstellen. Du findest unsere Memes cringe? Weg damit! Du m\u00f6chtest nur Memes? Okay, g\u00f6nn dir! \n\nDas Beste: du kannst au\u00dferdem gezielt alle g\u00e4ngigen Faktencheck-Seiten  durchsuchen und uns Fakes melden, falls sie noch nicht bearbeitet wurden!\n\nFakes gehen viral, weil sie sich perfekt an die Algorithmen anpassen k\u00f6nnen -  sie m\u00fcssen schlie\u00dflich nicht darauf achten, korrekt zu sein. Faktenchecks und Gegennarrative k\u00f6nnen da nicht mithalten. Volksverpetzer versucht seit Jahren mit Emotionen, Unterhaltung, Clickbait und rei\u00dferischen Titeln, den Algorithmus auszutricksen, um auch Faktenchecks Reichweite zu geben. Doch mit dieser App k\u00f6nnen wir den Plattformen etwas Macht nehmen, zu bestimmen, was wir zu sehen bekommen. Du musst nicht mehr hoffen, dass du, obwohl du uns auf Twitter, Instagram, Facebook oder sonst wo folgst, einer der wenigen bist, denen auch unsere Beitr\u00e4ge angezeigt werden.\n\nUnd durch deinen Beitrag beim Teilen der Inhalte, Weitererz\u00e4hlen der Fakten und Studien, k\u00f6nnen wir vielleicht wirklich f\u00fcr Aufkl\u00e4rung sorgen und zumindest etwas der Macht der milliardenschweren Plattformen (und ihrer Besitzer) und der gro\u00dfen Medienverlage entgegensetzen. \n\nUnd nat\u00fcrlich auch: Du verpasst keine unserer aufw\u00e4ndigen Recherchen - und kannst dir sogar Push-Benachrichtigungen f\u00fcr Faktenchecks einstellen. Damit die Fakten zur Gegenrede in Social Media so schnell wie m\u00f6glich verbreitet werden k\u00f6nnen.\n\nUns ist auch Datenschutz und deine digitale Privatsph\u00e4re wichtig, deswegen wird in der App auf Google Analytics & Co verzichtet und k\u00f6nnen euch nat\u00fcrlich nicht tracken. Und sie wird in Zukunft auch OpenSource werden, weil wir - wie auch bei unseren Recherchen - nichts zu verbergen haben. \n\nWie schon erw\u00e4hnt, ist die Volksverpetzer-App wie unser gesamter Content f\u00fcr alle komplett kostenlos. Die Fake News sind gratis, da darf die Aufkl\u00e4rung nicht hinter einer Paywall sein. Damit kannst du dich direkt im Kampf gegen Desinformation, Demokratiefeindlichkeit und Hass beteiligen - und kannst dich oder andere informieren - und auch einfach unterhalten, denn bei uns gibt es nicht nur trockene Analysen, sondern alles wie immer auch interessant gestaltet. Denn wenn Fake News eines sind, dann nicht langweilig. Die Faktenchecks d\u00fcrfen da nicht hinterherhinken. \n\nDamit kannst du ab jetzt Faktenchecks, Memes und Sharepics bequem aus der App teilen - damit wir den Algorithmen die Macht \u00fcber unseren politischen Diskurs nehmen. Danke dir!\n\nDas Volksverpetzer-Team",
+                    "size": 322398231,
+                    "buildVersion": "303",
+                    "minOSVersion": "15.1"
+                },
                 {
                     "version": "266",
                     "date": "2026-07-24T14:04:17+02:00",
@@ -97259,16 +97279,16 @@
             "name": "AppTesters",
             "url": "https://repository.apptesters.org/",
             "status": "ok",
-            "appCount": 10955,
-            "validApps": 10767,
+            "appCount": 10960,
+            "validApps": 10772,
             "rejectedApps": 188
         },
         {
             "name": "CyPwn",
             "url": "https://ipa.cypwn.xyz/cypwn.json",
             "status": "ok",
-            "appCount": 210,
-            "validApps": 210,
+            "appCount": 209,
+            "validApps": 209,
             "rejectedApps": 0
         },
         {
