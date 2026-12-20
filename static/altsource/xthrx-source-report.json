@@ -1,9 +1,9 @@
 {
-    "generatedAt": "2026-12-19T05:15:53.641536+00:00",
+    "generatedAt": "2026-12-20T05:04:51.094423+00:00",
     "configuredFeeds": 126,
-    "acceptedFeeds": 86,
-    "failedFeeds": 40,
-    "uniqueApps": 1360,
+    "acceptedFeeds": 87,
+    "failedFeeds": 39,
+    "uniqueApps": 3278,
     "feeds": [
         {
             "name": "Akatsubaki Emu (official)",
@@ -19,8 +19,8 @@
             "url": "https://repository.apptesters.org",
             "status": "ok",
             "final_url": "https://repository.apptesters.org/",
-            "appCount": 10976,
-            "validApps": 10788,
+            "appCount": 10980,
+            "validApps": 10792,
             "rejectedApps": 188
         },
         {
@@ -235,8 +235,8 @@
             "url": "https://provenance-emu.com/apps.json",
             "status": "ok",
             "final_url": "https://provenance-emu.com/apps.json",
-            "appCount": 4,
-            "validApps": 4,
+            "appCount": 2,
+            "validApps": 2,
             "rejectedApps": 0
         },
         {
@@ -399,7 +399,7 @@
             "name": "AppyBois catalogue (candidate)",
             "url": "https://appybois.com/",
             "status": "failed",
-            "error": "ConnectTimeout: HTTPSConnectionPool(host='appybois.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='appybois.com', port=443) at 0x7f41849535c0>, 'Connection to appybois.com timed out. (connect timeout=5)'))"
+            "error": "ConnectTimeout: HTTPSConnectionPool(host='appybois.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='appybois.com', port=443) at 0x7fb7a046bbf0>, 'Connection to appybois.com timed out. (connect timeout=5)'))"
         },
         {
             "name": "SalupovTeam",
@@ -480,7 +480,7 @@
             "name": "wxio PAL",
             "url": "https://apk.wxio.site/PALSource02.json",
             "status": "failed",
-            "error": "ConnectionError: HTTPSConnectionPool(host='apk.wxio.site', port=443): Max retries exceeded with url: /PALSource02.json (Caused by NameResolutionError(\"HTTPSConnection(host='apk.wxio.site', port=443): Failed to resolve 'apk.wxio.site' ([Errno -3] Temporary failure in name resolution)\"))"
+            "error": "ValueError: HTML or empty response"
         },
         {
             "name": "AppTesters alternate",
@@ -824,16 +824,19 @@
         {
             "name": "FastSign full catalogue",
             "url": "https://fastsign.dev/repo.json",
-            "status": "failed",
-            "error": "ValueError: Response exceeds 25 MiB limit"
+            "status": "ok",
+            "final_url": "https://fastsign.dev/repo.json",
+            "appCount": 15928,
+            "validApps": 15928,
+            "rejectedApps": 0
         },
         {
             "name": "FastSign AltStore lite",
             "url": "https://fastsign.dev/repo.lite.altstore.json",
             "status": "ok",
             "final_url": "https://fastsign.dev/repo.lite.altstore.json",
-            "appCount": 106,
-            "validApps": 106,
+            "appCount": 114,
+            "validApps": 114,
             "rejectedApps": 0
         },
         {
