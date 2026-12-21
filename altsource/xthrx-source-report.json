@@ -1,9 +1,9 @@
 {
-    "generatedAt": "2026-12-20T21:38:44.520369+00:00",
+    "generatedAt": "2026-12-21T05:43:15.907734+00:00",
     "configuredFeeds": 126,
     "acceptedFeeds": 87,
     "failedFeeds": 39,
-    "uniqueApps": 3385,
+    "uniqueApps": 3386,
     "feeds": [
         {
             "name": "Akatsubaki Emu (official)",
@@ -19,9 +19,9 @@
             "url": "https://repository.apptesters.org",
             "status": "ok",
             "final_url": "https://repository.apptesters.org/",
-            "appCount": 10989,
-            "validApps": 10801,
-            "rejectedApps": 188
+            "appCount": 10997,
+            "validApps": 10808,
+            "rejectedApps": 189
         },
         {
             "name": "CyPwn",
@@ -235,8 +235,8 @@
             "url": "https://provenance-emu.com/apps.json",
             "status": "ok",
             "final_url": "https://provenance-emu.com/apps.json",
-            "appCount": 2,
-            "validApps": 2,
+            "appCount": 3,
+            "validApps": 3,
             "rejectedApps": 0
         },
         {
@@ -399,7 +399,7 @@
             "name": "AppyBois catalogue (candidate)",
             "url": "https://appybois.com/",
             "status": "failed",
-            "error": "ConnectTimeout: HTTPSConnectionPool(host='appybois.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='appybois.com', port=443) at 0x7f1524a67440>, 'Connection to appybois.com timed out. (connect timeout=5)'))"
+            "error": "ConnectTimeout: HTTPSConnectionPool(host='appybois.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='appybois.com', port=443) at 0x7f4524119100>, 'Connection to appybois.com timed out. (connect timeout=5)'))"
         },
         {
             "name": "SalupovTeam",
@@ -826,8 +826,8 @@
             "url": "https://fastsign.dev/repo.json",
             "status": "ok",
             "final_url": "https://fastsign.dev/repo.json",
-            "appCount": 16067,
-            "validApps": 16067,
+            "appCount": 16084,
+            "validApps": 16084,
             "rejectedApps": 0
         },
         {
@@ -835,8 +835,8 @@
             "url": "https://fastsign.dev/repo.lite.altstore.json",
             "status": "ok",
             "final_url": "https://fastsign.dev/repo.lite.altstore.json",
-            "appCount": 101,
-            "validApps": 101,
+            "appCount": 100,
+            "validApps": 100,
             "rejectedApps": 0
         },
         {
