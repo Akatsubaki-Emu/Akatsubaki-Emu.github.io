@@ -1,5 +1,5 @@
 {
-    "generatedAt": "2026-12-23T13:52:33.740918+00:00",
+    "generatedAt": "2026-12-23T22:58:51.401275+00:00",
     "configuredFeeds": 126,
     "acceptedFeeds": 87,
     "failedFeeds": 39,
@@ -19,8 +19,8 @@
             "url": "https://repository.apptesters.org",
             "status": "ok",
             "final_url": "https://repository.apptesters.org/",
-            "appCount": 11057,
-            "validApps": 10868,
+            "appCount": 11058,
+            "validApps": 10869,
             "rejectedApps": 189
         },
         {
@@ -399,7 +399,7 @@
             "name": "AppyBois catalogue (candidate)",
             "url": "https://appybois.com/",
             "status": "failed",
-            "error": "ConnectTimeout: HTTPSConnectionPool(host='appybois.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='appybois.com', port=443) at 0x7f8ba5c1eb10>, 'Connection to appybois.com timed out. (connect timeout=5)'))"
+            "error": "ConnectTimeout: HTTPSConnectionPool(host='appybois.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='appybois.com', port=443) at 0x7fa32810d550>, 'Connection to appybois.com timed out. (connect timeout=5)'))"
         },
         {
             "name": "SalupovTeam",
@@ -561,7 +561,7 @@
             "name": "PeopleDrop",
             "url": "https://peopledrop.app/apps.json",
             "status": "failed",
-            "error": "HTTPError: 404 Client Error: Not Found for url: https://peopledrop.app/apps.json"
+            "error": "HTTPError: 521 Server Error: <none> for url: https://peopledrop.app/apps.json"
         },
         {
             "name": "PokeMMO",
@@ -826,8 +826,8 @@
             "url": "https://fastsign.dev/repo.json",
             "status": "ok",
             "final_url": "https://fastsign.dev/repo.json",
-            "appCount": 16452,
-            "validApps": 16452,
+            "appCount": 16473,
+            "validApps": 16473,
             "rejectedApps": 0
         },
         {
@@ -835,8 +835,8 @@
             "url": "https://fastsign.dev/repo.lite.altstore.json",
             "status": "ok",
             "final_url": "https://fastsign.dev/repo.lite.altstore.json",
-            "appCount": 94,
-            "validApps": 94,
+            "appCount": 86,
+            "validApps": 86,
             "rejectedApps": 0
         },
         {
