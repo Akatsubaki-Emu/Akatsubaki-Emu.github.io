@@ -1,9 +1,9 @@
 {
-    "generatedAt": "2026-12-24T13:56:02.983431+00:00",
+    "generatedAt": "2026-12-25T06:03:45.180405+00:00",
     "configuredFeeds": 126,
     "acceptedFeeds": 87,
     "failedFeeds": 39,
-    "uniqueApps": 3603,
+    "uniqueApps": 3605,
     "feeds": [
         {
             "name": "Akatsubaki Emu (official)",
@@ -19,8 +19,8 @@
             "url": "https://repository.apptesters.org",
             "status": "ok",
             "final_url": "https://repository.apptesters.org/",
-            "appCount": 11070,
-            "validApps": 10881,
+            "appCount": 11072,
+            "validApps": 10883,
             "rejectedApps": 189
         },
         {
@@ -399,7 +399,7 @@
             "name": "AppyBois catalogue (candidate)",
             "url": "https://appybois.com/",
             "status": "failed",
-            "error": "ConnectTimeout: HTTPSConnectionPool(host='appybois.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='appybois.com', port=443) at 0x7f2e8470cbc0>, 'Connection to appybois.com timed out. (connect timeout=5)'))"
+            "error": "ConnectTimeout: HTTPSConnectionPool(host='appybois.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='appybois.com', port=443) at 0x7fbe7210af60>, 'Connection to appybois.com timed out. (connect timeout=5)'))"
         },
         {
             "name": "SalupovTeam",
@@ -691,9 +691,9 @@
             "url": "https://ipa.thuthuatjb.com/repo",
             "status": "ok",
             "final_url": "https://ipa.thuthuatjb.com/repo/",
-            "appCount": 10495,
-            "validApps": 10477,
-            "rejectedApps": 18
+            "appCount": 11108,
+            "validApps": 11079,
+            "rejectedApps": 29
         },
         {
             "name": "SideStore official",
@@ -826,8 +826,8 @@
             "url": "https://fastsign.dev/repo.json",
             "status": "ok",
             "final_url": "https://fastsign.dev/repo.json",
-            "appCount": 16501,
-            "validApps": 16501,
+            "appCount": 16508,
+            "validApps": 16508,
             "rejectedApps": 0
         },
         {
@@ -835,8 +835,8 @@
             "url": "https://fastsign.dev/repo.lite.altstore.json",
             "status": "ok",
             "final_url": "https://fastsign.dev/repo.lite.altstore.json",
-            "appCount": 97,
-            "validApps": 97,
+            "appCount": 94,
+            "validApps": 94,
             "rejectedApps": 0
         },
         {
@@ -852,7 +852,7 @@
             "name": "AppMarket",
             "url": "https://appmarket.tech/altstore.json",
             "status": "failed",
-            "error": "ConnectTimeout: HTTPSConnectionPool(host='appmarket.tech', port=443): Max retries exceeded with url: /altstore.json (Caused by ConnectTimeoutError(<HTTPSConnection(host='appmarket.tech', port=443) at 0x7f2e8479e9c0>, 'Connection to appmarket.tech timed out. (connect timeout=5)'))"
+            "error": "SSLError: HTTPSConnectionPool(host='appmarket.tech', port=443): Max retries exceeded with url: /altstore.json (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'appmarket.tech'. (_ssl.c:1011)\")))"
         },
         {
             "name": "Artemis",
