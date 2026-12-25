@@ -31,6 +31,325 @@
             ]
         },
         {
+            "name": "Overdrop",
+            "bundleIdentifier": "com.weather.overdrop",
+            "developerName": "Unknown Developer",
+            "localizedDescription": "Injected with Pro",
+            "versions": [
+                {
+                    "version": "2.6.3",
+                    "date": "2026-12-26",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/26-12-2026/Overdrop_2.6.3_Pro_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Pro",
+                    "size": 238772003
+                },
+                {
+                    "version": "2.6.0",
+                    "date": "2026-12-18",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Overdrop_2.6.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Pro",
+                    "size": 237709804
+                },
+                {
+                    "version": "2.6.0",
+                    "date": "2026-12-18",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Overdrop_2.6.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Pro - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 237709804
+                },
+                {
+                    "version": "2.6.0",
+                    "date": "2026-12-18",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Overdrop_2.6.0_Pro_@thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Overdrop is a weather app that combines daily forecasts, storm alerts, and home screen widgets in one place. This build comes with Pro features\u2026",
+                    "size": 237709804,
+                    "minOSVersion": "16.6"
+                },
+                {
+                    "version": "2.5.2",
+                    "date": "2026-12-12",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Overdrop_2.5.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Pro",
+                    "size": 237658104
+                },
+                {
+                    "version": "2.5.2",
+                    "date": "2026-12-12",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Overdrop_2.5.2_Pro_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Pro - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 237658104
+                },
+                {
+                    "version": "2.5.2",
+                    "date": "2026-12-12",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Overdrop_2.5.2_Pro_@thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Overdrop is a weather app that combines daily forecasts, storm alerts, and home screen widgets in one place. This build comes with Pro features\u2026",
+                    "size": 237658104,
+                    "minOSVersion": "16.6"
+                },
+                {
+                    "version": "2.5.1",
+                    "date": "2026-12-07",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Overdrop_2.5.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Pro",
+                    "size": 237656451
+                },
+                {
+                    "version": "2.5.1",
+                    "date": "2026-12-07",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Overdrop_2.5.1_Pro_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Pro - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 237656451
+                },
+                {
+                    "version": "2.5.1",
+                    "date": "2026-12-07",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Overdrop_2.5.1_Pro_@thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Overdrop is a weather app that combines daily forecasts, storm alerts, and home screen widgets in one place. This build comes with Pro features\u2026",
+                    "size": 237656451,
+                    "minOSVersion": "16.6"
+                },
+                {
+                    "version": "2.5.0",
+                    "date": "2026-12-06",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.5.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Pro",
+                    "size": 237656422
+                },
+                {
+                    "version": "2.4.0",
+                    "date": "2026-12-06",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.4.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Pro",
+                    "size": 232721505
+                },
+                {
+                    "version": "2.5.0",
+                    "date": "2026-12-06",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.5.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Pro - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 237656422
+                },
+                {
+                    "version": "2.4.0",
+                    "date": "2026-12-06",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.4.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Pro - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 232721505
+                },
+                {
+                    "version": "2.5.0",
+                    "date": "2026-12-06",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.5.0_Pro_@thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Overdrop is a weather app that combines daily forecasts, storm alerts, and home screen widgets in one place. This build comes with Pro features\u2026",
+                    "size": 237656422,
+                    "minOSVersion": "16.6"
+                },
+                {
+                    "version": "2.4.0",
+                    "date": "2026-12-06",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.4.0_Pro_@thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Overdrop is a weather app that combines daily forecasts, storm alerts, and home screen widgets in one place. This build comes with Pro features\u2026",
+                    "size": 232721505,
+                    "minOSVersion": "16.6"
+                },
+                {
+                    "version": "2.3.0",
+                    "date": "2026-06-27",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-06-2026/Overdrop_2.3.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Pro",
+                    "size": 222534887
+                },
+                {
+                    "version": "2.3.0",
+                    "date": "2026-06-27",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/27-06-2026/Overdrop_2.3.0_Pro_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Pro - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 222534887
+                },
+                {
+                    "version": "2.3.0",
+                    "date": "2026-06-26",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-06-2026/Overdrop_2.3.0_Pro_@thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Overdrop is a weather app that combines daily forecasts, storm alerts, and home screen widgets in one place. This build comes with Pro features\u2026",
+                    "size": 222534887,
+                    "minOSVersion": "16.6"
+                }
+            ],
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png",
+            "xthrxSource": "AppTesters",
+            "xthrxSourceURL": "https://repository.apptesters.org/",
+            "xthrxSources": [
+                "AppTesters",
+                "ThuthuatJB",
+                "FastSign full catalogue"
+            ]
+        },
+        {
+            "name": "Uplens",
+            "bundleIdentifier": "app.uplens",
+            "developerName": "Unknown Developer",
+            "localizedDescription": "Injected with Subscription Unlocked",
+            "versions": [
+                {
+                    "version": "4.5.2",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/Uplens_4.5.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 179615533
+                },
+                {
+                    "version": "4.5.2",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/25-12-2026/Uplens_4.5.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Uplens is an AI photo and video editing app that turns your clips and pictures into polished visual stories. This build unlocks the full\u2026",
+                    "size": 179615533,
+                    "minOSVersion": "16.0"
+                },
+                {
+                    "version": "4.5.1",
+                    "date": "2026-12-12",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Uplens_4.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 179510135
+                },
+                {
+                    "version": "4.5.1",
+                    "date": "2026-12-12",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Uplens_4.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 179510135
+                },
+                {
+                    "version": "4.5.1",
+                    "date": "2026-12-12",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Uplens_4.5.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Uplens is an AI photo and video editing app that turns your clips and pictures into polished visual stories. This build unlocks the full\u2026",
+                    "size": 179510135,
+                    "minOSVersion": "16.0"
+                },
+                {
+                    "version": "4.5.0",
+                    "date": "2026-11-24",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/Uplens_4.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 179513406
+                },
+                {
+                    "version": "4.5.0",
+                    "date": "2026-11-24",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/24-11-2026/Uplens_4.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 179513406
+                },
+                {
+                    "version": "4.5.0",
+                    "date": "2026-11-24",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/Uplens_4.5.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Uplens is an AI photo and video editing app that turns your clips and pictures into polished visual stories. This build unlocks the full\u2026",
+                    "size": 179513406,
+                    "minOSVersion": "16.0"
+                },
+                {
+                    "version": "4.4.0",
+                    "date": "2026-10-31",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-10-2026/Uplens_4.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 178715846
+                },
+                {
+                    "version": "4.4.0",
+                    "date": "2026-10-31",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/31-10-2026/Uplens_4.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 178715846
+                },
+                {
+                    "version": "4.4.0",
+                    "date": "2026-10-31",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-10-2026/Uplens_4.4.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Uplens is an AI photo and video editing app that turns your clips and pictures into polished visual stories. This build unlocks the full\u2026",
+                    "size": 178715846,
+                    "minOSVersion": "15.0"
+                },
+                {
+                    "version": "4.3.2",
+                    "date": "2026-10-21",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Uplens_4.3.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 177563121
+                },
+                {
+                    "version": "4.3.2",
+                    "date": "2026-10-21",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Uplens_4.3.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 177563121
+                },
+                {
+                    "version": "4.3.2",
+                    "date": "2026-10-21",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Uplens_4.3.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Uplens is an AI photo and video editing app that turns your clips and pictures into polished visual stories. This build unlocks the full\u2026",
+                    "size": 177563121,
+                    "minOSVersion": "15.0"
+                },
+                {
+                    "version": "4.3.1",
+                    "date": "2026-09-29",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-09-2026/Uplens_4.3.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 178022338
+                },
+                {
+                    "version": "4.3.1",
+                    "date": "2026-09-29",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/29-09-2026/Uplens_4.3.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 178022338
+                },
+                {
+                    "version": "4.3.1",
+                    "date": "2026-09-29",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-09-2026/Uplens_4.3.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Uplens is an AI photo and video editing app that turns your clips and pictures into polished visual stories. This build unlocks the full\u2026",
+                    "size": 178022338,
+                    "minOSVersion": "15.0"
+                },
+                {
+                    "version": "4.3.0",
+                    "date": "2026-09-16",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-09-2026/Uplens_4.3.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Injected with Subscription Unlocked",
+                    "size": 177461996
+                },
+                {
+                    "version": "4.3.0",
+                    "date": "2026-09-16",
+                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/16-09-2026/Uplens_4.3.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
+                    "size": 177461996
+                },
+                {
+                    "version": "4.3.0",
+                    "date": "2026-09-16",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-09-2026/Uplens_4.3.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "Uplens is an AI photo and video editing app that turns your clips and pictures into polished visual stories. This build unlocks the full\u2026",
+                    "size": 177461996,
+                    "minOSVersion": "15.0"
+                }
+            ],
+            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.uplens.png",
+            "xthrxSource": "AppTesters",
+            "xthrxSourceURL": "https://repository.apptesters.org/",
+            "xthrxSources": [
+                "AppTesters",
+                "ThuthuatJB",
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
             "name": "Wallcraft",
             "bundleIdentifier": "com.wallpaperscraft.wallpapers",
             "developerName": "Unknown Developer",
@@ -16321,154 +16640,6 @@
             ]
         },
         {
-            "name": "Overdrop",
-            "bundleIdentifier": "com.weather.overdrop",
-            "developerName": "Unknown Developer",
-            "localizedDescription": "Injected with Pro",
-            "versions": [
-                {
-                    "version": "2.6.0",
-                    "date": "2026-12-18",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Overdrop_2.6.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Pro",
-                    "size": 237709804
-                },
-                {
-                    "version": "2.6.0",
-                    "date": "2026-12-18",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Overdrop_2.6.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Pro - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 237709804
-                },
-                {
-                    "version": "2.6.0",
-                    "date": "2026-12-18",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/18-12-2026/Overdrop_2.6.0_Pro_@thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Overdrop is a weather app that combines daily forecasts, storm alerts, and home screen widgets in one place. This build comes with Pro features\u2026",
-                    "size": 237709804,
-                    "minOSVersion": "16.6"
-                },
-                {
-                    "version": "2.5.2",
-                    "date": "2026-12-12",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Overdrop_2.5.2_Pro_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Pro",
-                    "size": 237658104
-                },
-                {
-                    "version": "2.5.2",
-                    "date": "2026-12-12",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Overdrop_2.5.2_Pro_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Pro - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 237658104
-                },
-                {
-                    "version": "2.5.2",
-                    "date": "2026-12-12",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Overdrop_2.5.2_Pro_@thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Overdrop is a weather app that combines daily forecasts, storm alerts, and home screen widgets in one place. This build comes with Pro features\u2026",
-                    "size": 237658104,
-                    "minOSVersion": "16.6"
-                },
-                {
-                    "version": "2.5.1",
-                    "date": "2026-12-07",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Overdrop_2.5.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Pro",
-                    "size": 237656451
-                },
-                {
-                    "version": "2.5.1",
-                    "date": "2026-12-07",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Overdrop_2.5.1_Pro_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Pro - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 237656451
-                },
-                {
-                    "version": "2.5.1",
-                    "date": "2026-12-07",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/07-12-2026/Overdrop_2.5.1_Pro_@thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Overdrop is a weather app that combines daily forecasts, storm alerts, and home screen widgets in one place. This build comes with Pro features\u2026",
-                    "size": 237656451,
-                    "minOSVersion": "16.6"
-                },
-                {
-                    "version": "2.5.0",
-                    "date": "2026-12-06",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.5.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Pro",
-                    "size": 237656422
-                },
-                {
-                    "version": "2.4.0",
-                    "date": "2026-12-06",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.4.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Pro",
-                    "size": 232721505
-                },
-                {
-                    "version": "2.5.0",
-                    "date": "2026-12-06",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.5.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Pro - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 237656422
-                },
-                {
-                    "version": "2.4.0",
-                    "date": "2026-12-06",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.4.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Pro - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 232721505
-                },
-                {
-                    "version": "2.5.0",
-                    "date": "2026-12-06",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.5.0_Pro_@thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Overdrop is a weather app that combines daily forecasts, storm alerts, and home screen widgets in one place. This build comes with Pro features\u2026",
-                    "size": 237656422,
-                    "minOSVersion": "16.6"
-                },
-                {
-                    "version": "2.4.0",
-                    "date": "2026-12-06",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/06-12-2026/Overdrop_2.4.0_Pro_@thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Overdrop is a weather app that combines daily forecasts, storm alerts, and home screen widgets in one place. This build comes with Pro features\u2026",
-                    "size": 232721505,
-                    "minOSVersion": "16.6"
-                },
-                {
-                    "version": "2.3.0",
-                    "date": "2026-06-27",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-06-2026/Overdrop_2.3.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Pro",
-                    "size": 222534887
-                },
-                {
-                    "version": "2.3.0",
-                    "date": "2026-06-27",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/27-06-2026/Overdrop_2.3.0_Pro_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Pro - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 222534887
-                },
-                {
-                    "version": "2.3.0",
-                    "date": "2026-06-26",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/27-06-2026/Overdrop_2.3.0_Pro_@thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Overdrop is a weather app that combines daily forecasts, storm alerts, and home screen widgets in one place. This build comes with Pro features\u2026",
-                    "size": 222534887,
-                    "minOSVersion": "16.6"
-                }
-            ],
-            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.weather.overdrop.png",
-            "xthrxSource": "AppTesters",
-            "xthrxSourceURL": "https://repository.apptesters.org/",
-            "xthrxSources": [
-                "AppTesters",
-                "ThuthuatJB",
-                "FastSign full catalogue"
-            ]
-        },
-        {
             "name": "FilmicPro",
             "bundleIdentifier": "com.cinegenix.filmic.pro",
             "developerName": "Unknown Developer",
@@ -17335,30 +17506,6 @@
                     "minOSVersion": "15.4"
                 },
                 {
-                    "version": "12.55-1d9fb8",
-                    "date": "2026-12-23",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2123-X%2012.55%20NFB+TWI%207.5.0%20%5B@ipavault%5D.ipa",
-                    "localizedDescription": "NFB+TWI 7.5.0\nA modified build of X that bundles BHTwitter for ad removal, video downloads, Twitter Blue features, themes and custom tab bar options. To reach the\u2026",
-                    "size": 303359810,
-                    "minOSVersion": "15.4"
-                },
-                {
-                    "version": "12.55-9e2396",
-                    "date": "2026-12-23",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2124-Twitter%2012.55%20NFB%207.5.0%20%5B@ipavault%5D.ipa",
-                    "localizedDescription": "NFB 7.5.0\nA modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features\u2026",
-                    "size": 332307439,
-                    "minOSVersion": "15.4"
-                },
-                {
-                    "version": "12.55-063906",
-                    "date": "2026-12-23",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2125-Twitter%2012.55%20NFB+TWI%207.5.0%20%5B@ipavault%5D.ipa",
-                    "localizedDescription": "NFB+TWI 7.5.0\nA modified build of X that bundles BHTwitter for ad removal, video downloads, Twitter Blue features, themes and custom tab bar options. To reach the\u2026",
-                    "size": 330296642,
-                    "minOSVersion": "15.4"
-                },
-                {
                     "version": "12.52",
                     "date": "2026-12-17",
                     "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-12-2026/X_12.52_NeoFreeBird_%40thisismanpreets_apptesters.org.ipa",
@@ -17402,6 +17549,30 @@
                     "localizedDescription": "This X build bundles BHTwitter and TWIGalaxy for video and image downloads, ad removal, Twitter Blue features, themes, and confirmation prompts\u2026",
                     "size": 305978832,
                     "minOSVersion": "15.4"
+                },
+                {
+                    "version": "12.53",
+                    "date": "2026-12-17",
+                    "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v6.12.0/NeoFreeBird-sideloaded-Twitter_6.12.0_12.53.ipa",
+                    "localizedDescription": "A modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features\u2026",
+                    "size": 307178053,
+                    "minOSVersion": "15.4"
+                },
+                {
+                    "version": "12.53",
+                    "date": "2026-12-17",
+                    "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-Twitter_7.5.0_12.53.ipa",
+                    "localizedDescription": "A modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features\u2026",
+                    "size": 307207635,
+                    "minOSVersion": "15.4"
+                },
+                {
+                    "version": "12.52",
+                    "date": "2026-12-16",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/scholars-lounge/92006-Twitter_12.52-NeoFreeBird_7.4.2.ipa",
+                    "localizedDescription": "A modified X (Twitter) build that restores classic Twitter branding and adds BHTwitter extras like video downloads, ad removal, premium features\u2026",
+                    "size": 297118204,
+                    "minOSVersion": "15.4"
                 }
             ],
             "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bf/46/c4/bf46c48e-94bb-c30d-601f-d73ed5a70689/ProductionAppIcon-0-0-1x_U007emarketing-0-8-0-0-0-85-220.png/512x512bb.jpg",
@@ -17420,8 +17591,7 @@
                 "AltStoreRus",
                 "ThuthuatJB",
                 "Owo Network",
-                "FastSign full catalogue",
-                "FastSign AltStore lite"
+                "FastSign full catalogue"
             ],
             "subtitle": "An new tweak for X!",
             "tintColor": "030303",
@@ -26335,168 +26505,6 @@
                 }
             ],
             "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/com.leapingcoyote.rungo.png",
-            "xthrxSource": "AppTesters",
-            "xthrxSourceURL": "https://repository.apptesters.org/",
-            "xthrxSources": [
-                "AppTesters",
-                "ThuthuatJB",
-                "FastSign full catalogue"
-            ]
-        },
-        {
-            "name": "Uplens",
-            "bundleIdentifier": "app.uplens",
-            "developerName": "Unknown Developer",
-            "localizedDescription": "Injected with Subscription Unlocked",
-            "versions": [
-                {
-                    "version": "4.5.1",
-                    "date": "2026-12-12",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Uplens_4.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 179510135
-                },
-                {
-                    "version": "4.5.1",
-                    "date": "2026-12-12",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Uplens_4.5.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 179510135
-                },
-                {
-                    "version": "4.5.1",
-                    "date": "2026-12-12",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/12-12-2026/Uplens_4.5.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Uplens is an AI photo and video editing app that turns your clips and pictures into polished visual stories. This build unlocks the full\u2026",
-                    "size": 179510135,
-                    "minOSVersion": "16.0"
-                },
-                {
-                    "version": "4.5.0",
-                    "date": "2026-11-24",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/Uplens_4.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 179513406
-                },
-                {
-                    "version": "4.5.0",
-                    "date": "2026-11-24",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/24-11-2026/Uplens_4.5.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 179513406
-                },
-                {
-                    "version": "4.5.0",
-                    "date": "2026-11-24",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-11-2026/Uplens_4.5.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Uplens is an AI photo and video editing app that turns your clips and pictures into polished visual stories. This build unlocks the full\u2026",
-                    "size": 179513406,
-                    "minOSVersion": "16.0"
-                },
-                {
-                    "version": "4.4.0",
-                    "date": "2026-10-31",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-10-2026/Uplens_4.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 178715846
-                },
-                {
-                    "version": "4.4.0",
-                    "date": "2026-10-31",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/31-10-2026/Uplens_4.4.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 178715846
-                },
-                {
-                    "version": "4.4.0",
-                    "date": "2026-10-31",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/31-10-2026/Uplens_4.4.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Uplens is an AI photo and video editing app that turns your clips and pictures into polished visual stories. This build unlocks the full\u2026",
-                    "size": 178715846,
-                    "minOSVersion": "15.0"
-                },
-                {
-                    "version": "4.3.2",
-                    "date": "2026-10-21",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Uplens_4.3.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 177563121
-                },
-                {
-                    "version": "4.3.2",
-                    "date": "2026-10-21",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Uplens_4.3.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 177563121
-                },
-                {
-                    "version": "4.3.2",
-                    "date": "2026-10-21",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/21-10-2026/Uplens_4.3.2_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Uplens is an AI photo and video editing app that turns your clips and pictures into polished visual stories. This build unlocks the full\u2026",
-                    "size": 177563121,
-                    "minOSVersion": "15.0"
-                },
-                {
-                    "version": "4.3.1",
-                    "date": "2026-09-29",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-09-2026/Uplens_4.3.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 178022338
-                },
-                {
-                    "version": "4.3.1",
-                    "date": "2026-09-29",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/29-09-2026/Uplens_4.3.1_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 178022338
-                },
-                {
-                    "version": "4.3.1",
-                    "date": "2026-09-29",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/29-09-2026/Uplens_4.3.1_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Uplens is an AI photo and video editing app that turns your clips and pictures into polished visual stories. This build unlocks the full\u2026",
-                    "size": 178022338,
-                    "minOSVersion": "15.0"
-                },
-                {
-                    "version": "4.3.0",
-                    "date": "2026-09-16",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-09-2026/Uplens_4.3.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 177461996
-                },
-                {
-                    "version": "4.3.0",
-                    "date": "2026-09-16",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/16-09-2026/Uplens_4.3.0_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 177461996
-                },
-                {
-                    "version": "4.3.0",
-                    "date": "2026-09-16",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/16-09-2026/Uplens_4.3.0_Subscription_Unlocked_@thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Uplens is an AI photo and video editing app that turns your clips and pictures into polished visual stories. This build unlocks the full\u2026",
-                    "size": 177461996,
-                    "minOSVersion": "15.0"
-                },
-                {
-                    "version": "4.2.2",
-                    "date": "2026-08-17",
-                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/17-08-2026/Uplens_4.2.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Injected with Subscription Unlocked",
-                    "size": 182880536
-                },
-                {
-                    "version": "4.2.2",
-                    "date": "2026-08-17",
-                    "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/17-08-2026/Uplens_4.2.2_Subscription_Unlocked_%40thisismanpreets_apptesters.org.ipa",
-                    "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: Subscription m\u1edf kho\u00e1  - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
-                    "size": 182880536
-                }
-            ],
-            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/app.uplens.png",
             "xthrxSource": "AppTesters",
             "xthrxSourceURL": "https://repository.apptesters.org/",
             "xthrxSources": [
@@ -38908,11 +38916,11 @@
                     "minOSVersion": "15.0"
                 },
                 {
-                    "version": "460.0.0-29be1c",
-                    "date": "2026-12-23",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2114-Sparkle%201.7.0%20%28IG%20460.0.0%29%20%5B@ipavault%5D.ipa",
-                    "localizedDescription": "Sparkle 1.7.0\nInstagram with Sparkle adds photo, video and audio downloads, custom app icons and fonts, plus ad and suggested content hiding. Needs a paid\u2026",
-                    "size": 415207853,
+                    "version": "460.0.0",
+                    "date": "2026-12-22",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2084-RyukGram%202.1.0%20%28IG%20460.0.0%29%20%5B@ipavault%5D.ipa",
+                    "localizedDescription": "RyukGram enhances Instagram with HD downloads for posts, reels and stories, ad and suggested content blocking, feed filters, a grid feed, anonymous\u2026",
+                    "size": 415325674,
                     "minOSVersion": "15.0"
                 }
             ],
@@ -39998,14 +40006,6 @@
                     "minOSVersion": "15.0"
                 },
                 {
-                    "version": "48.3.0-e65d4d",
-                    "date": "2026-12-23",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2100-TikTok%2048.3.0%20%28NXTikTok%201.5%29%20%5B@ipavault%5D.ipa",
-                    "localizedDescription": "NXTikTok 1.5\nA modified TikTok build with NXTikTok, which adds an in-app NX settings panel and an OpenInTikTok Safari extension. To reach the settings, open your\u2026",
-                    "size": 604029516,
-                    "minOSVersion": "15.0"
-                },
-                {
                     "version": "48.3.0",
                     "date": "2026-12-22",
                     "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2075-TikTok%2048.3.0%20%28RXTikTok%202.1.1%29%20%5B@ipavault%5D.ipa",
@@ -40133,6 +40133,14 @@
                     "downloadURL": "https://proxy-files.thuthuatjb.com/apps?=apptesters-org/AppTesters_Repo/releases/download/24-10-2026/TikTok_47.4.0_ASJTikTok_%40thisismanpreets_apptesters.org.ipa",
                     "localizedDescription": "Ch\u1ee9c n\u0103ng \u0111\u00e3 th\u00eam: ASJTikTok - IPA \u0111\u00e3 \u0111\u01b0\u1ee3c ki\u1ec3m tra v\u00e0 t\u1ed5ng h\u1ee3p b\u1edfi TTJB Team",
                     "size": 480771961
+                },
+                {
+                    "version": "47.4.0",
+                    "date": "2026-10-24",
+                    "downloadURL": "https://github.com/apptesters-org/AppTesters_Repo/releases/download/24-10-2026/TikTok_47.4.0_ASJTikTok_@thisismanpreets_apptesters.org.ipa",
+                    "localizedDescription": "This TikTok build adds ASJTok, which strips the watermark and ads, shows each video's country, and can auto click and auto scroll for you.",
+                    "size": 480771961,
+                    "minOSVersion": "10.0"
                 }
             ],
             "iconURL": "https://fastsign.dev/tg-icon/ipavault/2144.png",
@@ -48682,59 +48690,59 @@
                     "minOSVersion": "17.0"
                 },
                 {
-                    "version": "8.21.3-f16521",
-                    "date": "2026-12-23",
-                    "downloadURL": "https://repo.ballermc.com/tubevault/YTMACE_0.2.1_YouTubeMusic_8.21.3%5Btg@tubevault%5D.ipa",
-                    "localizedDescription": "A modded YouTube Music build that unlocks downloads for songs, albums and playlists, blocks ads and Premium prompts, and enables background play and\u2026",
-                    "size": 89396242,
-                    "minOSVersion": "15.0"
-                },
-                {
-                    "version": "9.51.1-d4c0e2",
-                    "date": "2026-12-23",
-                    "downloadURL": "https://repo.ballermc.com/tubevault/YTMACE_0.2.1_YouTubeMusic_9.51.1.ipa",
-                    "localizedDescription": "A modded YouTube Music build that unlocks downloads for songs, albums and playlists, blocks ads and Premium prompts, and enables background play and\u2026",
-                    "size": 106355420,
-                    "minOSVersion": "17.0"
-                },
-                {
-                    "version": "8.21.3-56135c",
-                    "date": "2026-12-23",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2111-YT%20Music%208.21.3%20%28YTMACE%200.2.1%29%20No%20Plugins.ipa",
-                    "localizedDescription": "YTMACE 0.2.1 \u00b7 no plugins\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture\u2026",
-                    "size": 93357569,
-                    "minOSVersion": "15.0"
-                },
-                {
-                    "version": "9.39.2-d07481",
-                    "date": "2026-12-23",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2112-YT%20Music%209.39.2%20%28YTMACE%200.2.1%29%20No%20Plugins.ipa",
-                    "localizedDescription": "YTMACE 0.2.1 \u00b7 no plugins\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture\u2026",
-                    "size": 108435905,
-                    "minOSVersion": "16.0"
-                },
-                {
-                    "version": "8.21.3-bbb82b",
-                    "date": "2026-12-23",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2108-YT%20Music%208.21.3%20%28YTMACE%200.2.1%29%20%5B@ipavault%5D.ipa",
-                    "localizedDescription": "YTMACE 0.2.1\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture\u2026",
-                    "size": 95131019,
-                    "minOSVersion": "15.0"
-                },
-                {
-                    "version": "9.39.2-0189f7",
-                    "date": "2026-12-23",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2109-YT%20Music%209.39.2%20%28YTMACE%200.2.1%29%20%5B@ipavault%5D.ipa",
-                    "localizedDescription": "YTMACE 0.2.1\nYouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture\u2026",
-                    "size": 110067474,
-                    "minOSVersion": "16.0"
-                },
-                {
                     "version": "9.51.1",
                     "date": "2026-12-19",
                     "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/YouTube.Music.v9.51.1.+.YTMACE.0.2.0.No.Plugins.ipa",
                     "localizedDescription": "\u2022 YouTube Music updated to v9.51.1",
                     "size": 113539982
+                },
+                {
+                    "version": "9.51.1",
+                    "date": "2026-12-19",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2000-YT%20Music%209.51.1%20%28YTMACE%200.1.4%29%20%5B@ipavault%5D.ipa",
+                    "localizedDescription": "YouTube Music with YTMACE, which adds song, album and playlist downloads, ad and Premium prompt blocking, background play and Picture in Picture\u2026",
+                    "size": 115068685,
+                    "minOSVersion": "17.0"
+                },
+                {
+                    "version": "9.50.2",
+                    "date": "2026-12-19",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1989-YT%20Music%209.50.2%20%28YTMACE%200.1.4%29%20%5B@ipavault%5D.ipa",
+                    "localizedDescription": "A tweaked YouTube Music build that adds song, album and playlist downloads, ad and Premium prompt blocking, background play with Picture in Picture\u2026",
+                    "size": 113879888,
+                    "minOSVersion": "17.0"
+                },
+                {
+                    "version": "9.50.2",
+                    "date": "2026-12-19",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1987-YTMUltimate+%209.50.2%20%5B@ipavault%5D.ipa",
+                    "localizedDescription": "A patched YouTube Music build that adds background playback, audio and cover art downloads, ad removal, SponsorBlock skipping, dislike counts\u2026",
+                    "size": 119845707,
+                    "minOSVersion": "17.0"
+                },
+                {
+                    "version": "9.50.2",
+                    "date": "2026-12-19",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1988-YTMUltimate+%209.50.2%20No%20PIP%20%5B@ipavault%5D.ipa",
+                    "localizedDescription": "A modified YouTube Music build that adds background playback, audio and cover art downloads, ad removal, SponsorBlock skipping, dislike counts, and\u2026",
+                    "size": 119834970,
+                    "minOSVersion": "17.0"
+                },
+                {
+                    "version": "9.50.2",
+                    "date": "2026-12-14",
+                    "downloadURL": "https://repo.ballermc.com/tubevault/YTMUltimate+%209.50.2%20No%20PIP%20%5B@ipavault%5D.ipa",
+                    "localizedDescription": "A modified YouTube Music build that adds background playback, audio and cover art downloads, ad removal, SponsorBlock skipping, dislike counts, and\u2026",
+                    "size": 126220495,
+                    "minOSVersion": "17.0"
+                },
+                {
+                    "version": "9.50.2",
+                    "date": "2026-12-14",
+                    "downloadURL": "https://repo.ballermc.com/tubevault/YTMUltimate+%209.50.2%20%5B@ipavault%5D.ipa",
+                    "localizedDescription": "A patched YouTube Music build that adds background playback, audio and cover art downloads, ad removal, SponsorBlock skipping, dislike counts\u2026",
+                    "size": 126231232,
+                    "minOSVersion": "17.0"
                 }
             ],
             "iconURL": "https://fastsign.dev/tg-icon/ipavault/2110.png",
@@ -74381,6 +74389,14 @@
             "localizedDescription": "Dice Dreams is a casual kingdom-building game where you raid friends' kingdoms with a slingshot to steal their coins. This build adds unlimited coins and unlimited rolls, plus an iGameGod overlay for memory editing, speed control and touch recording.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
             "versions": [
                 {
+                    "version": "1.117.1",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/kamohacks/17175-Dice%20Dreams%20-%20KamoHacks%20%5B1.117.1%5D.ipa",
+                    "localizedDescription": "Dice Dreams is a casual kingdom-building game where you raid friends' kingdoms with a slingshot to steal their coins. This build adds unlimited\u2026",
+                    "size": 222705713,
+                    "minOSVersion": "10.0"
+                },
+                {
                     "version": "1.117.0",
                     "date": "2026-12-18",
                     "downloadURL": "https://fastsign.dev/d/q9k2v85w/kamohacks/17151-Dice%20Dreams%20-%20KamoHacks%20%5B1.117.0%5D.ipa",
@@ -74441,13 +74457,14 @@
                     "minOSVersion": "10.0"
                 }
             ],
-            "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17151.png",
+            "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17175.png",
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
                 "AppTesters",
                 "ThuthuatJB",
-                "FastSign full catalogue"
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
             ],
             "subtitle": "Tweaks: iGameGod",
             "tintColor": "000000"
@@ -78239,6 +78256,14 @@
             "localizedDescription": "Coin Master is a spin-based village builder where you raid friends and collect cards to upgrade each village. This build adds the iGameGod overlay, giving you memory editing, value locking and game speed control.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
             "versions": [
                 {
+                    "version": "3.5.2830",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/kamohacks/17176-Coin%20Master%20-%20KamoHacks%20%5B3.5.2830%5D.ipa",
+                    "localizedDescription": "Coin Master is a spin-based village builder where you raid friends and collect cards to upgrade each village. This build adds the iGameGod overlay\u2026",
+                    "size": 119515297,
+                    "minOSVersion": "10.0"
+                },
+                {
                     "version": "3.5.2820",
                     "date": "2026-12-17",
                     "downloadURL": "https://fastsign.dev/d/q9k2v85w/kamohacks/17142-Coin%20Master%20-%20KamoHacks%20%5B3.5.2820%5D.ipa",
@@ -78269,13 +78294,14 @@
                     "minOSVersion": "10.0"
                 }
             ],
-            "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17142.png",
+            "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17176.png",
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
                 "AppTesters",
                 "ThuthuatJB",
-                "FastSign full catalogue"
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
             ],
             "subtitle": "Tweaks: iGameGod",
             "tintColor": "000000"
@@ -86556,9 +86582,17 @@
         {
             "name": "DragonCity",
             "bundleIdentifier": "es.socialpoint.dragoncity",
-            "developerName": "Unknown Developer",
-            "localizedDescription": "Injected with Mods",
+            "developerName": "@kamohacks",
+            "localizedDescription": "Dragon City is a mobile game where you build a floating city, breed over 2,000 dragons and battle other players in real-time PvP. This build adds God Mode and one-hit kills, plus the iGameGod overlay for memory editing, speed control and touch recording.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
             "versions": [
+                {
+                    "version": "26.17.2",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/kamohacks/17174-DragonCity%20-%20KamoHacks%20%5B26.17.2%5D.ipa",
+                    "localizedDescription": "Dragon City is a mobile game where you build a floating city, breed over 2,000 dragons and battle other players in real-time PvP. This build adds\u2026",
+                    "size": 214094189,
+                    "minOSVersion": "10.0"
+                },
                 {
                     "version": "25.10.1",
                     "date": "2025-08-25",
@@ -86582,14 +86616,17 @@
                     "minOSVersion": "10.0"
                 }
             ],
-            "iconURL": "https://raw.githubusercontent.com/apptesters-org/AppTesters_Repo/main/icons/es.socialpoint.dragoncity.png",
-            "xthrxSource": "AppTesters",
-            "xthrxSourceURL": "https://repository.apptesters.org/",
+            "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17174.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
                 "AppTesters",
                 "ThuthuatJB",
-                "FastSign full catalogue"
-            ]
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ],
+            "subtitle": "Tweaks: iGameGod",
+            "tintColor": "000000"
         },
         {
             "name": "AfterInc",
@@ -88168,6 +88205,32 @@
             "localizedDescription": "Stremio \u2014 a modern media center for movies, series, live TV and web channels. Expand your content library with the add-on system. Requires iPhone and iPad, iOS 13.0+. NOTE: Some features such as Apple Login and Handoff do not work in the sideloaded version.",
             "versions": [
                 {
+                    "version": "2.1.5",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://dl.strem.io/apple/2.1.5b30/ios/stremio_iOS.ipa",
+                    "localizedDescription": "Stremio 2.1.5 (build 30).",
+                    "size": 91333907,
+                    "buildVersion": "30",
+                    "minOSVersion": "15.0"
+                },
+                {
+                    "version": "2.1.5",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://dl.strem.io/apple/2.1.5b30/tvos/stremio_tvOS.ipa",
+                    "localizedDescription": "Stremio 2.1.5 (build 30).",
+                    "size": 81365447,
+                    "buildVersion": "30",
+                    "minOSVersion": "15.0"
+                },
+                {
+                    "version": "2.1.5",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/gorlev/stremio-altstore/releases/download/v2.1.5b30/stremio_iOS.ipa",
+                    "localizedDescription": "Stremio is a media hub that pulls together movies, TV series and live channels from add-on sources you choose, with a built-in player and library\u2026",
+                    "size": 91333907,
+                    "minOSVersion": "15.0"
+                },
+                {
                     "version": "2.1.4",
                     "date": "2026-12-07",
                     "downloadURL": "https://dl.strem.io/apple/2.1.4b29/ios/stremio_iOS.ipa",
@@ -88183,14 +88246,6 @@
                     "localizedDescription": "Features\n\n- Added subtitle Auto Sync in the player to automatically align subtitle timing with the video.\n- Added instant title suggestions and recent search history to Search.\n- Redesigned the Downloads page with updated filters, cards, progress controls, and Liquid Glass styling on supported systems.\n- Added a configurable Profile Lock timeout setting for master profiles.\n- Updated iOS add-on discovery to use the shared community add-on catalog.",
                     "size": 78033205,
                     "buildVersion": "29",
-                    "minOSVersion": "15.0"
-                },
-                {
-                    "version": "2.1.4",
-                    "date": "2026-12-07",
-                    "downloadURL": "https://github.com/gorlev/stremio-altstore/releases/download/v2.1.4b29/stremio_iOS.ipa",
-                    "localizedDescription": "Stremio is a media hub that pulls together movies, TV series and live channels from add-on sources you choose, with a built-in player and library\u2026",
-                    "size": 88270094,
                     "minOSVersion": "15.0"
                 },
                 {
@@ -88287,9 +88342,8 @@
                     "version": "2.0.7",
                     "date": "2026-08-28",
                     "downloadURL": "https://ipa.cypwn.xyz/ipas/Stremio-2.0.7.ipa",
-                    "localizedDescription": "Stremio is a media hub that pulls together movies, TV series and live channels from add-on sources you choose, with a built-in player and library\u2026",
-                    "size": 79978062,
-                    "minOSVersion": "10.0"
+                    "localizedDescription": "",
+                    "size": 79974891
                 },
                 {
                     "version": "2.0.7",
@@ -88324,24 +88378,6 @@
                     "size": 75942223,
                     "buildVersion": "21",
                     "minOSVersion": "13.0"
-                },
-                {
-                    "version": "2.0.5",
-                    "date": "2026-07-22",
-                    "downloadURL": "https://dl.strem.io/apple/2.0.5b20/ios/stremio_iOS.ipa",
-                    "localizedDescription": "Stremio 2.0.5 (build 20).",
-                    "size": 76251082,
-                    "buildVersion": "20",
-                    "minOSVersion": "13.0"
-                },
-                {
-                    "version": "2.0.6",
-                    "date": "2026-07-22",
-                    "downloadURL": "https://dl.strem.io/apple/2.0.6b21/tvos/stremio_tvOS.ipa",
-                    "localizedDescription": "feat: new desktop like UI for player and navigation on iPadOS",
-                    "size": 73987585,
-                    "buildVersion": "21",
-                    "minOSVersion": "15.0"
                 }
             ],
             "tintColor": "#7055D9",
@@ -88352,7 +88388,8 @@
                 "CyPwn",
                 "Stremio iOS",
                 "Stremio tvOS",
-                "FastSign full catalogue"
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
             ],
             "subtitle": "Freedom to stream.",
             "category": "entertainment"
@@ -90826,27 +90863,27 @@
                     "minOSVersion": "16.0"
                 },
                 {
-                    "version": "361.0_0.66.0",
+                    "version": "361.0_0.70.0",
                     "date": "2026-12-25",
-                    "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.66.0/astral-0.66.0.ipa",
+                    "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.70.0/astral-0.70.0.ipa",
                     "localizedDescription": "Astral adds sandboxed Lua plugins, themes, icon packs and emoji packs to Discord, drawn with Discord's own components. Astral settings sit at the\u2026",
-                    "size": 107174815,
+                    "size": 108700791,
                     "minOSVersion": "18.0"
                 },
                 {
-                    "version": "361.0_0.66.0",
+                    "version": "361.0_0.70.0",
                     "date": "2026-12-25",
-                    "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.66.0/astral-0.66.0-slim.ipa",
+                    "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.70.0/astral-0.70.0-slim.ipa",
                     "localizedDescription": "Astral is a native client mod for Discord that adds sandboxed Lua plugins, themes, icon packs and emoji packs rendered with Discord's own\u2026",
-                    "size": 80930866,
+                    "size": 82451262,
                     "minOSVersion": "18.0"
                 },
                 {
-                    "version": "361.0_0.66.0-0dd96e",
+                    "version": "361.0_0.70.0-828a50",
                     "date": "2026-12-25",
-                    "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.66.0/astral-0.66.0-slim.ipa",
+                    "downloadURL": "https://github.com/astral-app/astral/releases/download/v0.70.0/astral-0.70.0-slim.ipa",
                     "localizedDescription": "Astral is a native client mod for Discord that adds sandboxed Lua plugins, themes, icon packs and emoji packs rendered with Discord's own\u2026",
-                    "size": 80930866,
+                    "size": 82451262,
                     "minOSVersion": "18.0"
                 },
                 {
@@ -96330,22 +96367,6 @@
                     "minOSVersion": "16.4"
                 },
                 {
-                    "version": "32.5-65aa36",
-                    "date": "2026-12-23",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2116-Twitch%2032.5%20%28TwitchAdBlock%200.1.39%29%20%5B@ipavault%5D.ipa",
-                    "localizedDescription": "TwitchAdBlock 0.1.39\nA modified Twitch build with TwitchAdBlock and widget support. Open TwitchMods from the row in your account menu to toggle each feature on or off.",
-                    "size": 206680955,
-                    "minOSVersion": "16.4"
-                },
-                {
-                    "version": "32.5-c54198",
-                    "date": "2026-12-23",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2117-Twitch%2032.5%20%28TwitchAdBlock%200.1.39%29%20Glass.ipa",
-                    "localizedDescription": "TwitchAdBlock 0.1.39 Glass\nA modified Twitch build with TwitchAdBlock and widget support. Open TwitchMods from the row in your account menu to toggle each feature on or off.",
-                    "size": 206678350,
-                    "minOSVersion": "16.4"
-                },
-                {
                     "version": "32.5",
                     "date": "2026-12-21",
                     "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2046-Twitch%2032.5%20%28TwitchAdBlock%200.1.38%29%20%5B@ipavault%5D.ipa",
@@ -96445,6 +96466,22 @@
                     "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Twitch.v32.3.+.TwitchAdBlock.v0.1.31.ipa",
                     "localizedDescription": "\u2022 Twitch updated to v32.3\n\u2022 TwitchAdBlock updated to v0.1.31",
                     "size": 197618451
+                },
+                {
+                    "version": "32.2",
+                    "date": "2026-11-24",
+                    "downloadURL": "https://repo.ballermc.com/tubevault/Twitch_v32.2_TwitchControl_v0.0.7%5Btg@tubevault%5D.ipa",
+                    "localizedDescription": "A modified Twitch build that adds TwitchControl plus a Liquid Glass interface layer on top of the standard streaming, chat, and channel browsing\u2026",
+                    "size": 200109633,
+                    "minOSVersion": "16.4"
+                },
+                {
+                    "version": "32.2",
+                    "date": "2026-11-24",
+                    "downloadURL": "https://repo.ballermc.com/tubevault/Twitch%2032.2%20%28TwitchControl%200.0.7%29%20Glass.ipa",
+                    "localizedDescription": "A modified Twitch build that adds TwitchControl plus a Liquid Glass interface layer on top of the standard streaming, chat, and channel browsing\u2026",
+                    "size": 197873518,
+                    "minOSVersion": "16.4"
                 }
             ],
             "subtitle": "A modified Twitch build with TwitchAdBlock and widget support. Open TwitchMods from the row in your account menu to toggle each feature on or off\u2026",
@@ -96895,8 +96932,7 @@
                 "Omni Development alternate",
                 "Quark Quantum Source++",
                 "AltStoreRus",
-                "FastSign full catalogue",
-                "FastSign AltStore lite"
+                "FastSign full catalogue"
             ],
             "category": "Lifestyle"
         },
@@ -97544,6 +97580,14 @@
             "localizedDescription": "Compile Swift apps straight from your iPhone (GitHub Actions backend), then sign them on-device with your own certificate and install - the full cycle in one app. It can also import any IPA just to sign it, and inject .deb/.zip tweak packages before signing. Ships as an unsigned IPA. Free with a donate button.",
             "versions": [
                 {
+                    "version": "2.2.1",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://raw.githubusercontent.com/mikevillarroel/mikebuilds-source/main/releases/BuildBox-2.2.1.ipa",
+                    "localizedDescription": "\u2022 BuildBox updated to v2.2.1",
+                    "size": 29566630,
+                    "minOSVersion": "18.0"
+                },
+                {
                     "version": "2.2.0",
                     "date": "2026-12-18",
                     "downloadURL": "https://github.com/mikevillarroel/buildbox-ios/releases/download/v2.2.0/BuildBox-2.2.0.ipa",
@@ -97634,7 +97678,8 @@
                 "WuXu Library++",
                 "WuXu Standard",
                 "WuXu Plus direct",
-                "FastSign full catalogue"
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
             ]
         },
         {
@@ -102888,8 +102933,7 @@
             "xthrxSourceURL": "https://provenance-emu.com/apps.json",
             "xthrxSources": [
                 "Provenance",
-                "FastSign full catalogue",
-                "FastSign AltStore lite"
+                "FastSign full catalogue"
             ]
         },
         {
@@ -102898,6 +102942,15 @@
             "developerName": "Provenance Emu",
             "localizedDescription": "Experience classic Sega Dreamcast games on your iOS devices and Apple TV.\n\nFeatures:\n\u2022 Full Dreamcast emulation\n\u2022 Controller support (MFi, PlayStation, Xbox)\n\u2022 Save states and real-time saves\n\u2022 High-resolution rendering\n\u2022 Fast-forward and slow motion\n\u2022 Customizable controls\n\u2022 Game library management\n\u2022 And much more!\n\nThis is an early build of iFly optimized for iOS and tvOS devices.",
             "versions": [
+                {
+                    "version": "1.0.0",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798213257/iFly-1.0.0-1798213257.ipa",
+                    "localizedDescription": "iFly 1.0.0 (build 1798213257) for iOS",
+                    "size": 111593803,
+                    "buildVersion": "1798213257",
+                    "minOSVersion": "17.4"
+                },
                 {
                     "version": "1.0.0",
                     "date": "2026-12-25",
@@ -102955,9 +103008,9 @@
                 {
                     "version": "1.0.0",
                     "date": "2026-12-25",
-                    "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1798191072/iFly-1.0.0-1798191072.ipa",
+                    "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0+1798213257/iFly-1.0.0-1798213257.ipa",
                     "localizedDescription": "iFly is a Sega Dreamcast emulator for iOS and Apple TV, supporting MFi, PlayStation, and Xbox controllers along with save states, high-resolution\u2026",
-                    "size": 111593091,
+                    "size": 111593803,
                     "minOSVersion": "17.4"
                 },
                 {
@@ -103066,15 +103119,6 @@
                     "localizedDescription": "iFly 1.0.0 (build 1798032288) for iOS",
                     "size": 111861049,
                     "buildVersion": "1798032288",
-                    "minOSVersion": "17.4"
-                },
-                {
-                    "version": "1.0.0",
-                    "date": "2026-12-23",
-                    "downloadURL": "https://github.com/JoeMatt/iFly-releases/releases/download/v1.0.0%2B1798018269/iFly-1.0.0-1798018269.ipa",
-                    "localizedDescription": "iFly 1.0.0 (build 1798018269) for iOS",
-                    "size": 111861017,
-                    "buildVersion": "1798018269",
                     "minOSVersion": "17.4"
                 }
             ],
@@ -110208,6 +110252,843 @@
             ]
         },
         {
+            "name": "Stumble Guys",
+            "bundleIdentifier": "com.kitkagames.fallbuddies",
+            "developerName": "@kamohacks",
+            "localizedDescription": "Stumble Guys is a multiplayer party royale where up to 32 players race through chaotic obstacle courses and elimination rounds. This build adds iGameGod, a cheat toolkit with memory editing, speed control and touch recording, plus hacks like God Mode, move speed and jump height multipliers, fly up, gravity control and teleport.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "0.106",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/kamohacks/17184-Stumble%20Guys%20-%20KamoHacks%20%5B0.106%5D.ipa",
+                    "localizedDescription": "Stumble Guys is a multiplayer party royale where up to 32 players race through chaotic obstacle courses and elimination rounds. This build adds\u2026",
+                    "size": 1333780547,
+                    "minOSVersion": "10.0"
+                }
+            ],
+            "subtitle": "Tweaks: iGameGod",
+            "tintColor": "000000",
+            "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17184.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "Songs Of Conquest",
+            "bundleIdentifier": "com.coffeestain.songsofconquestmobile",
+            "developerName": "@kamohacks",
+            "localizedDescription": "Songs of Conquest is a turn-based strategy game where you lead heroes called Wielders, raise armies and grow a kingdom. This build adds an iGameGod overlay for memory editing and speed control, plus damage and defense multipliers and free purchases.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "1.12.22",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/kamohacks/17183-Songs%20Of%20Conquest%20-%20KamoHacks%20%5B1.12.22%5D.ipa",
+                    "localizedDescription": "Songs of Conquest is a turn-based strategy game where you lead heroes called Wielders, raise armies and grow a kingdom. This build adds an iGameGod\u2026",
+                    "size": 1670558585,
+                    "minOSVersion": "10.0"
+                }
+            ],
+            "subtitle": "Tweaks: iGameGod",
+            "tintColor": "000000",
+            "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17183.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "Truckers of Europe 3",
+            "bundleIdentifier": "com.WandaSoftware.TruckersofEurope3",
+            "developerName": "@kamohacks",
+            "localizedDescription": "Truckers of Europe 3 is a truck driving simulator where you haul cargo across European roads and grow your transport business. This build adds iGameGod for memory editing and speed control, plus unlimited cash and gold, all trailers unlocked and ads removed.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "0.90.87",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/kamohacks/17182-Truckers%20of%20Europe%203%20-%20KamoHacks%20%5B0.90.87%5D.ipa",
+                    "localizedDescription": "Truckers of Europe 3 is a truck driving simulator where you haul cargo across European roads and grow your transport business. This build adds\u2026",
+                    "size": 1030379320,
+                    "minOSVersion": "10.0"
+                }
+            ],
+            "subtitle": "Tweaks: iGameGod",
+            "tintColor": "000000",
+            "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17182.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "Elite Auto Brasil",
+            "bundleIdentifier": "com.SoltyGames.EliteAutoBrasil",
+            "developerName": "@kamohacks",
+            "localizedDescription": "Elite Auto Brasil is a Brazilian car and motorcycle game where you tune cars and pull wheelies on a large map. This build includes iGameGod, a cheat toolkit with memory editing, speed control and touch recording, and the note says adding 10,000,000 then browsing the shop changes your money.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "1.9",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/kamohacks/17181-Elite%20Auto%20Brasil%20-%20KamoHacks%20%5B1.9%5D.ipa",
+                    "localizedDescription": "Elite Auto Brasil is a Brazilian car and motorcycle game where you tune cars and pull wheelies on a large map. This build includes iGameGod, a cheat\u2026",
+                    "size": 586960262,
+                    "minOSVersion": "10.0"
+                }
+            ],
+            "subtitle": "Tweaks: iGameGod",
+            "tintColor": "000000",
+            "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17181.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "Paper Blaze",
+            "bundleIdentifier": "com.oxvgames.paperblaze",
+            "developerName": "@kamohacks",
+            "localizedDescription": "Paper Blaze is a building and management game where you construct and repair structures while growing your in-game currency. This build adds a cheat menu with options to add currency, open developer options, instantly finish builds and repairs, and remove the storage limit.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "0.2.1",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/kamohacks/17180-Paper%20Blaze%20-%20KamoHacks%20%5B0.2.1%5D.ipa",
+                    "localizedDescription": "Paper Blaze is a building and management game where you construct and repair structures while growing your in-game currency. This build adds a cheat\u2026",
+                    "size": 149075305,
+                    "minOSVersion": "10.0"
+                }
+            ],
+            "subtitle": "Tweaks: iGameGod",
+            "tintColor": "000000",
+            "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17180.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "9Kings",
+            "bundleIdentifier": "com.playdigious.9kings",
+            "developerName": "@kamohacks",
+            "localizedDescription": "9Kings is a fast-paced roguelike kingdom builder where you grow an empire, craft a deck and fight massive battles. This build unlocks the full game, including all kings, quests, multiplayer and premium content, and adds an iGameGod overlay for memory editing, speed control and touch recording.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "1.1.1",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/kamohacks/17179-9Kings%20-%20KamoHacks%20%5B1.1.1%5D.ipa",
+                    "localizedDescription": "9Kings is a fast-paced roguelike kingdom builder where you grow an empire, craft a deck and fight massive battles. This build unlocks the full game\u2026",
+                    "size": 176184112,
+                    "minOSVersion": "10.0"
+                },
+                {
+                    "version": "1.0.5",
+                    "date": "2026-11-10",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/kamohacks/16958-9Kings%20-%20KamoHacks%20%5B1.0.5%5D.ipa",
+                    "localizedDescription": "9Kings is a fast-paced roguelike kingdom builder where you grow an empire, craft a deck and fight massive battles. This build unlocks the full game\u2026",
+                    "size": 165240549,
+                    "minOSVersion": "10.0"
+                }
+            ],
+            "subtitle": "Tweaks: iGameGod",
+            "tintColor": "000000",
+            "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17179.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "Golf Battle",
+            "bundleIdentifier": "games.onebutton.golfbattle",
+            "developerName": "@kamohacks",
+            "localizedDescription": "Golf Battle is a multiplayer mini golf game where you face real players in 1v1 or with up to six friends. This build adds iGameGod for memory editing, speed control and touch recording, plus an automatic hole in one that can get you banned if used carelessly.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "2.27.0",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/kamohacks/17178-Golf%20Battle%20-%20KamoHacks%20%5B2.27.0%5D.ipa",
+                    "localizedDescription": "Golf Battle is a multiplayer mini golf game where you face real players in 1v1 or with up to six friends. This build adds iGameGod for memory\u2026",
+                    "size": 91424040,
+                    "minOSVersion": "10.0"
+                },
+                {
+                    "version": "2.25.0",
+                    "date": "2026-09-30",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/kamohacks/16682-Golf%20Battle%20-%20KamoHacks%20%5B2.25.0%5D.ipa",
+                    "localizedDescription": "Golf Battle is a multiplayer mini golf game where you face real players in 1v1 or with up to six friends. This build adds iGameGod for memory\u2026",
+                    "size": 90159814,
+                    "minOSVersion": "10.0"
+                }
+            ],
+            "subtitle": "Tweaks: iGameGod",
+            "tintColor": "000000",
+            "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17178.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "Soccer Champs",
+            "bundleIdentifier": "com.monkeyibrowstudios.worldsoccerchamps",
+            "developerName": "@kamohacks",
+            "localizedDescription": "Soccer Champs is a football management game where you run any club or national team, simulating seasons or playing the key moments yourself. This build adds free in-app purchases and a Bux modifier, plus the iGameGod overlay for memory editing, speed control and touch recording.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "2026.15",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/kamohacks/17177-Soccer%20Champs%20-%20KamoHacks%20%5B2026.15%5D.ipa",
+                    "localizedDescription": "Soccer Champs is a football management game where you run any club or national team, simulating seasons or playing the key moments yourself. This\u2026",
+                    "size": 200724211,
+                    "minOSVersion": "10.0"
+                },
+                {
+                    "version": "2026.12",
+                    "date": "2026-09-28",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/kamohacks/16668-Soccer%20Champs%20-%20KamoHacks%20%5B2026.12%5D.ipa",
+                    "localizedDescription": "Soccer Champs is a football management game where you run any club or national team, simulating seasons or playing the big moments yourself. This\u2026",
+                    "size": 186966670,
+                    "minOSVersion": "10.0"
+                }
+            ],
+            "subtitle": "Tweaks: iGameGod",
+            "tintColor": "000000",
+            "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17177.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "WQ Files",
+            "bundleIdentifier": "cz.kolbi.wqfiles",
+            "developerName": "kolbicz",
+            "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite databases, and back up, restore or clear app data without a jailbreak or kernel exploit.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "0.9.93",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.93/WQFiles.ipa",
+                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
+                    "size": 4409193,
+                    "minOSVersion": "15.0"
+                },
+                {
+                    "version": "0.9.91",
+                    "date": "2026-12-23",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2099-WQFiles%200.9.91.ipa",
+                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
+                    "size": 4370774,
+                    "minOSVersion": "15.0"
+                },
+                {
+                    "version": "0.9.75",
+                    "date": "2026-12-18",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1971-WQFiles%200.9.75.ipa",
+                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
+                    "size": 4056626,
+                    "minOSVersion": "15.0"
+                },
+                {
+                    "version": "0.9.74",
+                    "date": "2026-12-17",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1944-WQFiles%200.9.74.ipa",
+                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
+                    "size": 4032978,
+                    "minOSVersion": "15.0"
+                },
+                {
+                    "version": "0.9.73",
+                    "date": "2026-12-16",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1929-WQFiles%200.9.73.ipa",
+                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
+                    "size": 4009125,
+                    "minOSVersion": "15.0"
+                },
+                {
+                    "version": "0.9.72",
+                    "date": "2026-12-14",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1879-WQFiles%200.9.72.ipa",
+                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
+                    "size": 3983302,
+                    "minOSVersion": "15.0"
+                },
+                {
+                    "version": "0.9.71",
+                    "date": "2026-12-13",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1856-WQFiles%200.9.71.ipa",
+                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
+                    "size": 3893984,
+                    "minOSVersion": "15.0"
+                },
+                {
+                    "version": "0.9.63",
+                    "date": "2026-12-12",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1842-WQFiles%200.9.63.ipa",
+                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
+                    "size": 3775340,
+                    "minOSVersion": "15.0"
+                },
+                {
+                    "version": "0.9.62",
+                    "date": "2026-12-12",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1841-WQFiles%200.9.62.ipa",
+                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
+                    "size": 3755035,
+                    "minOSVersion": "15.0"
+                },
+                {
+                    "version": "0.9.61",
+                    "date": "2026-12-12",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1840-WQFiles%200.9.61.ipa",
+                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
+                    "size": 3725934,
+                    "minOSVersion": "16.0"
+                },
+                {
+                    "version": "0.9.51",
+                    "date": "2026-12-10",
+                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1803-WQFiles%200.9.51.ipa",
+                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
+                    "size": 3678660,
+                    "minOSVersion": "26.0"
+                }
+            ],
+            "subtitle": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "Spotube",
+            "bundleIdentifier": "org.spotube.spotube.Spotube",
+            "developerName": "team-spotube",
+            "localizedDescription": "Spotube is an open-source music streaming app that pulls metadata, playlists, and audio from sources you choose via community plugins. It offers time-synced lyrics, downloadable tracks, and no telemetry or user data collection.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "1.0",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.3.0/Spotube-ios.ipa",
+                    "localizedDescription": "Spotube is an open-source music streaming app that pulls metadata, playlists, and audio from sources you choose via community plugins. It offers\u2026",
+                    "size": 49096748,
+                    "minOSVersion": "15.0"
+                }
+            ],
+            "subtitle": "Spotube is an open-source music streaming app that pulls metadata, playlists, and audio from sources you choose via community plugins. It offers\u2026",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/icon.webp",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "PixAP",
+            "bundleIdentifier": "com.duke486.pixez.ipad",
+            "developerName": "Duke486",
+            "localizedDescription": "PixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI translation, privacy filtering and local reading statistics.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "3.0.2",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.2/PixAP-iOS.ipa",
+                    "localizedDescription": "PixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI\u2026",
+                    "size": 31478586,
+                    "minOSVersion": "26.0"
+                }
+            ],
+            "subtitle": "PixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI\u2026",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "MyDouyin",
+            "bundleIdentifier": "dev.margbug.mydouyin.ios",
+            "developerName": "margbug01",
+            "localizedDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with AVFoundation hardware decoding and shares a Go core.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "0.4.18",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.18/mydouyin-ios-0.4.18-unsigned.ipa",
+                    "localizedDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with\u2026",
+                    "size": 18365630,
+                    "minOSVersion": "15.0"
+                }
+            ],
+            "subtitle": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with\u2026",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "Ghost Remote",
+            "bundleIdentifier": "wiki.qaq.GhostRemote",
+            "developerName": "OwnGoal Studio",
+            "localizedDescription": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that device, then tap + and pair with the six-digit code it shows.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "1.7.5",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-475/GhostRemote-1.7.5-475.ipa",
+                    "localizedDescription": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that\u2026",
+                    "size": 7140067,
+                    "minOSVersion": "15.0"
+                }
+            ],
+            "subtitle": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that\u2026",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "BiliSail",
+            "bundleIdentifier": "dev.bilisail.bilisail",
+            "developerName": "CKopoer",
+            "localizedDescription": "BiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments, cloud watch history, local resume, and a download queue with offline playback.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "1.3.4",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4+2/BiliSail-1.3.4+2-ios-arm64-unsigned.ipa",
+                    "localizedDescription": "BiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments\u2026",
+                    "size": 49083695,
+                    "minOSVersion": "15.0"
+                }
+            ],
+            "subtitle": "BiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments\u2026",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "APP",
+            "bundleIdentifier": "com.pxx917144686.App",
+            "developerName": "pxx917144686",
+            "localizedDescription": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "3.3.2",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.2/APP_3.3.2.ipa",
+                    "localizedDescription": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
+                    "size": 70257601,
+                    "minOSVersion": "17.0"
+                }
+            ],
+            "subtitle": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "Andarium",
+            "bundleIdentifier": "com.imxieyi.andarium",
+            "developerName": "imxieyi",
+            "localizedDescription": "Andarium runs the Android system on iPhone and iPad, built on the Kernarium runtime that runs a real Linux kernel natively and emulates only app code, with graphics drawn through Metal.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "1.4",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.4/Andarium-1.4-27.ipa",
+                    "localizedDescription": "Andarium runs the Android system on iPhone and iPad, built on the Kernarium runtime that runs a real Linux kernel natively and emulates only app\u2026",
+                    "size": 1288224509,
+                    "minOSVersion": "26.0"
+                }
+            ],
+            "subtitle": "Andarium runs the Android system on iPhone and iPad, built on the Kernarium runtime that runs a real Linux kernel natively and emulates only app\u2026",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Andarium/icon.webp",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "Resonus",
+            "bundleIdentifier": "com.juananzzz.resonus",
+            "developerName": "juananzzz",
+            "localizedDescription": "Resonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "0.8.15",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/juananzzz/resonus/releases/download/v0.8.15/resonus-v0.8.15.ipa",
+                    "localizedDescription": "Resonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files.",
+                    "size": 24171294,
+                    "minOSVersion": "16.4"
+                }
+            ],
+            "subtitle": "Resonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files.",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/juananzzz/resonus/28048d89fd5c0c6fa4a49a48a2e7f068f84780a6/assets/images/icon.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "Azusa Player",
+            "bundleIdentifier": "com.noxplay.noxplayer",
+            "developerName": "lovegaoshi",
+            "localizedDescription": "Azusa Player is a music player that plays audio from Bilibili and other sources, with playlists and lyrics support.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "4.4.3",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/lovegaoshi/azusa-player-mobile/releases/download/master-build-2026-12-25/APM.ipa",
+                    "localizedDescription": "Azusa Player is a music player that plays audio from Bilibili and other sources, with playlists and lyrics support.",
+                    "size": 39098158,
+                    "minOSVersion": "16.6"
+                }
+            ],
+            "subtitle": "Azusa Player is a music player that plays audio from Bilibili and other sources, with playlists and lyrics support.",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/f691eedc56c35a61991ae9138cbbb2b6e781ff84/docs/static/img/apm-logo.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "Thunder",
+            "bundleIdentifier": "com.hjiangsu.thunder",
+            "developerName": "thunder-app",
+            "localizedDescription": "Thunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "0.9.1",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/thunder-app/thunder/releases/download/0.9.1/thunder-v0.9.1.ipa",
+                    "localizedDescription": "Thunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers.",
+                    "size": 36427852,
+                    "minOSVersion": "15.0"
+                }
+            ],
+            "subtitle": "Thunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers.",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/thunder-app/thunder/5de6adb5c333f8787d47e9c6e936e8bcbeda5a43/fastlane/metadata/android/en-US/images/icon.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "MicYou",
+            "bundleIdentifier": "com.chouchiu.micyou",
+            "developerName": "MicYou-Dev",
+            "localizedDescription": "MicYou turns your iPhone or iPad into a wireless microphone for your computer, with a companion MicYou app required on the desktop side. The interface is in Chinese.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "1.2.2",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/MicYou-Dev/MicYou-iOS/releases/download/v1.2.2/MicYou-1.2.2.ipa",
+                    "localizedDescription": "MicYou turns your iPhone or iPad into a wireless microphone for your computer, with a companion MicYou app required on the desktop side. The\u2026",
+                    "size": 3614352,
+                    "minOSVersion": "17.0"
+                }
+            ],
+            "subtitle": "MicYou turns your iPhone or iPad into a wireless microphone for your computer, with a companion MicYou app required on the desktop side. The\u2026",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/MicYou-Dev/MicYou-iOS/b825dba8c5221abfac19a0af1b4bf3ebec9fa067/docs/images/app-icon.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "Mirarr",
+            "bundleIdentifier": "com.example.Mirarr",
+            "developerName": "mirarr-app",
+            "localizedDescription": "Mirarr is a movie and TV streaming app that aims to simplify finding and watching films and shows. This build is a refreshed IPA of the app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "3.3.7",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.7/mirarr.ipa",
+                    "localizedDescription": "Mirarr is a movie and TV streaming app that aims to simplify finding and watching films and shows. This build is a refreshed IPA of the app.",
+                    "size": 11873498,
+                    "minOSVersion": "13.0"
+                },
+                {
+                    "version": "1.7.0",
+                    "date": "2024-12-21",
+                    "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/1.7.0/mirarr.ipa",
+                    "localizedDescription": "Mirarr is a movie and TV streaming app that aims to simplify finding and watching films and shows. This build is a refreshed IPA of the app.",
+                    "size": 25967541,
+                    "minOSVersion": "12.0"
+                }
+            ],
+            "subtitle": "Mirarr is a movie and TV streaming app that aims to simplify finding and watching films and shows. This build is a refreshed IPA of the app.",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/mirarr-app/mirarr/68b46b2c72b0f6eecca863081afd3891d1911668/ios/Runner/Assets.xcassets/AppIcon.appiconset/1024.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "Aventuras",
+            "bundleIdentifier": "com.karelian.aventura",
+            "developerName": "AventurasTeam",
+            "localizedDescription": "Aventuras is a text adventure and collaborative fiction app where you pick the AI model and it keeps track of the story and world as you go.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "0.7.14",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/AventurasTeam/Aventuras/releases/download/v0.7.14/Aventuras_v0.7.14_ios-arm64-unsigned.ipa",
+                    "localizedDescription": "Aventuras is a text adventure and collaborative fiction app where you pick the AI model and it keeps track of the story and world as you go.",
+                    "size": 17834362,
+                    "minOSVersion": "26.0"
+                }
+            ],
+            "subtitle": "Aventuras is a text adventure and collaborative fiction app where you pick the AI model and it keeps track of the story and world as you go.",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/AventurasTeam/Aventuras/7ca49a037ec62b66855c119b28e04763530e3bc5/src-tauri/icons/ios/AppIcon-512@2x.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "Fila",
+            "bundleIdentifier": "wiki.qaq.fila",
+            "developerName": "owngoal-dev",
+            "localizedDescription": "Fila is a file manager for browsing your own files, archives and SMB network shares in one place.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "0.8.13",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/owngoal-dev/Fila/releases/download/v0.8.13/Fila_0.8.13.ipa",
+                    "localizedDescription": "Fila is a file manager for browsing your own files, archives and SMB network shares in one place.",
+                    "size": 21228687,
+                    "minOSVersion": "15.0"
+                }
+            ],
+            "subtitle": "Fila is a file manager for browsing your own files, archives and SMB network shares in one place.",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/owngoal-dev/Fila/45a99e2b383613c0f34982b773e535fdcf638086/Documentation/Site/icon.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "\u6781\u7b80TV",
+            "bundleIdentifier": "com.aiyakuaile.tvlive",
+            "developerName": "aiyakuaile",
+            "localizedDescription": "A simple IPTV and video player for watching live channels and on-demand sources you add yourself, with a Chinese-language interface. No tweaks are bundled, so it runs as the developer built it.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "3.0.3",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/aiyakuaile/easy_tv_live/releases/download/3.0.3/easyTV-3.0.3.ipa",
+                    "localizedDescription": "A simple IPTV and video player for watching live channels and on-demand sources you add yourself, with a Chinese-language interface. No tweaks are\u2026",
+                    "size": 18011571,
+                    "minOSVersion": "15.6"
+                }
+            ],
+            "subtitle": "A simple IPTV and video player for watching live channels and on-demand sources you add yourself, with a Chinese-language interface. No tweaks are\u2026",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/aiyakuaile/easy_tv_live/b019f96d41dfe704551ca5881a159eeec51d4c8e/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "CodeNomad",
+            "bundleIdentifier": "ai.neuralnomads.codenomad",
+            "developerName": "NeuralNomadsAI",
+            "localizedDescription": "CodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "2.1.1",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v2.1.1/CodeNomad-ios-2.1.1-unsigned.ipa",
+                    "localizedDescription": "CodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified.",
+                    "size": 39644417,
+                    "minOSVersion": "16.0"
+                }
+            ],
+            "subtitle": "CodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified.",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/1d3adecc4db47842a9be1a4bcd8801aa5a97da29/images/CodeNomad-Icon.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "Aether",
+            "bundleIdentifier": "com.baimoqilin.aether",
+            "developerName": "Zhou-Shilin",
+            "localizedDescription": "Aether is a general-purpose AI agent that runs on your phone, with tool use and extensions.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "2.1.8",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/Zhou-Shilin/Aether/releases/download/2.1.8/Aether-2.1.8.ipa",
+                    "localizedDescription": "Aether is a general-purpose AI agent that runs on your phone, with tool use and extensions.",
+                    "size": 69413426,
+                    "minOSVersion": "17.0"
+                }
+            ],
+            "subtitle": "Aether is a general-purpose AI agent that runs on your phone, with tool use and extensions.",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/Zhou-Shilin/Aether/734b4e8b3ce5e8bd40cfa8e548046270ea5832d9/iosApp/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "Hobo",
+            "bundleIdentifier": "com.hobo.app",
+            "developerName": "ashshay",
+            "localizedDescription": "Hobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "2.0.6",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/ashshay/hobo/releases/download/v2.0.6/Hobo-2.0.6-45-unsigned.ipa",
+                    "localizedDescription": "Hobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.",
+                    "size": 9784556,
+                    "minOSVersion": "15.0"
+                }
+            ],
+            "subtitle": "Hobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/ashshay/hobo/eee6b6c0f2dd237ff67ce40a67298af32956e70c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "Tieba Frosted",
+            "bundleIdentifier": "dev.local.tiebaFrosted",
+            "developerName": "ashshay",
+            "localizedDescription": "A Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "2.0.2",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/ashshay/TiebaFrosted/releases/download/v2.0.2/TiebaFrosted-2.0.2-2043-unsigned.ipa",
+                    "localizedDescription": "A Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface.",
+                    "size": 11178576,
+                    "minOSVersion": "15.0"
+                }
+            ],
+            "subtitle": "A Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface.",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/ashshay/TiebaFrosted/c67fd57b4c51b24aca574dfb6096d4223d1bf642/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "Antunes",
+            "bundleIdentifier": "com.antunes.app",
+            "developerName": "Anyu1014",
+            "localizedDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android. It offers cross-platform search, favorites and playlists, offline playback, lyrics and custom audio sources.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "5.2",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.2/Antunes-5.2.ipa",
+                    "localizedDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android\u2026",
+                    "size": 13104387,
+                    "minOSVersion": "16.0"
+                }
+            ],
+            "subtitle": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android\u2026",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
             "name": "\u5c0f\u6d63\u718a\u9605\u8bfb",
             "bundleIdentifier": "com.epiboly.legado",
             "developerName": "Aminark",
@@ -110250,31 +111131,6 @@
             "subtitle": "TwinDesk links your iPhone or iPad with a Mac, Windows PC or Linux computer, mirroring its screen or adding a second display while sharing files\u2026",
             "tintColor": "000000",
             "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/TwinDesk/icon.webp",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue",
-                "FastSign AltStore lite"
-            ]
-        },
-        {
-            "name": "MyDouyin",
-            "bundleIdentifier": "dev.margbug.mydouyin.ios",
-            "developerName": "margbug01",
-            "localizedDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with AVFoundation hardware decoding and shares a Go core.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "0.4.17",
-                    "date": "2026-12-25",
-                    "downloadURL": "https://github.com/margbug01/MyDouyin/releases/download/mobile-v0.4.17/mydouyin-ios-0.4.17-unsigned.ipa",
-                    "localizedDescription": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with\u2026",
-                    "size": 18383348,
-                    "minOSVersion": "15.0"
-                }
-            ],
-            "subtitle": "MyDouyin is an open source native client that combines video, live streams, novels, and audiobooks in one app. The iOS version uses UIKit with\u2026",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/MyDouyin/icon.webp",
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
@@ -110349,31 +111205,6 @@
             "subtitle": "GuoDuo is an open source, unofficial client for Hongguo short dramas, built in native SwiftUI and adapted for iPhone Duo foldables, iPad, and\u2026",
             "tintColor": "000000",
             "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GuoDuo/icon.webp",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue",
-                "FastSign AltStore lite"
-            ]
-        },
-        {
-            "name": "Ghost Remote",
-            "bundleIdentifier": "wiki.qaq.GhostRemote",
-            "developerName": "OwnGoal Studio",
-            "localizedDescription": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that device, then tap + and pair with the six-digit code it shows.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "1.7.5",
-                    "date": "2026-12-25",
-                    "downloadURL": "https://github.com/owngoal-dev/iGhostVT/releases/download/v1.7.5-474/GhostRemote-1.7.5-474.ipa",
-                    "localizedDescription": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that\u2026",
-                    "size": 7137097,
-                    "minOSVersion": "15.0"
-                }
-            ],
-            "subtitle": "Ghost Remote turns your iPhone or iPad into a screen and keyboard for terminals running on a computer with iGhostVT. Enable remote access on that\u2026",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GhostRemote/icon.webp",
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
@@ -110563,11 +111394,11 @@
             "localizedDescription": "A native remake of the Game Boy era Pok\u00e9mon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own cartridge dump to play.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
             "versions": [
                 {
-                    "version": "0.1.91",
+                    "version": "0.1.92",
                     "date": "2026-12-25",
-                    "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.91/pokerecomp-0.1.91-ios.ipa",
+                    "downloadURL": "https://github.com/Decryptu/pokerecomp/releases/download/v0.1.92/pokerecomp-0.1.92-ios.ipa",
                     "localizedDescription": "A native remake of the Game Boy era Pok\u00e9mon games, rebuilt for modern devices. It does not include any game data, so you need to supply your own\u2026",
-                    "size": 29874353,
+                    "size": 29890807,
                     "minOSVersion": "15.0"
                 }
             ],
@@ -110674,6 +111505,31 @@
             "subtitle": "OpenUU is a remote desktop tool that can display a single app from another computer as its own window on your iPhone or iPad.",
             "tintColor": "000000",
             "iconURL": "https://raw.githubusercontent.com/onekb/OpenUU/5ac2f5870c4c13fdc0ce875ff92eb3889014fb3b/apps/ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "SideInstaller",
+            "bundleIdentifier": "com.frizzlem.sideinstaller",
+            "developerName": "FrizzleM",
+            "localizedDescription": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can get both sideloading tools running directly on the device.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
+            "versions": [
+                {
+                    "version": "2.7.1",
+                    "date": "2026-12-25",
+                    "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.1/SideInstaller.ipa",
+                    "localizedDescription": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can\u2026",
+                    "size": 13495981,
+                    "minOSVersion": "17.4"
+                }
+            ],
+            "subtitle": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can\u2026",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/a72338653c768b1c5bef9a6a299cf70790650b31/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
@@ -110981,31 +111837,6 @@
             ]
         },
         {
-            "name": "SideInstaller",
-            "bundleIdentifier": "com.frizzlem.sideinstaller",
-            "developerName": "FrizzleM",
-            "localizedDescription": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can get both sideloading tools running directly on the device.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "2.7.0",
-                    "date": "2026-12-24",
-                    "downloadURL": "https://github.com/FrizzleM/SideInstaller/releases/download/v2.7.0/SideInstaller.ipa",
-                    "localizedDescription": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can\u2026",
-                    "size": 13499342,
-                    "minOSVersion": "17.4"
-                }
-            ],
-            "subtitle": "SideInstaller sets up SideStore and LiveContainer on your iPhone without needing a computer. It handles the initial installation for you, so you can\u2026",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/FrizzleM/SideInstaller/a72338653c768b1c5bef9a6a299cf70790650b31/ios-app/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue",
-                "FastSign AltStore lite"
-            ]
-        },
-        {
             "name": "RyukSign",
             "bundleIdentifier": "ryuk2.anoxclan.com",
             "developerName": "faroukbmiled",
@@ -111216,31 +112047,6 @@
             ]
         },
         {
-            "name": "PixAP",
-            "bundleIdentifier": "com.duke486.pixez.ipad",
-            "developerName": "Duke486",
-            "localizedDescription": "PixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI translation, privacy filtering and local reading statistics.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "3.0.1",
-                    "date": "2026-12-24",
-                    "downloadURL": "https://github.com/Duke486/PixAP/releases/download/v3.0.1/PixAP-iOS.ipa",
-                    "localizedDescription": "PixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI\u2026",
-                    "size": 29896885,
-                    "minOSVersion": "26.0"
-                }
-            ],
-            "subtitle": "PixAP is a native Pixiv client for Apple devices, letting you browse illustrations, manga, animated works and novels. It adds offline and AI\u2026",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/PixAP/icon.webp",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue",
-                "FastSign AltStore lite"
-            ]
-        },
-        {
             "name": "Getipa",
             "bundleIdentifier": "com.sngx.getipa",
             "developerName": "\u516c\u4f17\u53f7\u5c11\u5e74\u6b4c\u884cpro",
@@ -111258,31 +112064,6 @@
             "subtitle": "Getipa is a lightweight IPA store client that lets you browse and search IPA projects hosted on GitHub Releases, with local downloads and update\u2026",
             "tintColor": "000000",
             "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Getipa/icon.webp",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue",
-                "FastSign AltStore lite"
-            ]
-        },
-        {
-            "name": "CodeNomad",
-            "bundleIdentifier": "ai.neuralnomads.codenomad",
-            "developerName": "NeuralNomadsAI",
-            "localizedDescription": "CodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "2.1.0",
-                    "date": "2026-12-24",
-                    "downloadURL": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v2.1.0/CodeNomad-ios-2.1.0-unsigned.ipa",
-                    "localizedDescription": "CodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified.",
-                    "size": 39577476,
-                    "minOSVersion": "16.0"
-                }
-            ],
-            "subtitle": "CodeNomad is a workspace for running OpenCode coding agent sessions across your projects from an iPhone or iPad. This build is unmodified.",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/1d3adecc4db47842a9be1a4bcd8801aa5a97da29/images/CodeNomad-Icon.png",
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
@@ -111333,56 +112114,6 @@
             "subtitle": "Flectar Mail is a lightweight email, calendar and contacts app built for speed, keeping all three in one place.",
             "tintColor": "000000",
             "iconURL": "https://raw.githubusercontent.com/flectar/mail/e1d7a50e64f08e5e09e5968833700cb17e09bf4c/platform/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue",
-                "FastSign AltStore lite"
-            ]
-        },
-        {
-            "name": "Antunes",
-            "bundleIdentifier": "com.antunes.app",
-            "developerName": "Anyu1014",
-            "localizedDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android. It offers cross-platform search, favorites and playlists, offline playback, lyrics and custom audio sources.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "5.0",
-                    "date": "2026-12-24",
-                    "downloadURL": "https://github.com/Anyu1014/Antunes/releases/download/5.0/Antunes-5.0.ipa",
-                    "localizedDescription": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android\u2026",
-                    "size": 12961940,
-                    "minOSVersion": "16.0"
-                }
-            ],
-            "subtitle": "Antunes brings NetEase Cloud Music, QQ Music, Kugou, Soda Music and Bodian Music together in one client with a unified interface on iOS and Android\u2026",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Antunes/icon.webp",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue",
-                "FastSign AltStore lite"
-            ]
-        },
-        {
-            "name": "Resonus",
-            "bundleIdentifier": "com.juananzzz.resonus",
-            "developerName": "juananzzz",
-            "localizedDescription": "Resonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "0.8.14",
-                    "date": "2026-12-24",
-                    "downloadURL": "https://github.com/juananzzz/resonus/releases/download/v0.8.14/resonus-v0.8.14.ipa",
-                    "localizedDescription": "Resonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files.",
-                    "size": 24094908,
-                    "minOSVersion": "16.4"
-                }
-            ],
-            "subtitle": "Resonus is a music player that streams from Navidrome, Subsonic, Jellyfin and Ampache servers and also plays your local files.",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/juananzzz/resonus/28048d89fd5c0c6fa4a49a48a2e7f068f84780a6/assets/images/icon.png",
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
@@ -111466,111 +112197,6 @@
             ]
         },
         {
-            "name": "WQ Files",
-            "bundleIdentifier": "cz.kolbi.wqfiles",
-            "developerName": "kolbicz",
-            "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite databases, and back up, restore or clear app data without a jailbreak or kernel exploit.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "0.9.92",
-                    "date": "2026-12-24",
-                    "downloadURL": "https://github.com/kolbicz/WQFiles/releases/download/v0.9.92/WQFiles.ipa",
-                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
-                    "size": 4390961,
-                    "minOSVersion": "15.0"
-                },
-                {
-                    "version": "0.9.91",
-                    "date": "2026-12-23",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2099-WQFiles%200.9.91.ipa",
-                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
-                    "size": 4370774,
-                    "minOSVersion": "15.0"
-                },
-                {
-                    "version": "0.9.75",
-                    "date": "2026-12-18",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1971-WQFiles%200.9.75.ipa",
-                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
-                    "size": 4056626,
-                    "minOSVersion": "15.0"
-                },
-                {
-                    "version": "0.9.74",
-                    "date": "2026-12-17",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1944-WQFiles%200.9.74.ipa",
-                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
-                    "size": 4032978,
-                    "minOSVersion": "15.0"
-                },
-                {
-                    "version": "0.9.73",
-                    "date": "2026-12-16",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1929-WQFiles%200.9.73.ipa",
-                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
-                    "size": 4009125,
-                    "minOSVersion": "15.0"
-                },
-                {
-                    "version": "0.9.72",
-                    "date": "2026-12-14",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1879-WQFiles%200.9.72.ipa",
-                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
-                    "size": 3983302,
-                    "minOSVersion": "15.0"
-                },
-                {
-                    "version": "0.9.71",
-                    "date": "2026-12-13",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1856-WQFiles%200.9.71.ipa",
-                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
-                    "size": 3893984,
-                    "minOSVersion": "15.0"
-                },
-                {
-                    "version": "0.9.63",
-                    "date": "2026-12-12",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1842-WQFiles%200.9.63.ipa",
-                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
-                    "size": 3775340,
-                    "minOSVersion": "15.0"
-                },
-                {
-                    "version": "0.9.62",
-                    "date": "2026-12-12",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1841-WQFiles%200.9.62.ipa",
-                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
-                    "size": 3755035,
-                    "minOSVersion": "15.0"
-                },
-                {
-                    "version": "0.9.61",
-                    "date": "2026-12-12",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1840-WQFiles%200.9.61.ipa",
-                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
-                    "size": 3725934,
-                    "minOSVersion": "16.0"
-                },
-                {
-                    "version": "0.9.51",
-                    "date": "2026-12-10",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/1803-WQFiles%200.9.51.ipa",
-                    "localizedDescription": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
-                    "size": 3678660,
-                    "minOSVersion": "26.0"
-                }
-            ],
-            "subtitle": "WQ Files is a file browser and app data manager for iOS 26 and 27 that lets you browse other apps' containers, edit plists, hex and SQLite\u2026",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/WQFiles/icon.webp",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue",
-                "FastSign AltStore lite"
-            ]
-        },
-        {
             "name": "ServerBox",
             "bundleIdentifier": "com.lollipopkit.toolbox",
             "developerName": "lollipopkit",
@@ -111638,31 +112264,6 @@
             "subtitle": "CoolapkDesktop is an unofficial third-party client for Coolapk, the Chinese tech community app, built with Tauri 2, Vue 3 and Rust. It lets you\u2026",
             "tintColor": "000000",
             "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/icon.webp",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue",
-                "FastSign AltStore lite"
-            ]
-        },
-        {
-            "name": "APP",
-            "bundleIdentifier": "com.pxx917144686.App",
-            "developerName": "pxx917144686",
-            "localizedDescription": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "3.3.1",
-                    "date": "2026-12-24",
-                    "downloadURL": "https://github.com/pxx917144686/APP/releases/download/3.3.1/APP_3.3.1.ipa",
-                    "localizedDescription": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
-                    "size": 70117452,
-                    "minOSVersion": "17.0"
-                }
-            ],
-            "subtitle": "A tool for browsing and downloading App Store and TestFlight apps, managing IPA files, and signing and installing apps with your own certificates.",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/APP/icon.webp",
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
@@ -111968,14 +112569,6 @@
                     "minOSVersion": "17.0"
                 },
                 {
-                    "version": "1.8.0-eb349e",
-                    "date": "2026-12-23",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2102-BitChord%201.8.0.ipa",
-                    "localizedDescription": "BitChord is a YouTube music client with an Apple Music style interface, word synced lyrics, lossless and Dolby Atmos playback where available, and\u2026",
-                    "size": 66683018,
-                    "minOSVersion": "17.0"
-                },
-                {
                     "version": "1.7.0",
                     "date": "2026-12-21",
                     "downloadURL": "https://fastsign.dev/d/q9k2v85w/ipavault/2031-BitChord%201.7.0.ipa",
@@ -112103,8 +112696,7 @@
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
-                "FastSign full catalogue",
-                "FastSign AltStore lite"
+                "FastSign full catalogue"
             ]
         },
         {
@@ -112589,30 +113181,6 @@
             "subtitle": "Audion is a music player for your own library, with synced lyrics, themes and self-hosted streaming. This build is unmodified.",
             "tintColor": "000000",
             "iconURL": "https://raw.githubusercontent.com/dupitydumb/Audion/8a0d1155a3add7946d6abf97f206e4b39ee53f58/src-tauri/AudionLogo.png",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
-            "name": "\u6781\u7b80TV",
-            "bundleIdentifier": "com.aiyakuaile.tvlive",
-            "developerName": "aiyakuaile",
-            "localizedDescription": "A simple IPTV and video player for watching live channels and on-demand sources you add yourself, with a Chinese-language interface. No tweaks are bundled, so it runs as the developer built it.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "3.0.2",
-                    "date": "2026-12-23",
-                    "downloadURL": "https://github.com/aiyakuaile/easy_tv_live/releases/download/3.0.2/easyTV-3.0.2.ipa",
-                    "localizedDescription": "A simple IPTV and video player for watching live channels and on-demand sources you add yourself, with a Chinese-language interface. No tweaks are\u2026",
-                    "size": 17991851,
-                    "minOSVersion": "15.6"
-                }
-            ],
-            "subtitle": "A simple IPTV and video player for watching live channels and on-demand sources you add yourself, with a Chinese-language interface. No tweaks are\u2026",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/aiyakuaile/easy_tv_live/b019f96d41dfe704551ca5881a159eeec51d4c8e/ios/Runner/Assets.xcassets/AppIcon.appiconset/icon-1024.png",
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
@@ -113708,30 +114276,6 @@
             ]
         },
         {
-            "name": "BiliSail",
-            "bundleIdentifier": "dev.bilisail.bilisail",
-            "developerName": "CKopoer",
-            "localizedDescription": "BiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments, cloud watch history, local resume, and a download queue with offline playback.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "1.3.4",
-                    "date": "2026-12-22",
-                    "downloadURL": "https://github.com/CKopoer/BiliSail/releases/download/v1.3.4+1/BiliSail-1.3.4+1-ios-arm64-unsigned.ipa",
-                    "localizedDescription": "BiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments\u2026",
-                    "size": 49021933,
-                    "minOSVersion": "15.0"
-                }
-            ],
-            "subtitle": "BiliSail is a video and live-stream player for watching videos, films, live broadcasts, and courses. It adds multi-tab browsing, on-screen comments\u2026",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/BiliSail/icon.webp",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
             "name": "Kite",
             "bundleIdentifier": "app.kitemaps.ios",
             "developerName": "MatteoFX1",
@@ -113773,30 +114317,6 @@
             "subtitle": "An experimental Xbox 360 emulator for iOS, ported from Xenia. It requires JIT and your own game dumps to run anything.",
             "tintColor": "000000",
             "iconURL": "https://raw.githubusercontent.com/xenios-jp/XeniOS/a743863e5a1d0c773e113d7ac262d81ee1bea1a2/assets/apple/XeniOSAssets.xcassets/AppIconLight.appiconset/Icon1024.png",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
-            "name": "Thunder",
-            "bundleIdentifier": "com.hjiangsu.thunder",
-            "developerName": "thunder-app",
-            "localizedDescription": "Thunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "0.9.0",
-                    "date": "2026-12-22",
-                    "downloadURL": "https://github.com/thunder-app/thunder/releases/download/0.9.0/thunder-v0.9.0.ipa",
-                    "localizedDescription": "Thunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers.",
-                    "size": 36424620,
-                    "minOSVersion": "15.0"
-                }
-            ],
-            "subtitle": "Thunder is an open source client for browsing and posting on Lemmy and PieFed communities across the fediverse, with no ads or trackers.",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/thunder-app/thunder/5de6adb5c333f8787d47e9c6e936e8bcbeda5a43/fastlane/metadata/android/en-US/images/icon.png",
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
@@ -113876,30 +114396,6 @@
             ]
         },
         {
-            "name": "ipatool",
-            "bundleIdentifier": "rs.ipatool.ios",
-            "developerName": "Kosthi",
-            "localizedDescription": "A command-line style utility for iOS that downloads and downgrades App Store apps using your own Apple account. It is aimed at users who need older versions of apps or want to pull IPA files directly from Apple's servers.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "0.5.2",
-                    "date": "2026-12-22",
-                    "downloadURL": "https://github.com/Kosthi/ipatool-rs/releases/download/v0.5.2/ipatool-ios.ipa",
-                    "localizedDescription": "A command-line style utility for iOS that downloads and downgrades App Store apps using your own Apple account. It is aimed at users who need older\u2026",
-                    "size": 5946547,
-                    "minOSVersion": "15.0"
-                }
-            ],
-            "subtitle": "A command-line style utility for iOS that downloads and downgrades App Store apps using your own Apple account. It is aimed at users who need older\u2026",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/Kosthi/ipatool-rs/eec9f54aad93dbe573655b012638d455975ed6ca/ios/Assets.xcassets/AppIcon.appiconset/AppIcon-1024x1024.png",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
             "name": "GestaltX",
             "bundleIdentifier": "com.huami.gestultx",
             "developerName": "huamidev",
@@ -113917,30 +114413,6 @@
             "subtitle": "GestaltX is a MobileGestalt editor for iOS 27 that lets you change region codes and sales regions, apply device presets, back up your current\u2026",
             "tintColor": "000000",
             "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/GestaltX/icon.webp",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
-            "name": "Fila",
-            "bundleIdentifier": "wiki.qaq.fila",
-            "developerName": "owngoal-dev",
-            "localizedDescription": "Fila is a file manager for browsing your own files, archives and SMB network shares in one place.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "0.8.12",
-                    "date": "2026-12-22",
-                    "downloadURL": "https://github.com/owngoal-dev/Fila/releases/download/v0.8.12/Fila_0.8.12.ipa",
-                    "localizedDescription": "Fila is a file manager for browsing your own files, archives and SMB network shares in one place.",
-                    "size": 21228688,
-                    "minOSVersion": "15.0"
-                }
-            ],
-            "subtitle": "Fila is a file manager for browsing your own files, archives and SMB network shares in one place.",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/owngoal-dev/Fila/45a99e2b383613c0f34982b773e535fdcf638086/Documentation/Site/icon.png",
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
@@ -114420,30 +114892,6 @@
             ]
         },
         {
-            "name": "Hobo",
-            "bundleIdentifier": "com.hobo.app",
-            "developerName": "ashshay",
-            "localizedDescription": "Hobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "1.21.0",
-                    "date": "2026-12-21",
-                    "downloadURL": "https://github.com/ashshay/hobo/releases/download/v1.21.0/Hobo-1.21.0-41-unsigned.ipa",
-                    "localizedDescription": "Hobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.",
-                    "size": 9438141,
-                    "minOSVersion": "15.0"
-                }
-            ],
-            "subtitle": "Hobo is a third-party client for Weibo, the Chinese social network, with its interface in Chinese.",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/ashshay/hobo/eee6b6c0f2dd237ff67ce40a67298af32956e70c/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
             "name": "Gen1Recomp",
             "bundleIdentifier": "com.theboisclub.gen1recompplusplus",
             "developerName": "bryanthaboi",
@@ -114509,30 +114957,6 @@
             "subtitle": "A client for connecting to your own AI chat servers, including Open WebUI, LibreChat, and Ollama. It lets you chat with self-hosted models through\u2026",
             "tintColor": "000000",
             "iconURL": "https://raw.githubusercontent.com/cogwheel0/conduit/213376a386d994d561f856c859eeea4070e62e9d/ios/Runner/Assets.xcassets/AppIcon.appiconset/AppIcon~ios-marketing.png",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
-            "name": "Azusa Player",
-            "bundleIdentifier": "com.noxplay.noxplayer",
-            "developerName": "lovegaoshi",
-            "localizedDescription": "Azusa Player is a music player that plays audio from Bilibili and other sources, with playlists and lyrics support.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "4.4.3",
-                    "date": "2026-12-21",
-                    "downloadURL": "https://github.com/lovegaoshi/azusa-player-mobile/releases/download/master-build-2026-12-21/APM.ipa",
-                    "localizedDescription": "Azusa Player is a music player that plays audio from Bilibili and other sources, with playlists and lyrics support.",
-                    "size": 39030933,
-                    "minOSVersion": "16.6"
-                }
-            ],
-            "subtitle": "Azusa Player is a music player that plays audio from Bilibili and other sources, with playlists and lyrics support.",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/lovegaoshi/azusa-player-mobile/f691eedc56c35a61991ae9138cbbb2b6e781ff84/docs/static/img/apm-logo.png",
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
@@ -115021,30 +115445,6 @@
             "subtitle": "Whaleness is a client for DeepSeek Harness that lets you view your workspaces, conversations and agent activity from your computer on your phone.",
             "tintColor": "000000",
             "iconURL": "https://raw.githubusercontent.com/Clarklevis1995/dsh-mobile/a0974c56747dc6c4d7f842a5d2791aac5c63b680/DeepSeekHarnessMobile/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-light.png",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
-            "name": "Tieba Frosted",
-            "bundleIdentifier": "dev.local.tiebaFrosted",
-            "developerName": "ashshay",
-            "localizedDescription": "A Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "1.6.0",
-                    "date": "2026-12-20",
-                    "downloadURL": "https://github.com/ashshay/TiebaFrosted/releases/download/v1.6.0/TiebaFrosted-1.6.0-2038-unsigned.ipa",
-                    "localizedDescription": "A Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface.",
-                    "size": 11024304,
-                    "minOSVersion": "15.0"
-                }
-            ],
-            "subtitle": "A Chinese-language client for Baidu Tieba forums, styled with a frosted glass interface.",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/ashshay/TiebaFrosted/c67fd57b4c51b24aca574dfb6096d4223d1bf642/ios/Runner/Assets.xcassets/AppIcon.appiconset/Icon-App-1024x1024@1x.png",
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
@@ -118638,30 +119038,6 @@
             ]
         },
         {
-            "name": "Andarium",
-            "bundleIdentifier": "com.imxieyi.andarium",
-            "developerName": "imxieyi",
-            "localizedDescription": "Andarium runs the Android system on iPhone and iPad, built on the Kernarium runtime that runs a real Linux kernel natively and emulates only app code, with graphics drawn through Metal.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "1.3",
-                    "date": "2026-12-15",
-                    "downloadURL": "https://github.com/imxieyi/Kernarium/releases/download/andarium-1.3/Andarium-1.3-20.ipa",
-                    "localizedDescription": "Andarium runs the Android system on iPhone and iPad, built on the Kernarium runtime that runs a real Linux kernel natively and emulates only app\u2026",
-                    "size": 1274099672,
-                    "minOSVersion": "26.0"
-                }
-            ],
-            "subtitle": "Andarium runs the Android system on iPhone and iPad, built on the Kernarium runtime that runs a real Linux kernel natively and emulates only app\u2026",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Andarium/icon.webp",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
             "name": "AirBeep",
             "bundleIdentifier": "com.linkpass888.airbeep",
             "developerName": "LinkPass888",
@@ -120807,38 +121183,6 @@
             ]
         },
         {
-            "name": "Mirarr",
-            "bundleIdentifier": "com.example.Mirarr",
-            "developerName": "mirarr-app",
-            "localizedDescription": "Mirarr is a movie and TV streaming app that aims to simplify finding and watching films and shows. This build is a refreshed IPA of the app.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "3.3.6",
-                    "date": "2026-12-09",
-                    "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/3.3.6/mirarr.ipa",
-                    "localizedDescription": "Mirarr is a movie and TV streaming app that aims to simplify finding and watching films and shows. This build is a refreshed IPA of the app.",
-                    "size": 11801168,
-                    "minOSVersion": "13.0"
-                },
-                {
-                    "version": "1.7.0",
-                    "date": "2024-12-21",
-                    "downloadURL": "https://github.com/mirarr-app/mirarr/releases/download/1.7.0/mirarr.ipa",
-                    "localizedDescription": "Mirarr is a movie and TV streaming app that aims to simplify finding and watching films and shows. This build is a refreshed IPA of the app.",
-                    "size": 25967541,
-                    "minOSVersion": "12.0"
-                }
-            ],
-            "subtitle": "Mirarr is a movie and TV streaming app that aims to simplify finding and watching films and shows. This build is a refreshed IPA of the app.",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/mirarr-app/mirarr/68b46b2c72b0f6eecca863081afd3891d1911668/ios/Runner/Assets.xcassets/AppIcon.appiconset/1024.png",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
             "name": "Cellular",
             "bundleIdentifier": "com.example.tether",
             "developerName": "amirwmr",
@@ -120952,30 +121296,6 @@
             "subtitle": "Coloring Book is a calm coloring app for adults and kids, where you pick a picture, choose colors and fill it in stroke by stroke. This build\u2026",
             "tintColor": "000000",
             "iconURL": "https://fastsign.dev/tg-icon/blatants/14026.png",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
-            "name": "Spotube",
-            "bundleIdentifier": "org.spotube.spotube.Spotube",
-            "developerName": "team-spotube",
-            "localizedDescription": "Spotube is an open-source music streaming app that pulls metadata, playlists, and audio from sources you choose via community plugins. It offers time-synced lyrics, downloadable tracks, and no telemetry or user data collection.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "1.0",
-                    "date": "2026-12-08",
-                    "downloadURL": "https://github.com/team-spotube/spotube/releases/download/v6.2.0/Spotube-ios.ipa",
-                    "localizedDescription": "Spotube is an open-source music streaming app that pulls metadata, playlists, and audio from sources you choose via community plugins. It offers\u2026",
-                    "size": 47659467,
-                    "minOSVersion": "15.0"
-                }
-            ],
-            "subtitle": "Spotube is an open-source music streaming app that pulls metadata, playlists, and audio from sources you choose via community plugins. It offers\u2026",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Spotube/icon.webp",
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
@@ -124877,30 +125197,6 @@
             ]
         },
         {
-            "name": "Aventuras",
-            "bundleIdentifier": "com.karelian.aventura",
-            "developerName": "AventurasTeam",
-            "localizedDescription": "Aventuras is a text adventure and collaborative fiction app where you pick the AI model and it keeps track of the story and world as you go.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "0.7.13",
-                    "date": "2026-11-16",
-                    "downloadURL": "https://github.com/AventurasTeam/Aventuras/releases/download/v0.7.13/Aventuras_v0.7.13_ios-arm64-unsigned.ipa",
-                    "localizedDescription": "Aventuras is a text adventure and collaborative fiction app where you pick the AI model and it keeps track of the story and world as you go.",
-                    "size": 17837588,
-                    "minOSVersion": "26.0"
-                }
-            ],
-            "subtitle": "Aventuras is a text adventure and collaborative fiction app where you pick the AI model and it keeps track of the story and world as you go.",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/AventurasTeam/Aventuras/7ca49a037ec62b66855c119b28e04763530e3bc5/src-tauri/icons/ios/AppIcon-512@2x.png",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
             "name": "Aria",
             "bundleIdentifier": "com.poppingmoon.aria",
             "developerName": "poppingmoon",
@@ -125854,30 +126150,6 @@
             "subtitle": "Chisato is an anime companion app for tracking what you watch, following the seasonal schedule, sharing lists with friends, and finding your next\u2026",
             "tintColor": "000000",
             "iconURL": "https://fastsign.dev/tg-icon/sa1y0miii/15841.png",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
-            "name": "9Kings",
-            "bundleIdentifier": "com.playdigious.9kings",
-            "developerName": "@kamohacks",
-            "localizedDescription": "9Kings is a fast-paced roguelike kingdom builder where you grow an empire, craft a deck and fight massive battles. This build unlocks the full game, including all kings, quests, multiplayer and premium content, and adds an iGameGod overlay for memory editing, speed control and touch recording.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "1.0.5",
-                    "date": "2026-11-10",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/kamohacks/16958-9Kings%20-%20KamoHacks%20%5B1.0.5%5D.ipa",
-                    "localizedDescription": "9Kings is a fast-paced roguelike kingdom builder where you grow an empire, craft a deck and fight massive battles. This build unlocks the full game\u2026",
-                    "size": 165240549,
-                    "minOSVersion": "10.0"
-                }
-            ],
-            "subtitle": "Tweaks: iGameGod",
-            "tintColor": "000000",
-            "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16958.png",
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
@@ -128597,30 +128869,6 @@
             ]
         },
         {
-            "name": "MicYou",
-            "bundleIdentifier": "com.chouchiu.micyou",
-            "developerName": "MicYou-Dev",
-            "localizedDescription": "MicYou turns your iPhone or iPad into a wireless microphone for your computer, with a companion MicYou app required on the desktop side. The interface is in Chinese.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "1.2.1",
-                    "date": "2026-10-22",
-                    "downloadURL": "https://github.com/MicYou-Dev/MicYou-iOS/releases/download/v1.2.1/MicYou-1.2.1.ipa",
-                    "localizedDescription": "MicYou turns your iPhone or iPad into a wireless microphone for your computer, with a companion MicYou app required on the desktop side. The\u2026",
-                    "size": 3200364,
-                    "minOSVersion": "17.0"
-                }
-            ],
-            "subtitle": "MicYou turns your iPhone or iPad into a wireless microphone for your computer, with a companion MicYou app required on the desktop side. The\u2026",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/MicYou-Dev/MicYou-iOS/b825dba8c5221abfac19a0af1b4bf3ebec9fa067/docs/images/app-icon.png",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
             "name": "Ksign",
             "bundleIdentifier": "nya.asami.ksign",
             "developerName": "Nyasami",
@@ -129749,30 +129997,6 @@
             "subtitle": "Romance Club is an interactive story game where you make choices that shape romance, adventure, and mystery plots with illustrated characters. This\u2026",
             "tintColor": "000000",
             "iconURL": "https://fastsign.dev/tg-icon/ipa-dark/1811.png",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
-            "name": "Aether",
-            "bundleIdentifier": "com.baimoqilin.aether",
-            "developerName": "Zhou-Shilin",
-            "localizedDescription": "Aether is a general-purpose AI agent that runs on your phone, with tool use and extensions.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "2.1.7",
-                    "date": "2026-10-11",
-                    "downloadURL": "https://github.com/Zhou-Shilin/Aether/releases/download/2.1.7/Aether-2.1.7.ipa",
-                    "localizedDescription": "Aether is a general-purpose AI agent that runs on your phone, with tool use and extensions.",
-                    "size": 68172193,
-                    "minOSVersion": "17.0"
-                }
-            ],
-            "subtitle": "Aether is a general-purpose AI agent that runs on your phone, with tool use and extensions.",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/Zhou-Shilin/Aether/734b4e8b3ce5e8bd40cfa8e548046270ea5832d9/iosApp/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
@@ -130964,30 +131188,6 @@
             ]
         },
         {
-            "name": "Golf Battle",
-            "bundleIdentifier": "games.onebutton.golfbattle",
-            "developerName": "@kamohacks",
-            "localizedDescription": "Golf Battle is a multiplayer mini golf game where you face real players in 1v1 or with up to six friends. This build adds iGameGod for memory editing, speed control and touch recording, plus an automatic hole in one that can get you banned if used carelessly.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "2.25.0",
-                    "date": "2026-09-30",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/kamohacks/16682-Golf%20Battle%20-%20KamoHacks%20%5B2.25.0%5D.ipa",
-                    "localizedDescription": "Golf Battle is a multiplayer mini golf game where you face real players in 1v1 or with up to six friends. This build adds iGameGod for memory\u2026",
-                    "size": 90159814,
-                    "minOSVersion": "10.0"
-                }
-            ],
-            "subtitle": "Tweaks: iGameGod",
-            "tintColor": "000000",
-            "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16682.png",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
             "name": "Bike Race",
             "bundleIdentifier": "com.topfreegames.bikeracefree",
             "developerName": "@kamohacks",
@@ -131053,30 +131253,6 @@
             "subtitle": "Tweaks: iGameGod",
             "tintColor": "000000",
             "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16673.png",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
-            "name": "Soccer Champs",
-            "bundleIdentifier": "com.monkeyibrowstudios.worldsoccerchamps",
-            "developerName": "@kamohacks",
-            "localizedDescription": "Soccer Champs is a football management game where you run any club or national team, simulating seasons or playing the big moments yourself. This build adds free in-app purchases and a Bux modifier, and you should restart the game after each purchase for the changes to stick.\n\nGet pinged when any of your tweaks update. Free on Discord:\nhttps://discord.gg/mnJjP5qJRC",
-            "versions": [
-                {
-                    "version": "2026.12",
-                    "date": "2026-09-28",
-                    "downloadURL": "https://fastsign.dev/d/q9k2v85w/kamohacks/16668-Soccer%20Champs%20-%20KamoHacks%20%5B2026.12%5D.ipa",
-                    "localizedDescription": "Soccer Champs is a football management game where you run any club or national team, simulating seasons or playing the big moments yourself. This\u2026",
-                    "size": 186966670,
-                    "minOSVersion": "10.0"
-                }
-            ],
-            "subtitle": "Tweaks: iGameGod, FileChekingCore",
-            "tintColor": "000000",
-            "iconURL": "https://fastsign.dev/tg-icon/kamohacks/16668.png",
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
@@ -171718,16 +171894,16 @@
             "name": "AppTesters",
             "url": "https://repository.apptesters.org/",
             "status": "ok",
-            "appCount": 11075,
-            "validApps": 10886,
+            "appCount": 11077,
+            "validApps": 10888,
             "rejectedApps": 189
         },
         {
             "name": "CyPwn",
             "url": "https://ipa.cypwn.xyz/cypwn.json",
             "status": "ok",
-            "appCount": 209,
-            "validApps": 209,
+            "appCount": 210,
+            "validApps": 210,
             "rejectedApps": 0
         },
         {
@@ -172254,16 +172430,16 @@
             "name": "FastSign full catalogue",
             "url": "https://fastsign.dev/repo.json",
             "status": "ok",
-            "appCount": 16522,
-            "validApps": 16522,
+            "appCount": 16533,
+            "validApps": 16533,
             "rejectedApps": 0
         },
         {
             "name": "FastSign AltStore lite",
             "url": "https://fastsign.dev/repo.lite.altstore.json",
             "status": "ok",
-            "appCount": 97,
-            "validApps": 97,
+            "appCount": 120,
+            "validApps": 120,
             "rejectedApps": 0
         },
         {
