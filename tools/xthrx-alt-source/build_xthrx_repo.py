@@ -108,6 +108,10 @@ def normalize_app(raw):
             if value:
                 entry[field] = value
 
+        checksum = clean_text(version.get("sha256"), 64).lower()
+        if re.fullmatch(r"[0-9a-f]{64}", checksum):
+            entry["sha256"] = checksum
+
         key = (version_name, build, download)
         if key not in seen:
             seen.add(key)
