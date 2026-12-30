@@ -3,6 +3,7 @@
 import concurrent.futures
 import json
 import os
+import re
 from datetime import datetime, timezone
 from pathlib import Path
 from urllib.parse import urlparse
