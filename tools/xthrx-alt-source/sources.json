@@ -584,6 +584,12 @@
       "name": "Winston AltStore",
       "url": "https://raw.githubusercontent.com/lo-cafe/winston-altstore/main/apps.json",
       "verification": "candidate"
+    },
+    {
+      "name": "Dopamine (official)",
+      "url": "https://api.github.com/repos/opa334/Dopamine/releases/latest",
+      "local_path": "tools/xthrx-alt-source/generated/dopamine.json",
+      "verification": "first-party-upstream-release"
     }
   ]
 }
