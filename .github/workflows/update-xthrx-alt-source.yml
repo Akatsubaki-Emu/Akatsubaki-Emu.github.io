@@ -47,6 +47,9 @@ jobs:
       - name: Refresh official Akatsubaki Emu release feeds
         working-directory: tools/xthrx-alt-source
         run: python sync_akatsubaki_source.py
+      - name: Refresh and validate official Dopamine IPA metadata
+        working-directory: tools/xthrx-alt-source
+        run: python sync_dopamine_source.py
       - name: Fetch, normalize and merge configured feeds
         working-directory: tools/xthrx-alt-source
         env:
