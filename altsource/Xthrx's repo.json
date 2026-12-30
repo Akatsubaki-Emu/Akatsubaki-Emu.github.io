@@ -3425,8 +3425,7 @@
             "xthrxSources": [
                 "AppTesters",
                 "ThuthuatJB",
-                "FastSign full catalogue",
-                "FastSign AltStore lite"
+                "FastSign full catalogue"
             ]
         },
         {
@@ -3753,8 +3752,7 @@
             "xthrxSources": [
                 "AppTesters",
                 "ThuthuatJB",
-                "FastSign full catalogue",
-                "FastSign AltStore lite"
+                "FastSign full catalogue"
             ]
         },
         {
@@ -103397,8 +103395,17 @@
             "versions": [
                 {
                     "version": "1.0.0",
+                    "date": "2026-12-30T18:15:56Z",
+                    "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1865.ipa",
+                    "localizedDescription": "iCube nightly #1865 \u00b7 unsigned iOS build",
+                    "size": 146107629,
+                    "buildVersion": "1865",
+                    "minOSVersion": "17.0"
+                },
+                {
+                    "version": "1.0.0",
                     "date": "2026-12-30T17:53:46Z",
-                    "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1862.ipa",
+                    "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1862/Non-Jailbroken.ipa",
                     "localizedDescription": "iCube nightly #1862 \u00b7 unsigned iOS build",
                     "size": 146101082,
                     "buildVersion": "1862",
@@ -103488,9 +103495,9 @@
                 {
                     "version": "1.0.0",
                     "date": "2026-12-30",
-                    "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1862.ipa",
+                    "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha/Non-Jailbroken-1865.ipa",
                     "localizedDescription": "iCube is a GameCube and Wii emulator for iOS and Apple TV, built on the Dolphin emulator and forked from DolphiniOS. It supports MFi, PlayStation\u2026",
-                    "size": 146101082,
+                    "size": 146107629,
                     "minOSVersion": "17.0"
                 },
                 {
@@ -103563,15 +103570,6 @@
                     "localizedDescription": "iCube nightly #1739 \u00b7 unsigned iOS build",
                     "size": 145952909,
                     "buildVersion": "1739",
-                    "minOSVersion": "17.0"
-                },
-                {
-                    "version": "1.0.0",
-                    "date": "2026-12-28T12:42:28Z",
-                    "downloadURL": "https://github.com/Provenance-Emu/iCube/releases/download/alpha-1737/Non-Jailbroken.ipa",
-                    "localizedDescription": "iCube nightly #1737 \u00b7 unsigned iOS build",
-                    "size": 145929562,
-                    "buildVersion": "1737",
                     "minOSVersion": "17.0"
                 }
             ],
@@ -110646,12 +110644,12 @@
             "localizedDescription": "It's free. Come see what a signer should feel like.\n\n\u2022 Tap Get. Done. Fast, seamless installs.\n\u2022 A full app store with proper categories.\n\u2022 Updates itself in one tap.\n\u2022 Your apps update in one tap too.\n\u2022 Import any cert in one tap. It figures out the rest.\n\u2022 All your certs at a glance: days left, revoked or fine.\n\nIdeas or bugs? Join our Discord: fastsign.dev/discord. We add features and fix things fast.",
             "versions": [
                 {
-                    "version": "1.4",
+                    "version": "1.4.1",
                     "date": "2026-12-30",
-                    "downloadURL": "https://fastsign.dev/ios/builds/FastSign-1.4-19.ipa",
-                    "localizedDescription": "Add your own tweaks in Customise, just drop in a .deb or .dylib. Faster signing is now on for everyone. Zips with several certificates add all of them. Tweaked apps like Instagram can show full notifications again once you reinstall them. Plus your apps on the Library page and lots of fixes.",
-                    "size": 5399910,
-                    "buildVersion": "19",
+                    "downloadURL": "https://fastsign.dev/ios/builds/FastSign-1.4.1-20.ipa",
+                    "localizedDescription": "Install over apps from Feather and other signers without deleting them first, as long as it's the same certificate. The button is now Get, Update or Reinstall, so you can always install. You can also hide updates for an app, clear app files in Settings, see which tweaks are in an app you import, and turn on Fix importing files in Tweaks if an app can't open your files. Plus lots of fixes.",
+                    "size": 5486702,
+                    "buildVersion": "20",
                     "minOSVersion": "17.0"
                 }
             ],
@@ -110663,6 +110661,39 @@
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
                 "FastSign full catalogue"
+            ]
+        },
+        {
+            "name": "Cyanide Terminus",
+            "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
+            "developerName": "@ipavault",
+            "localizedDescription": "Uses hotd0g, an iOS exploit that can read and change other apps' files. Contains kernel exploit code, the kind jailbreak tools use.\n\nCyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who want jailbreak-style customization while staying on a stock, unjailbroken device.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+            "versions": [
+                {
+                    "version": "2.0.10",
+                    "date": "2026-12-30",
+                    "downloadURL": "https://fastsign.dev/d/2481bwzr/ipavault/2245-Cyanide%202.0.10%20Beta%208.ipa",
+                    "localizedDescription": "Uses hotd0g, an iOS exploit that can read and change other apps' files. Contains kernel exploit code, the kind jailbreak tools use.\n\nCyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who\u2026",
+                    "size": 8261975,
+                    "minOSVersion": "17.0"
+                },
+                {
+                    "version": "1.42.0",
+                    "date": "2026-12-14",
+                    "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0/Cyanide-1.42.0.ipa",
+                    "localizedDescription": "Contains kernel exploit code, the kind jailbreak tools use.\n\nCyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who\u2026",
+                    "size": 7389946,
+                    "minOSVersion": "16.0"
+                }
+            ],
+            "subtitle": "Cyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who\u2026",
+            "tintColor": "000000",
+            "iconURL": "https://fastsign.dev/tg-icon/ipavault/2245.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
             ]
         },
         {
@@ -111112,6 +111143,56 @@
             ]
         },
         {
+            "name": "Remote Control",
+            "bundleIdentifier": "com.rc.ios",
+            "developerName": "Peteroooooooo",
+            "localizedDescription": "Remote Control lets you access your computers from your phone with remote desktop, terminal and file transfer, all without needing an account. The interface is in Chinese.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+            "versions": [
+                {
+                    "version": "1.5.7",
+                    "date": "2026-12-30",
+                    "downloadURL": "https://github.com/Peteroooooooo/remote-control/releases/download/v1.5.7/remote-control-ios-unsigned.ipa",
+                    "localizedDescription": "Remote Control lets you access your computers from your phone with remote desktop, terminal and file transfer, all without needing an account. The\u2026",
+                    "size": 11345309,
+                    "minOSVersion": "16.0"
+                }
+            ],
+            "subtitle": "Remote Control lets you access your computers from your phone with remote desktop, terminal and file transfer, all without needing an account. The\u2026",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/Peteroooooooo/remote-control/926b9ca655ed774fed5b9e18e7e163ee60b28caa/apps/rc-ios/RemoteControl/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
+            "name": "NextTodo",
+            "bundleIdentifier": "cn.juniexd.nexttodo",
+            "developerName": "JunieXD",
+            "localizedDescription": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and supports Chinese and English.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
+            "versions": [
+                {
+                    "version": "1.9.1528",
+                    "date": "2026-12-30",
+                    "downloadURL": "https://github.com/JunieXD/NextTodo/releases/download/v1.9.1528/NextTodo-ios.ipa",
+                    "localizedDescription": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and\u2026",
+                    "size": 13360555,
+                    "minOSVersion": "16.4"
+                }
+            ],
+            "subtitle": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and\u2026",
+            "tintColor": "000000",
+            "iconURL": "https://raw.githubusercontent.com/JunieXD/NextTodo/2f58b961d6d306f53a5e3e3e0c5561b0b3b7ec31/apps/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
+            "xthrxSource": "FastSign full catalogue",
+            "xthrxSourceURL": "https://fastsign.dev/repo.json",
+            "xthrxSources": [
+                "FastSign full catalogue",
+                "FastSign AltStore lite"
+            ]
+        },
+        {
             "name": "Wrath",
             "bundleIdentifier": "app.wrath.downloader",
             "developerName": "DjangoCustard225",
@@ -111526,11 +111607,11 @@
             "localizedDescription": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
             "versions": [
                 {
-                    "version": "3.9.2",
+                    "version": "3.9.3",
                     "date": "2026-12-30",
-                    "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.9.2/apl-tv-ios.ipa",
+                    "downloadURL": "https://github.com/Knikt/APL-TV/releases/download/v3.9.3/apl-tv-ios.ipa",
                     "localizedDescription": "APL TV is a media player for your own M3U, Xtream, or Stalker playlists, plus Plex, Jellyfin, Emby, and Stremio sources, with a built-in TV guide.",
-                    "size": 24268624,
+                    "size": 24273419,
                     "minOSVersion": "16.0"
                 }
             ],
@@ -112808,8 +112889,7 @@
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
-                "FastSign full catalogue",
-                "FastSign AltStore lite"
+                "FastSign full catalogue"
             ]
         },
         {
@@ -112830,30 +112910,6 @@
             "subtitle": "Enji Music is a third-party music player for NetEase Cloud Music that also plays your local audio files. The interface is in Chinese.",
             "tintColor": "000000",
             "iconURL": "https://raw.githubusercontent.com/MCDFsteve/Enji/5364db762c14bbf1eaadcea3e76a569dacd1f7b9/assets/icon/enji.png",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
-            "name": "NextTodo",
-            "bundleIdentifier": "cn.juniexd.nexttodo",
-            "developerName": "JunieXD",
-            "localizedDescription": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and supports Chinese and English.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-            "versions": [
-                {
-                    "version": "1.8.1491",
-                    "date": "2026-12-29",
-                    "downloadURL": "https://github.com/JunieXD/NextTodo/releases/download/v1.8.1491/NextTodo-ios.ipa",
-                    "localizedDescription": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and\u2026",
-                    "size": 13303332,
-                    "minOSVersion": "16.4"
-                }
-            ],
-            "subtitle": "NextTodo is a to-do app built around task dependencies, showing you what you can start now. It works offline with optional self-hosted sync and\u2026",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/JunieXD/NextTodo/2f58b961d6d306f53a5e3e3e0c5561b0b3b7ec31/apps/ios/App/App/Assets.xcassets/AppIcon.appiconset/AppIcon-512@2x.png",
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
@@ -114302,30 +114358,6 @@
             "subtitle": "ShapeCraft is a simple 3D modelling tool for creating parts: sketch a profile, pull it into a solid, and round the edges. The full editor is\u2026",
             "tintColor": "000000",
             "iconURL": "https://raw.githubusercontent.com/jackharvest/shapecraft/88b65bdf74ff61f64c434a5a5464e8bed01adbb9/website/media/icon-256.png",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
-            "name": "Remote Control",
-            "bundleIdentifier": "com.rc.ios",
-            "developerName": "Peteroooooooo",
-            "localizedDescription": "Remote Control lets you access your computers from your phone with remote desktop, terminal and file transfer, all without needing an account. The interface is in Chinese.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-            "versions": [
-                {
-                    "version": "1.5.6",
-                    "date": "2026-12-27",
-                    "downloadURL": "https://github.com/Peteroooooooo/remote-control/releases/download/v1.5.6/remote-control-ios-unsigned.ipa",
-                    "localizedDescription": "Remote Control lets you access your computers from your phone with remote desktop, terminal and file transfer, all without needing an account. The\u2026",
-                    "size": 9782142,
-                    "minOSVersion": "16.0"
-                }
-            ],
-            "subtitle": "Remote Control lets you access your computers from your phone with remote desktop, terminal and file transfer, all without needing an account. The\u2026",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/Peteroooooooo/remote-control/926b9ca655ed774fed5b9e18e7e163ee60b28caa/apps/rc-ios/RemoteControl/Assets.xcassets/AppIcon.appiconset/AppIcon-1024.png",
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
@@ -121268,30 +121300,6 @@
             ]
         },
         {
-            "name": "Cyanide",
-            "bundleIdentifier": "com.zeroxjf.ios-cyanide1",
-            "developerName": "kolbicz",
-            "localizedDescription": "Contains kernel exploit code, the kind jailbreak tools use.\n\nCyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who want jailbreak-style customization while staying on a stock, unjailbroken device.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-            "versions": [
-                {
-                    "version": "1.42.0",
-                    "date": "2026-12-14",
-                    "downloadURL": "https://github.com/kolbicz/Cyanide/releases/download/v1.42.0/Cyanide-1.42.0.ipa",
-                    "localizedDescription": "Contains kernel exploit code, the kind jailbreak tools use.\n\nCyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who\u2026",
-                    "size": 7389946,
-                    "minOSVersion": "16.0"
-                }
-            ],
-            "subtitle": "Cyanide applies system tweaks on supported iOS versions using the DarkSword kernel exploit, with no jailbreak required. It is aimed at users who\u2026",
-            "tintColor": "000000",
-            "iconURL": "https://raw.githubusercontent.com/kolbicz/Cyanide/d4e0c34681d78e9c31415d6dc72cc1fcab2606e1/Cyanide/Assets.xcassets/AppIcon.appiconset/icon-ios-1024x1024.png",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
             "name": "Coda",
             "bundleIdentifier": "wow.caicai.coda",
             "developerName": "Wow-CaiCai",
@@ -121653,30 +121661,6 @@
             "subtitle": "Bleach: Brave Souls is an all-action game set in the Bleach TV animation universe, with over 100 million downloads. This modified build adds a\u2026",
             "tintColor": "000000",
             "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17112.png",
-            "xthrxSource": "FastSign full catalogue",
-            "xthrxSourceURL": "https://fastsign.dev/repo.json",
-            "xthrxSources": [
-                "FastSign full catalogue"
-            ]
-        },
-        {
-            "name": "Castle Busters",
-            "bundleIdentifier": "com.epicoro.castleclashers",
-            "developerName": "@kamohacks",
-            "localizedDescription": "Castle Busters is a turn-based online PvP game where you build defenses, pick a crew, and smash your opponent's castle. This build adds a cheat menu with unit and castle damage and defense multipliers, god modes, unlimited currencies, all units unlocked, and no ads.\n\nThe easy way to sideload, 20% off: https://cert.fish/r/fastsign",
-            "versions": [
-                {
-                    "version": "1.24.0",
-                    "date": "2026-12-12",
-                    "downloadURL": "https://fastsign.dev/d/2481bwzr/kamohacks/17111-Castle%20Busters%20-%20KamoHacks%20%5B1.24.0%5D.ipa",
-                    "localizedDescription": "Castle Busters is a turn-based online PvP game where you build defenses, pick a crew, and smash your opponent's castle. This build adds a cheat menu\u2026",
-                    "size": 505159703,
-                    "minOSVersion": "10.0"
-                }
-            ],
-            "subtitle": "Tweaks: iGameGod",
-            "tintColor": "000000",
-            "iconURL": "https://fastsign.dev/tg-icon/kamohacks/17111.png",
             "xthrxSource": "FastSign full catalogue",
             "xthrxSourceURL": "https://fastsign.dev/repo.json",
             "xthrxSources": [
