@@ -1,9 +1,9 @@
 {
-    "generatedAt": "2026-12-30T19:34:57.289532+00:00",
+    "generatedAt": "2026-12-31T06:25:52.423990+00:00",
     "configuredFeeds": 127,
     "acceptedFeeds": 88,
     "failedFeeds": 39,
-    "uniqueApps": 3636,
+    "uniqueApps": 3630,
     "feeds": [
         {
             "name": "Akatsubaki Emu (official)",
@@ -19,8 +19,8 @@
             "url": "https://repository.apptesters.org",
             "status": "ok",
             "final_url": "https://repository.apptesters.org/",
-            "appCount": 11127,
-            "validApps": 10937,
+            "appCount": 11136,
+            "validApps": 10946,
             "rejectedApps": 190
         },
         {
@@ -399,7 +399,7 @@
             "name": "AppyBois catalogue (candidate)",
             "url": "https://appybois.com/",
             "status": "failed",
-            "error": "ConnectTimeout: HTTPSConnectionPool(host='appybois.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='appybois.com', port=443) at 0x7f943460ef30>, 'Connection to appybois.com timed out. (connect timeout=5)'))"
+            "error": "ConnectTimeout: HTTPSConnectionPool(host='appybois.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='appybois.com', port=443) at 0x7f021c195250>, 'Connection to appybois.com timed out. (connect timeout=5)'))"
         },
         {
             "name": "SalupovTeam",
@@ -826,8 +826,8 @@
             "url": "https://fastsign.dev/repo.json",
             "status": "ok",
             "final_url": "https://fastsign.dev/repo.json",
-            "appCount": 16590,
-            "validApps": 16590,
+            "appCount": 16588,
+            "validApps": 16588,
             "rejectedApps": 0
         },
         {
@@ -835,8 +835,8 @@
             "url": "https://fastsign.dev/repo.lite.altstore.json",
             "status": "ok",
             "final_url": "https://fastsign.dev/repo.lite.altstore.json",
-            "appCount": 109,
-            "validApps": 109,
+            "appCount": 103,
+            "validApps": 103,
             "rejectedApps": 0
         },
         {
