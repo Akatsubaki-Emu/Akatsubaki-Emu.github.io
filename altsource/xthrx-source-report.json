@@ -1,9 +1,9 @@
 {
-    "generatedAt": "2027-01-01T06:57:52.938359+00:00",
+    "generatedAt": "2027-01-01T19:54:30.380008+00:00",
     "configuredFeeds": 127,
-    "acceptedFeeds": 89,
-    "failedFeeds": 38,
-    "uniqueApps": 3642,
+    "acceptedFeeds": 88,
+    "failedFeeds": 39,
+    "uniqueApps": 3643,
     "feeds": [
         {
             "name": "Akatsubaki Emu (official)",
@@ -19,8 +19,8 @@
             "url": "https://repository.apptesters.org",
             "status": "ok",
             "final_url": "https://repository.apptesters.org/",
-            "appCount": 11149,
-            "validApps": 10958,
+            "appCount": 11151,
+            "validApps": 10960,
             "rejectedApps": 191
         },
         {
@@ -143,11 +143,8 @@
         {
             "name": "Crystall1ne",
             "url": "https://alt.crystall1ne.dev/",
-            "status": "ok",
-            "final_url": "https://alt.crystall1ne.dev/",
-            "appCount": 2,
-            "validApps": 2,
-            "rejectedApps": 0
+            "status": "failed",
+            "error": "SSLError: HTTPSConnectionPool(host='alt.crystall1ne.dev', port=443): Max retries exceeded with url: / (Caused by SSLError(SSLEOFError(8, '[SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1011)')))"
         },
         {
             "name": "App Fair",
@@ -402,7 +399,7 @@
             "name": "AppyBois catalogue (candidate)",
             "url": "https://appybois.com/",
             "status": "failed",
-            "error": "ConnectTimeout: HTTPSConnectionPool(host='appybois.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='appybois.com', port=443) at 0x7f7cf0afb290>, 'Connection to appybois.com timed out. (connect timeout=5)'))"
+            "error": "ConnectTimeout: HTTPSConnectionPool(host='appybois.com', port=443): Max retries exceeded with url: / (Caused by ConnectTimeoutError(<HTTPSConnection(host='appybois.com', port=443) at 0x7f85b659cb30>, 'Connection to appybois.com timed out. (connect timeout=5)'))"
         },
         {
             "name": "SalupovTeam",
@@ -829,8 +826,8 @@
             "url": "https://fastsign.dev/repo.json",
             "status": "ok",
             "final_url": "https://fastsign.dev/repo.json",
-            "appCount": 16610,
-            "validApps": 16610,
+            "appCount": 16618,
+            "validApps": 16618,
             "rejectedApps": 0
         },
         {
@@ -838,8 +835,8 @@
             "url": "https://fastsign.dev/repo.lite.altstore.json",
             "status": "ok",
             "final_url": "https://fastsign.dev/repo.lite.altstore.json",
-            "appCount": 109,
-            "validApps": 109,
+            "appCount": 114,
+            "validApps": 114,
             "rejectedApps": 0
         },
         {
